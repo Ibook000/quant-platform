@@ -163,13 +163,35 @@ def weights_k(day, k):
         for coin, wi in zip(side.coin, 0.5 * rel / rel.sum()): w[coin] = sign * float(wi)
     return w
 
+def cap_weights(scaled, cap=0.15):
+    """Soft per-coin cap: redistribute excess over cap to uncapped coins."""
+    out = dict(scaled)
+    for sign in (1, -1):
+        side = {c: w for c, w in out.items() if np.sign(w) == sign}
+        gross = sum(abs(w) for w in side.values())
+        if not side or gross == 0: continue
+        w = {c: abs(v) for c, v in side.items()}
+        for _ in range(20):
+            over = {c: v - cap for c, v in w.items() if v > cap}
+            if not over: break
+            excess = sum(over.values())
+            for c in over: w[c] = cap
+            under = [c for c in w if w[c] < cap]
+            if not under: break
+            room = sum(cap - w[c] for c in under)
+            for c in under: w[c] += excess * (cap - w[c]) / room if room > 0 else 0
+        scale = gross / sum(w.values()) if sum(w.values()) > 0 else 1
+        for c, v in w.items(): out[c] = sign * v * min(scale, 1.0)
+    return out
+
 def target_for(day):
     target = weights_k(day, TOPK)
     beta_map = dict(zip(day.coin, day.beta90.fillna(1.0)))
     lb = sum(w * beta_map.get(c, 1) for c, w in target.items() if w > 0) / 0.5
     sb = sum(-w * beta_map.get(c, 1) for c, w in target.items() if w < 0) / 0.5
     L = float(np.clip(sb / (lb + sb), 0.25, 0.75)) if lb + sb > 0 else 0.5; S = 1 - L
-    return {c: (w * (L / 0.5) if w > 0 else w * (S / 0.5)) for c, w in target.items()}, L, S
+    scaled = {c: (w * (L / 0.5) if w > 0 else w * (S / 0.5)) for c, w in target.items()}
+    return cap_weights(scaled, 0.15), L, S
 
 def main():
     fetch_months()
@@ -191,7 +213,9 @@ def main():
         Xtr = train[[f'{c}_z' for c in feats]].values
         Xte = day[[f'{c}_z' for c in feats]].values
         mu, sd = Xtr.mean(0), Xtr.std(0); sd[sd == 0] = 1
-        m = Ridge(alpha=10).fit((Xtr - mu) / sd, train.y5.values)
+        age_days = (train.date.max() - train.date).dt.days.values
+        sw = 0.5 ** (age_days / 730)  # recent 2y halflife weighting
+        m = Ridge(alpha=10).fit((Xtr - mu) / sd, train.y5.values, sample_weight=sw)
         day['score_ridge'] = m.predict((Xte - mu) / sd)
         scaled, L, S = target_for(day)
         state['cohorts'][state['day_index'] % HORIZON] = scaled
