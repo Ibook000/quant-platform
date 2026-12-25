@@ -38,6 +38,10 @@ if __name__ == "__main__":
              "strategy/largecap_oi_taker_variant.py", "strategy/paper_engine.py",
              "strategy/vol_model.py", "strategy/update_github.py",
              "paper_state.json", ".github/workflows/daily-update.yml"]
+    import glob as _glob
+    files += ["requirements.txt"] + sorted(
+        os.path.relpath(p, HERE) for p in _glob.glob(os.path.join(HERE, "research", "**", "*"), recursive=True)
+        if os.path.isfile(p))
     ok = all([upload(f) for f in files])
     st, res = call("GET", f"/repos/{OWNER}/{REPO}/pages")
     if st == 404:
