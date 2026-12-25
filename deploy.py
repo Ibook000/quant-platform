@@ -36,7 +36,8 @@ if __name__ == "__main__":
              "build_data.py", "deploy.py",
              "strategy/rank_model.py", "strategy/user_universe_variant.py",
              "strategy/largecap_oi_taker_variant.py", "strategy/paper_engine.py",
-             "strategy/vol_model.py"]
+             "strategy/vol_model.py", "strategy/update_github.py",
+             "paper_state.json", ".github/workflows/daily-update.yml"]
     ok = all([upload(f) for f in files])
     st, res = call("GET", f"/repos/{OWNER}/{REPO}/pages")
     if st == 404:
