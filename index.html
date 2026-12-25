@@ -3,93 +3,124 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>量化策略广场</title>
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:#0b0e14;color:#e6e9f0}
-header{padding:28px 20px 8px;max-width:1100px;margin:auto}
-h1{margin:0;font-size:28px}.sub{color:#8b93a7;margin-top:6px;font-size:14px}
-.bar{max-width:1100px;margin:14px auto;padding:0 20px;display:flex;gap:8px;flex-wrap:wrap}
-button{background:#161b28;color:#c9d1e3;border:1px solid #262e44;border-radius:8px;padding:7px 14px;cursor:pointer;font-size:14px}
-button.on{background:#2f6fed;color:#fff;border-color:#2f6fed}
-.grid{max-width:1100px;margin:auto;padding:10px 20px 40px;display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:16px}
-.card{background:#12172a;border:1px solid #232b42;border-radius:14px;padding:18px;cursor:pointer;transition:.15s}
-.card:hover{border-color:#2f6fed;transform:translateY(-2px)}
-.name{font-size:17px;font-weight:600}.badge{font-size:12px;padding:2px 8px;border-radius:20px;background:#1d2b1d;color:#4ade80;margin-left:8px}
-.badge.bt{background:#1c2338;color:#8b93a7}.since{color:#8b93a7;font-size:13px;margin:6px 0 10px}
-.stats{display:flex;gap:18px;margin-top:12px;flex-wrap:wrap}
-.stat b{display:block;font-size:16px}.stat span{font-size:12px;color:#8b93a7}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;background:#0a0c12;color:#e8ebf4;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1080px;margin:auto;padding:0 20px}
+header{padding:36px 0 6px}
+h1{margin:0;font-size:30px;letter-spacing:.5px}
+.sub{color:#7d8699;margin-top:8px;font-size:14px}
+.bar{display:flex;gap:8px;flex-wrap:wrap;margin:20px 0 14px}
+button{background:#141826;color:#aeb7cc;border:1px solid #232a42;border-radius:9px;padding:8px 16px;cursor:pointer;font-size:14px;transition:.15s}
+button:hover{border-color:#3b82f6;color:#fff}
+button.on{background:#2563eb;color:#fff;border-color:#2563eb}
+.list{background:#10131f;border:1px solid #1e253c;border-radius:16px;overflow:hidden}
+.head,.row{display:grid;grid-template-columns:2.2fr 1.3fr 1fr 1fr .8fr 1fr;align-items:center;gap:12px;padding:16px 20px}
+.head{color:#7d8699;font-size:13px;border-bottom:1px solid #1e253c;padding-top:14px;padding-bottom:14px}
+.row{border-bottom:1px solid #171c2e;cursor:pointer;transition:.15s}
+.row:last-child{border-bottom:none}
+.row:hover{background:#151a2c}
+.name{font-size:16px;font-weight:600}
+.badge{font-size:12px;padding:2px 9px;border-radius:20px;background:rgba(74,222,128,.13);color:#4ade80;margin-left:8px;white-space:nowrap}
+.badge.bt{background:#1a2036;color:#7d8699}
+.since{color:#7d8699;font-size:13px;margin-top:4px}
+.live{color:#4ade80;font-size:13px;margin-top:3px}
+.num{font-size:16px;font-weight:600;font-variant-numeric:tabular-nums}
+.lbl{display:none;color:#7d8699;font-size:12px}
 .pos{color:#4ade80}.neg{color:#f87171}
-#detail{max-width:1100px;margin:auto;padding:10px 20px 50px;display:none}
-.panel{background:#12172a;border:1px solid #232b42;border-radius:14px;padding:20px;margin-bottom:16px}
-table{width:100%;border-collapse:collapse;font-size:14px}th,td{padding:8px 6px;text-align:right;border-bottom:1px solid #232b42}
-th:first-child,td:first-child{text-align:left}th{color:#8b93a7;font-weight:500}
-.desc{color:#aab3c8;line-height:1.7;font-size:14px}
-footer{max-width:1100px;margin:auto;padding:0 20px 40px;color:#5c6478;font-size:13px;line-height:1.7}
-canvas{width:100%;display:block}
+canvas{display:block;width:100%}
+#detail{display:none;padding-bottom:50px}
+.panel{background:#10131f;border:1px solid #1e253c;border-radius:16px;padding:22px;margin:14px 0}
+.stats{display:flex;gap:34px;flex-wrap:wrap;margin:16px 0 4px}
+.stat b{display:block;font-size:20px;font-variant-numeric:tabular-nums}
+.stat span{font-size:13px;color:#7d8699}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{padding:9px 6px;text-align:right;border-bottom:1px solid #1e253c;font-variant-numeric:tabular-nums}
+th:first-child,td:first-child{text-align:left}
+th{color:#7d8699;font-weight:500}
+.desc{color:#a5aec4;line-height:1.75;font-size:14px}
+h2{margin:0;font-size:22px}h3{margin:0 0 12px;font-size:16px}
+footer{color:#565f75;font-size:13px;line-height:1.8;padding:24px 0 44px}
+@media(max-width:760px){
+ .head{display:none}
+ .row{grid-template-columns:1fr 1fr;padding:18px}
+ .row .main{grid-column:1/-1}.row .spark{grid-column:1/-1}
+ .lbl{display:block;margin-bottom:2px}
+ .stats{gap:22px}
+}
 </style></head><body>
-<header><h1>量化策略广场</h1><div class="sub">监督学习相对强弱策略 · 回测 2022–2026 · 本金 $1,000 起算 · 数据更新 <span id="upd">-</span></div></header>
-<div class="bar" id="sortbar">
-<button data-k="total" class="on">按收益</button><button data-k="sharpe">按夏普</button>
-<button data-k="maxdd">按回撤</button><button id="cmpbtn">全部对比图</button>
+<div class="wrap">
+<header><h1>策略广场</h1>
+<div class="sub">监督学习相对强弱策略 · 回测 2022–2026 · 本金 $1,000 起算 · 数据更新 <span id="upd">-</span></div></header>
+<div class="bar">
+<button data-k="total" class="on">按收益排序</button><button data-k="sharpe">按夏普排序</button>
+<button data-k="maxdd">按回撤排序</button><button id="cmpbtn">全部对比图</button>
 </div>
-<div class="grid" id="grid"></div>
+<div class="list" id="list"></div>
 <div id="detail"></div>
-<footer>说明：回测收益不代表未来表现。16币名单为2026年手工挑选，含近期赢家，回测可能虚高；模拟盘为纯模拟，不涉及真实资金。</footer>
+<footer>说明：回测收益不代表未来表现。16 币名单为 2026 年手工挑选，含近期赢家，回测可能虚高；模拟盘为纯模拟，不涉及真实资金。每天早上自动更新数据。</footer>
+</div>
 <script>
 let D=null,sortKey='total';
-const fmt=(v,s='%')=>v==null?'—':(v>0?'+':'')+v.toFixed(1)+s;
+const fmt=(v,s='%')=>v==null?'—':(v>0?'+':'')+v.toFixed(2)+s;
 const cls=v=>v==null?'':(v>=0?'pos':'neg');
-function spark(cv,curve,color){const c=cv.getContext('2d'),w=cv.width=cv.offsetWidth*2,h=cv.height=140;
+function spark(cv,curve,color){const c=cv.getContext('2d'),w=cv.width=cv.offsetWidth*2,h=cv.height=110;
  if(!curve.length)return;const ys=curve.map(p=>p.equity),mn=Math.min(...ys),mx=Math.max(...ys);
- c.strokeStyle=color;c.lineWidth=3;c.beginPath();
- curve.forEach((p,i)=>{const x=i/(curve.length-1)*w,y=h-8-(p.equity-mn)/(mx-mn||1)*(h-16);i?c.lineTo(x,y):c.moveTo(x,y)});c.stroke();}
+ const grad=c.createLinearGradient(0,0,0,h);grad.addColorStop(0,color+'44');grad.addColorStop(1,color+'00');
+ c.beginPath();curve.forEach((p,i)=>{const x=i/(curve.length-1)*w,y=h-8-(p.equity-mn)/(mx-mn||1)*(h-16);i?c.lineTo(x,y):c.moveTo(x,y)});
+ c.strokeStyle=color;c.lineWidth=3;c.stroke();
+ c.lineTo(w,h);c.lineTo(0,h);c.closePath();c.fillStyle=grad;c.fill();}
 function bigChart(cv,series){const c=cv.getContext('2d'),w=cv.width=cv.offsetWidth*2,h=cv.height=520;
  const all=series.flatMap(s=>s.curve.map(p=>p.equity));let mn=Math.min(...all),mx=Math.max(...all);
- c.strokeStyle='#232b42';c.lineWidth=1;c.fillStyle='#8b93a7';c.font='22px sans-serif';
- for(let i=0;i<=4;i++){const y=20+i*(h-50)/4,v=mx-(mx-mn)*i/4;c.beginPath();c.moveTo(90,y);c.lineTo(w-10,y);c.stroke();c.fillText('$'+Math.round(v),5,y+7);}
+ c.font='22px sans-serif';
+ for(let i=0;i<=4;i++){const y=24+i*(h-60)/4,v=mx-(mx-mn)*i/4;
+  c.strokeStyle='#1e253c';c.lineWidth=1;c.beginPath();c.moveTo(96,y);c.lineTo(w-12,y);c.stroke();
+  c.fillStyle='#7d8699';c.fillText('$'+Math.round(v),4,y+7);}
  series.forEach(s=>{c.strokeStyle=s.color;c.lineWidth=3;c.beginPath();
-  s.curve.forEach((p,i)=>{const x=90+i/(s.curve.length-1)*(w-110),y=20+(mx-p.equity)/(mx-mn||1)*(h-50);i?c.lineTo(x,y):c.moveTo(x,y)});c.stroke();});
- const d0=series[0].curve[0].date,d1=series[0].curve[series[0].curve.length-1].date;
- c.fillText(d0,90,h-5);c.fillText(d1,w-150,h-5);}
+  s.curve.forEach((p,i)=>{const x=96+i/(s.curve.length-1)*(w-120),y=24+(mx-p.equity)/(mx-mn||1)*(h-60);i?c.lineTo(x,y):c.moveTo(x,y)});c.stroke();});
+ c.fillStyle='#7d8699';c.fillText(series[0].curve[0].date,96,h-6);
+ const d1=series[0].curve[series[0].curve.length-1].date;c.fillText(d1,w-160,h-6);}
 const COLORS=['#4ade80','#60a5fa','#facc15','#f472b6','#f87171'];
-function render(){const g=document.getElementById('grid');document.getElementById('detail').style.display='none';g.style.display='grid';
+function render(){document.getElementById('detail').style.display='none';
+ const L=document.getElementById('list');L.style.display='block';
  const list=[...D.strategies].sort((a,b)=>((b[sortKey]??-1e9)-(a[sortKey]??-1e9))*(sortKey==='maxdd'?-1:1));
- g.innerHTML=list.map(s=>{const live=s.status.includes('模拟盘');
-  const ret=live?D.paper.total_return_pct:s.total;
-  return `<div class="card" onclick="show('${s.id}')">
-   <div><span class="name">${s.name}</span><span class="badge ${live?'':'bt'}">${s.status}</span></div>
-   <div class="since">自 ${s.since} · ${live?'模拟盘收益':'回测收益 2022–2026'}</div>
-   <canvas id="sp-${s.id}"></canvas>
-   <div class="stats">
-    <div class="stat"><b class="${cls(ret)}">${fmt(ret)}</b><span>${live?'模拟盘收益':'回测总收益'}</span></div>
-    <div class="stat"><b>${fmt(s.annual)}</b><span>年化</span></div>
-    <div class="stat"><b>${s.sharpe==null?'—':s.sharpe.toFixed(2)}</b><span>夏普</span></div>
-    <div class="stat"><b class="neg">${s.maxdd==null?'—':s.maxdd.toFixed(1)+'%'}</b><span>最大回撤</span></div>
-   </div></div>`}).join('');
+ L.innerHTML=`<div class="head"><div>策略</div><div>收益走势</div><div>回测收益</div><div>最大回撤</div><div>夏普</div><div>年化收益</div></div>`+
+ list.map(s=>{const live=s.status.includes('模拟盘');
+  return `<div class="row" onclick="show('${s.id}')">
+   <div class="main"><span class="name">${s.name}</span><span class="badge ${live?'':'bt'}">${s.status}</span>
+    <div class="since">自 ${s.since}</div>
+    ${live?`<div class="live">模拟盘 $${D.paper.equity}（${fmt(D.paper.total_return_pct)}）</div>`:''}</div>
+   <div class="spark"><canvas id="sp-${s.id}"></canvas></div>
+   <div><span class="lbl">回测收益</span><span class="num ${cls(s.total)}">${fmt(s.total)}</span></div>
+   <div><span class="lbl">最大回撤</span><span class="num neg">${s.maxdd==null?'—':Math.abs(s.maxdd).toFixed(2)+'%'}</span></div>
+   <div><span class="lbl">夏普</span><span class="num">${s.sharpe==null?'—':s.sharpe.toFixed(2)}</span></div>
+   <div><span class="lbl">年化收益</span><span class="num ${cls(s.annual)}">${fmt(s.annual)}</span></div>
+  </div>`}).join('');
  list.forEach(s=>spark(document.getElementById('sp-'+s.id),s.curve,s.total>=0?'#4ade80':'#f87171'));}
 function show(id){const s=D.strategies.find(x=>x.id===id),live=s.status.includes('模拟盘'),p=D.paper;
- document.getElementById('grid').style.display='none';const d=document.getElementById('detail');d.style.display='block';
+ document.getElementById('list').style.display='none';const d=document.getElementById('detail');d.style.display='block';
  const years=Object.entries(s.yearly).map(([y,v])=>`<tr><td>${y}</td><td class="${cls(v)}">${fmt(v)}</td></tr>`).join('');
  const pos=live?`<div class="panel"><h3>模拟盘当前持仓（总资产 $${p.equity}，${fmt(p.total_return_pct)}）</h3>
   <table><tr><th>币种</th><th>方向</th><th>仓位</th><th>金额</th><th>价格</th></tr>
   ${p.positions.map(x=>`<tr><td>${x.coin}</td><td class="${x.side==='long'?'pos':'neg'}">${x.side==='long'?'做多':'做空'}</td><td>${x.weight_pct}%</td><td>$${x.amount}</td><td>${x.price}</td></tr>`).join('')}</table></div>`:'';
  d.innerHTML=`<button onclick="render()">← 返回广场</button>
- <div class="panel" style="margin-top:14px"><h2 style="margin:0">${s.name}<span class="badge ${live?'':'bt'}">${s.status}</span></h2>
- <div class="since">自 ${s.since}</div><canvas id="big"></canvas>
+ <div class="panel"><h2>${s.name}<span class="badge ${live?'':'bt'}">${s.status}</span></h2>
+ <div class="since">自 ${s.since} · 累计收益曲线（$1,000 起算）</div>
  <div class="stats">
   <div class="stat"><b class="${cls(s.total)}">${fmt(s.total)}</b><span>回测总收益</span></div>
-  <div class="stat"><b>${fmt(s.annual)}</b><span>年化</span></div>
+  <div class="stat"><b class="${cls(s.annual)}">${fmt(s.annual)}</b><span>年化收益</span></div>
   <div class="stat"><b>${s.sharpe==null?'—':s.sharpe.toFixed(2)}</b><span>夏普</span></div>
-  <div class="stat"><b class="neg">${s.maxdd==null?'—':s.maxdd.toFixed(1)+'%'}</b><span>最大回撤</span></div>
+  <div class="stat"><b class="neg">${s.maxdd==null?'—':Math.abs(s.maxdd).toFixed(2)+'%'}</b><span>最大回撤</span></div>
   <div class="stat"><b>${s.fees==null?'—':s.fees+'pp'}</b><span>五年手续费</span></div></div>
- <p class="desc">${s.desc}</p></div>${pos}
+ <canvas id="big"></canvas><p class="desc">${s.desc}</p></div>${pos}
  <div class="panel"><h3>逐年收益</h3><table><tr><th>年份</th><th>收益</th></tr>${years}</table></div>`;
  bigChart(document.getElementById('big'),[{curve:s.curve,color:'#4ade80'}]);window.scrollTo(0,0);}
-function compare(){document.getElementById('grid').style.display='none';const d=document.getElementById('detail');d.style.display='block';
- d.innerHTML=`<button onclick="render()">← 返回广场</button><div class="panel" style="margin-top:14px"><h2 style="margin:0">全部策略对比（$1,000 起算）</h2>
+function compare(){document.getElementById('list').style.display='none';const d=document.getElementById('detail');d.style.display='block';
+ d.innerHTML=`<button onclick="render()">← 返回广场</button><div class="panel"><h2>全部策略对比</h2>
  <div class="since">${D.strategies.map((s,i)=>`<span style="color:${COLORS[i]}">■</span> ${s.name}`).join('　')}</div>
  <canvas id="big"></canvas></div>`;
  bigChart(document.getElementById('big'),D.strategies.map((s,i)=>({curve:s.curve,color:COLORS[i]})));window.scrollTo(0,0);}
-document.querySelectorAll('#sortbar button[data-k]').forEach(b=>b.onclick=()=>{sortKey=b.dataset.k;
- document.querySelectorAll('#sortbar button').forEach(x=>x.classList.remove('on'));b.classList.add('on');render();});
+document.querySelectorAll('button[data-k]').forEach(b=>b.onclick=()=>{sortKey=b.dataset.k;
+ document.querySelectorAll('button[data-k]').forEach(x=>x.classList.remove('on'));b.classList.add('on');render();});
 document.getElementById('cmpbtn').onclick=compare;
 fetch('data.json?t='+Date.now()).then(r=>r.json()).then(d=>{D=d;document.getElementById('upd').textContent=d.updated_at||'-';render();});
 </script></body></html>
