@@ -3,14 +3,14 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>量化策略广场</title>
 <style>
-:root{--bg:#fbfaf7;--surface:#ffffff;--surface2:#f0ede6;--text:#1c1a17;--dim:#7a756b;--border:#e3ded2;
---accent:#b3392e;--on-accent:#ffffff;--long:#c0392b;--short:#1e7d4f;--radius:3px;color-scheme:light}
+:root{--bg:#101312;--surface:#171b19;--surface2:#212724;--text:#e8e6df;--dim:#9a968c;--border:#2b322e;
+--accent:#4caf7d;--on-accent:#171b19;--long:#4caf7d;--short:#e05d4f;--radius:3px;color-scheme:dark}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--text);
 font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif}
 .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-variant-numeric:tabular-nums}
 button{font:inherit;background:none;border:none;color:inherit;cursor:pointer;min-height:36px}
-header{position:sticky;top:0;z-index:10;background:rgba(251,250,247,.96);backdrop-filter:blur(8px);border-bottom:2px solid #1c1a17}
+header{position:sticky;top:0;z-index:10;background:rgba(16,19,18,.96);backdrop-filter:blur(8px);border-bottom:2px solid #e8e6df}
 .hin{max-width:1120px;margin:auto;padding:8px 16px;display:flex;gap:4px;align-items:center}
 .tab{padding:0 14px;font-size:14px;border-radius:8px;color:var(--dim)}
 .tab:hover{color:var(--text)}.tab.on{background:var(--surface2);font-weight:600;color:var(--text)}
@@ -23,7 +23,7 @@ h2{font-size:18px;line-height:28px;font-weight:600;margin:0}
 .pos{color:var(--long)}.neg{color:var(--short)}.dim{color:var(--dim)}
 .badge{display:inline-flex;align-items:center;gap:6px;border-radius:2px;background:var(--surface2);
 padding:2px 8px;font-size:12px;color:var(--dim);font-weight:500;white-space:nowrap}
-.badge.paper{background:#f7e3df;color:var(--long)}
+.badge.paper{background:#1d2b22;color:var(--long)}
 .dot{width:6px;height:6px;border-radius:50%;background:var(--long);}
 
 .about{margin-top:12px;border-radius:var(--radius);background:var(--surface);padding:12px 14px;
@@ -33,7 +33,7 @@ font-size:14px;line-height:24px;color:var(--dim);display:none}
 .pill{border-radius:2px;padding:0 12px;font-size:12px;color:var(--dim)}
 .pill.on{background:var(--surface2);font-weight:600;color:var(--text)}
 .thead,.srow{display:grid;grid-template-columns:1.7fr 1.15fr .85fr .85fr .6fr .85fr;gap:16px;align-items:center}
-.thead{border-bottom:1px solid #1c1a17;padding:16px 8px 8px;font-size:12px;letter-spacing:.08em;color:var(--dim)}
+.thead{border-bottom:1px solid #e8e6df;padding:16px 8px 8px;font-size:12px;letter-spacing:.08em;color:var(--dim)}
 .thead button{font-size:13px;color:var(--dim);text-align:right;padding:0;min-height:0}
 .thead button.on{font-weight:600;color:var(--text)}
 .srow{width:100%;text-align:left;border-bottom:1px solid var(--border);padding:14px 8px}
@@ -77,7 +77,7 @@ padding:0 16px;font-size:14px;font-weight:600}
 .ybar .fill{position:absolute;top:0;height:100%;border-radius:4px;opacity:.85}
 .ybar .val{width:64px;text-align:right}
 .desc{margin-top:8px;font-size:14px;line-height:28px}
-.warn{margin-top:12px;border-radius:var(--radius);background:#e6f0e9;
+.warn{margin-top:12px;border-radius:var(--radius);background:#33211e;
 padding:12px 14px;font-size:14px;line-height:24px}
 .legend{margin-top:12px;display:flex;flex-wrap:wrap;gap:6px}
 .lpill{display:flex;align-items:center;gap:6px;border:1px solid var(--border);border-radius:2px;
@@ -122,9 +122,9 @@ border-radius:8px;color:var(--text);padding:0 12px 0 34px;font-size:14px;outline
 .segment button.on{background:var(--surface2);color:var(--text)}
 .tablewrap{margin-top:16px;background:var(--surface);border:1px solid var(--border);border-radius:10px;overflow:hidden}
 .mhead,.mrow{display:grid;grid-template-columns:2.6fr 1.1fr 1fr 1.1fr .8fr 1fr 1.2fr .7fr;gap:12px;align-items:center;padding:0 16px}
-.mhead{height:38px;background:#ffffff;border-bottom:1px solid var(--border);font-size:12.5px;color:var(--dim)}
+.mhead{height:38px;background:#171b19;border-bottom:1px solid var(--border);font-size:12.5px;color:var(--dim)}
 .mrow{width:100%;text-align:left;min-height:56px;border-bottom:1px solid var(--border);padding-top:8px;padding-bottom:8px}
-.mrow:last-child{border-bottom:none}.mrow:hover{background:#f0ede6}
+.mrow:last-child{border-bottom:none}.mrow:hover{background:#212724}
 .mname{font-size:14px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .mauthor{font-size:12px;color:var(--dim);margin-top:2px}
 .dirpill{display:inline-block;border-radius:2px;padding:2px 8px;font-size:12px}
@@ -137,7 +137,7 @@ border-radius:8px;color:var(--text);padding:0 12px 0 34px;font-size:14px;outline
 .metrics4 .l{font-size:12.5px;color:var(--dim)}
 .metrics4 .v{margin-top:6px;font-size:25px;font-weight:600}
 .dtable{width:100%;border-collapse:collapse}
-.dtable th{height:38px;background:#ffffff;font-size:12.5px;color:var(--dim);font-weight:400;text-align:left;padding:0 16px;border-bottom:1px solid var(--border)}
+.dtable th{height:38px;background:#171b19;font-size:12.5px;color:var(--dim);font-weight:400;text-align:left;padding:0 16px;border-bottom:1px solid var(--border)}
 .dtable td{height:46px;font-size:14px;padding:0 16px;border-bottom:1px solid var(--border)}
 .dtable tr:last-child td{border-bottom:none}
 @media(max-width:820px){.mhead{display:none}.mrow{grid-template-columns:1.6fr 1fr 1fr}.mrow .hide-m{display:none}}
@@ -166,7 +166,7 @@ border-radius:8px;color:var(--text);padding:0 12px 0 34px;font-size:14px;outline
 <main id="app"><section><p class="dim">加载中…</p></section></main>
 <script>
 let D=null,tab='market',detailId=null,sortKey='total',showAbout=false,logScale=false,hidden=new Set();
-const COLORS=['#c0392b','#2e5f8a','#c47f17','#6b5b95','#8a93a6','#c0392b','#1e7d4f','#b8860b'];
+const COLORS=['#4caf7d','#2e5f8a','#c47f17','#6b5b95','#8a93a6','#4caf7d','#e05d4f','#b8860b'];
 const STATUS={paper_trading:'模拟盘运行中',backtest_only:'仅回测',benchmark:'对照基准',archived:'已淘汰·留作对比'};
 const $=id=>document.getElementById(id);
 const pct=(v,d=2)=>v==null?'—':(v>0?'+':'')+v.toFixed(d)+'%';
@@ -181,7 +181,7 @@ function badge(s){return s.status_key==='paper_trading'
 function spark(cv,curve,positive,h){const c=cv.getContext('2d'),w=cv.width=cv.offsetWidth*2;
  cv.style.height=h+'px';cv.height=h*2;if(!curve.length)return;
  const ys=curve.map(p=>p.equity),mn=Math.min(...ys,1000),mx=Math.max(...ys,1000);
- const col=positive?'#c0392b':'#1e7d4f',H=cv.height;
+ const col=positive?'#4caf7d':'#e05d4f',H=cv.height;
  const Y=v=>H-8-(v-mn)/(mx-mn||1)*(H-16),X=i=>i/(curve.length-1)*w;
  c.strokeStyle='rgba(156,156,158,.55)';c.lineWidth=1.4;c.setLineDash([6,6]);
  c.beginPath();c.moveTo(0,Y(1000));c.lineTo(w,Y(1000));c.stroke();c.setLineDash([]);
@@ -196,14 +196,14 @@ function lineChart(cv,series,log,h){const c=cv.getContext('2d'),w=cv.width=cv.of
  const Y=v=>T+(tr(mx)-tr(v))/(tr(mx)-tr(mn)||1)*(B-T);
  c.font='22px ui-monospace,monospace';
  for(let i=0;i<=4;i++){const v=log?Math.pow(10,tr(mn)+(tr(mx)-tr(mn))*i/4):mn+(mx-mn)*i/4,y=Y(v);
-  c.strokeStyle='#f0ede6';c.lineWidth=1;c.setLineDash([6,6]);
+  c.strokeStyle='#212724';c.lineWidth=1;c.setLineDash([6,6]);
   c.beginPath();c.moveTo(L,y);c.lineTo(R,y);c.stroke();c.setLineDash([]);
-  c.fillStyle='#7a756b';c.textAlign='right';
+  c.fillStyle='#9a968c';c.textAlign='right';
   c.fillText(log?(v>=1000?'$'+(v/1000).toFixed(v>=10000?0:1)+'k':'$'+Math.round(v)):pct((v/1000-1)*100,0),L-10,y+7);}
  const base=log?1000:1000;c.strokeStyle='rgba(156,156,158,.6)';c.setLineDash([8,8]);
  c.beginPath();c.moveTo(L,Y(base));c.lineTo(R,Y(base));c.stroke();c.setLineDash([]);
  const dates=series[0].curve.map(p=>p.date);
- c.fillStyle='#7a756b';c.textAlign='left';
+ c.fillStyle='#9a968c';c.textAlign='left';
  let lastYear='';
  dates.forEach((d,i)=>{const y=d.slice(0,4);if(y!==lastYear){lastYear=y;
   c.fillText(y,L+i/(dates.length-1)*(R-L),H-10);}});
@@ -322,7 +322,7 @@ function viewCompare(){const years=[...new Set(D.strategies.flatMap(s=>Object.ke
  ${D.strategies.map((s,i)=>`<button class="hn" onclick="openDetail('${s.id}')">
    <span class="cdot" style="background:${COLORS[i%COLORS.length]};flex-shrink:0"></span>${s.name}</button>
   ${years.map(y=>{const v=s.yearly[y];return `<div class="hcell mono ${cls(v)}"
-   style="background:${v==null?'transparent':`color-mix(in srgb,${v>=0?'#c0392b':'#1e7d4f'} ${Math.min(Math.abs(v)/60,1)*38}%,transparent)`}">${v==null?'—':(v>0?'+':'')+Math.round(v)+'%'}</div>`}).join('')}`).join('')}
+   style="background:${v==null?'transparent':`color-mix(in srgb,${v>=0?'#4caf7d':'#e05d4f'} ${Math.min(Math.abs(v)/60,1)*38}%,transparent)`}">${v==null?'—':(v>0?'+':'')+Math.round(v)+'%'}</div>`}).join('')}`).join('')}
  </div></div></section>`}
 function viewPaper(){const p=D.paper,h=p.history;
  const eqs=h.map(x=>x.equity);let peak=-1e18,maxdd=0;
@@ -366,7 +366,7 @@ function viewPaper(){const p=D.paper,h=p.history;
  <h2 style="margin-top:24px">${p.coins.length} 个币今日排名</h2>
  <p class="sub">模型每天半夜给每个币打分：分越高，接下来 5 天越可能比其他币强。前 4 名买入，后 4 名做空，中间 8 个不碰。</p>
  <div class="panel">${p.ranking.map((x,i)=>{const act=i<4?['买入','pos']:i>=p.ranking.length-4?['做空','neg']:['不碰','dim'];
-  return `<div class="rankrow" style="background:${i<4?'rgba(95,214,143,.1)':i>=p.ranking.length-4?'#e6f0e9':'transparent'}">
+  return `<div class="rankrow" style="background:${i<4?'rgba(95,214,143,.1)':i>=p.ranking.length-4?'#33211e':'transparent'}">
   <span class="no mono">${i+1}</span><span class="coin mono">${x.coin}</span>
   <div class="scorebar"><i style="background:${x.score>=0?'var(--long)':'var(--short)'};${x.score>=0?'left:50%':'right:50%'};width:${Math.abs(x.score)/maxScore*50}%"></i></div>
   <span class="mono ${cls(x.score)}" style="width:64px;text-align:right;font-size:14px">${x.score.toFixed(3)}</span>
@@ -395,7 +395,7 @@ function render(){document.querySelectorAll('.tab').forEach(b=>b.classList.toggl
  requestAnimationFrame(()=>{
   if(detailId){const s=D.strategies.find(x=>x.id===detailId);
    const bench=D.strategies.find(x=>x.status_key==='benchmark');
-   if(s)lineChart($('big'),[{curve:s.curve,color:s.total>=0?'#c0392b':'#1e7d4f',width:1.8},
+   if(s)lineChart($('big'),[{curve:s.curve,color:s.total>=0?'#4caf7d':'#e05d4f',width:1.8},
     ...(bench&&bench.id!==s.id?[{curve:bench.curve,color:'#8a93a6',width:1.5}]:[])],logScale,260);}
   else if(tab==='market'){sorted().forEach(s=>{const a=$('sp-'+s.id),b=$('spm-'+s.id);
    if(a&&a.offsetWidth)spark(a,s.curve,s.total>=0,26);
@@ -406,7 +406,7 @@ function render(){document.querySelectorAll('.tab').forEach(b=>b.classList.toggl
   else if(tab==='paper'){const h=D.paper.history;
    const curve=h.length>1?h.map(x=>({date:x.date,equity:x.equity}))
     :[{date:D.paper.start_date,equity:1000},{date:D.paper.last_decision,equity:D.paper.equity}];
-   lineChart($('paperchart'),[{curve,color:'#b3392e',width:2.5}],false,208);}
+   lineChart($('paperchart'),[{curve,color:'#4caf7d',width:2.5}],false,208);}
  });}
 function go(t){tab=t;detailId=null;render();window.scrollTo(0,0)}
 function openDetail(id){detailId=id;render();window.scrollTo(0,0)}
