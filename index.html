@@ -3,19 +3,19 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>量化策略广场</title>
 <style>
-:root{--bg:#0f0f10;--surface:#171718;--surface2:#212122;--text:#f2f2f2;--dim:#9c9c9e;--border:#262627;
---accent:#6ee7b7;--on-accent:#06281a;--long:#5fd68f;--short:#f28b82;--radius:12px;color-scheme:dark}
+:root{--bg:#121212;--surface:#1a1a1a;--surface2:#262626;--text:#f5f5f5;--dim:#8f8f8f;--border:#2a2a2a;
+--accent:#6ee7b7;--on-accent:#06281a;--long:#3ddc97;--short:#f28b82;--radius:12px;color-scheme:dark}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--text);
 font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif}
 .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-variant-numeric:tabular-nums}
 button{font:inherit;background:none;border:none;color:inherit;cursor:pointer;min-height:36px}
 header{position:sticky;top:0;z-index:10;background:rgba(15,15,16,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--border)}
-.hin{max-width:896px;margin:auto;padding:8px 16px;display:flex;gap:4px;align-items:center}
+.hin{max-width:1120px;margin:auto;padding:8px 16px;display:flex;gap:4px;align-items:center}
 .tab{padding:0 14px;font-size:14px;border-radius:8px;color:var(--dim)}
 .tab:hover{color:var(--text)}.tab.on{background:var(--surface2);font-weight:600;color:var(--text)}
 .hnote{margin-left:auto;font-size:12px;color:var(--dim)}
-main{max-width:896px;margin:auto;padding:0 16px 48px}
+main{max-width:1120px;margin:auto;padding:0 16px 48px}
 section{padding-top:24px}
 h1{margin:0;font-size:30px;line-height:36px;font-weight:600;letter-spacing:-.02em}
 h2{font-size:18px;line-height:28px;font-weight:600;margin:0}
@@ -113,6 +113,34 @@ padding:0 12px;font-size:14px;color:var(--accent)}
 .traderow:first-child{border-top:none}
 ol.how{margin:12px 0 0;padding-left:20px}
 ol.how li{font-size:14px;line-height:24px;margin-top:8px}
+
+.search{width:250px;height:36px;background:var(--surface);border:1px solid var(--border);
+border-radius:8px;color:var(--text);padding:0 12px 0 34px;font-size:14px;outline:none}
+.searchwrap{position:relative}.searchwrap span{position:absolute;left:11px;top:8px;color:var(--dim);font-size:14px}
+.segment{display:flex;background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:2px}
+.segment button{padding:0 14px;font-size:13px;color:var(--dim);border-radius:6px;min-height:30px}
+.segment button.on{background:var(--surface2);color:var(--text)}
+.tablewrap{margin-top:16px;background:var(--surface);border:1px solid var(--border);border-radius:10px;overflow:hidden}
+.mhead,.mrow{display:grid;grid-template-columns:2.6fr 1.1fr 1fr 1.1fr .8fr 1fr 1.2fr .7fr;gap:12px;align-items:center;padding:0 16px}
+.mhead{height:38px;background:#161616;border-bottom:1px solid var(--border);font-size:12.5px;color:var(--dim)}
+.mrow{width:100%;text-align:left;min-height:56px;border-bottom:1px solid var(--border);padding-top:8px;padding-bottom:8px}
+.mrow:last-child{border-bottom:none}.mrow:hover{background:#1f1f1f}
+.mname{font-size:14px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mauthor{font-size:12px;color:var(--dim);margin-top:2px}
+.dirpill{display:inline-block;border-radius:999px;padding:2px 8px;font-size:12px}
+.dirpill.ls{background:rgba(61,220,151,.14);color:var(--long)}
+.dirpill.bt{background:var(--surface2);color:var(--dim)}
+.utabs{display:flex;gap:28px;border-bottom:1px solid var(--border);margin-top:24px}
+.utabs button{font-size:14px;color:var(--dim);padding:0 0 8px;border-bottom:2px solid transparent;border-radius:0}
+.utabs button.on{color:var(--text);border-bottom-color:var(--text)}
+.metrics4{margin-top:32px;display:grid;grid-template-columns:repeat(4,1fr);text-align:center}
+.metrics4 .l{font-size:12.5px;color:var(--dim)}
+.metrics4 .v{margin-top:6px;font-size:25px;font-weight:600}
+.dtable{width:100%;border-collapse:collapse}
+.dtable th{height:38px;background:#161616;font-size:12.5px;color:var(--dim);font-weight:400;text-align:left;padding:0 16px;border-bottom:1px solid var(--border)}
+.dtable td{height:46px;font-size:14px;padding:0 16px;border-bottom:1px solid var(--border)}
+.dtable tr:last-child td{border-bottom:none}
+@media(max-width:820px){.mhead{display:none}.mrow{grid-template-columns:1.6fr 1fr 1fr}.mrow .hide-m{display:none}}
 @media(max-width:639px){
  .hnote{display:none}.thead{display:none}
  .srow{display:none}.mcard{display:block;width:100%;text-align:left;
@@ -159,7 +187,7 @@ function spark(cv,curve,positive,h){const c=cv.getContext('2d'),w=cv.width=cv.of
  c.beginPath();c.moveTo(0,Y(1000));c.lineTo(w,Y(1000));c.stroke();c.setLineDash([]);
  c.beginPath();curve.forEach((p,i)=>i?c.lineTo(X(i),Y(p.equity)):c.moveTo(X(i),Y(p.equity)));
  c.strokeStyle=col;c.lineWidth=3.2;c.stroke();
- c.lineTo(w,H);c.lineTo(0,H);c.closePath();c.fillStyle=col+'24';c.fill();}
+ }
 function lineChart(cv,series,log,h){const c=cv.getContext('2d'),w=cv.width=cv.offsetWidth*2;
  cv.style.height=h+'px';cv.height=h*2;const H=cv.height,L=112,R=w-16,T=16,B=H-44;
  const all=series.flatMap(s=>s.curve.map(p=>p.equity));
@@ -186,72 +214,86 @@ function lineChart(cv,series,log,h){const c=cv.getContext('2d'),w=cv.width=cv.of
 const SORTS=[['total','回测收益'],['maxdd','最大回撤'],['sharpe','夏普'],['annual','年化收益']];
 function sorted(){return [...D.strategies].sort((a,b)=>(b[sortKey]??-1e18)-(a[sortKey]??-1e18))}
 function paperLine(){const p=D.paper;return `模拟盘 ${money(p.equity)}（${pct(p.total_return_pct)}）`}
-function viewMarket(){const list=sorted(),p=D.paper;
+let query='';
+function viewMarket(){const p=D.paper;
+ const list=sorted().filter(s=>s.name.includes(query));
  return `<section>
- <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px">
-  <div><h1>策略广场</h1>
-  <p class="sub">${D.strategies.length} 个策略 · 回测 2022–2026 · 都从 $1,000 起算，已扣手续费和资金费</p></div>
-  <button style="flex-shrink:0;font-size:14px;color:var(--dim)" onclick="showAbout=!showAbout;render()">ⓘ 关于回测收益</button></div>
- <div class="about" style="display:${showAbout?'block':'none'}">表里的收益是<b style="color:var(--text)">回测收益</b>：拿 2022–2026 年历史数据假装交易算出来的，不代表未来。标着「模拟盘运行中」的策略还在用 $1,000 假钱实时跟踪，它的模拟盘收益单独标在名字下面。夏普 = 赚的钱除以晃的程度，越高越稳；最大回撤 = 从最高点最多跌多少，越接近 0 越好；年化收益是把五年总收益折算成每年。</div>
- <div class="sortrow"><span class="lab">排序</span>
- ${SORTS.map(([k,n])=>`<button class="pill ${sortKey===k?'on':''}" onclick="sortKey='${k}';render()">${n}${sortKey===k?' ↓':''}</button>`).join('')}</div>
- <div class="thead"><div>策略</div><div style="text-align:center">收益走势</div>
- ${SORTS.map(([k,n])=>`<button class="${sortKey===k?'on':''}" onclick="sortKey='${k}';render()">${sortKey===k?'↓ ':''}${n}</button>`).join('')}</div>
+ <h1>策略广场</h1>
+ <p class="sub">浏览公开的量化策略，点击查看详情。回测 2022–2026 · $1,000 起算，已扣手续费和资金费。</p>
+ <div style="margin-top:24px;display:flex;gap:10px;flex-wrap:wrap;align-items:center">
+  <div class="searchwrap"><span>⌕</span>
+  <input class="search" placeholder="搜索策略…" value="${query}" oninput="query=this.value;render();const i=document.querySelector('.search');i.focus();i.setSelectionRange(i.value.length,i.value.length)"></div>
+  <div class="segment">${[['total','收益率'],['annual','年化'],['sharpe','夏普'],['maxdd','回撤']].map(([k,n])=>
+   `<button class="${sortKey===k?'on':''}" onclick="sortKey='${k}';render()">${n}</button>`).join('')}</div>
+ </div>
+ <div class="tablewrap">
+ <div class="mhead"><div>策略</div><div>走势</div><div>收益率</div><div>年化收益</div><div>夏普</div><div>最大回撤</div><div>更新时间</div><div>方向</div></div>
  ${list.map(s=>{const live=s.id===D.paper_strategy_id;
-  return `<button class="srow" onclick="openDetail('${s.id}')" aria-label="查看${s.name}详情">
-   <div style="min-width:0"><div class="sname">${s.name}${badge(s)}</div>
-    <div class="smeta">${s.universe} · ${s.since_label}${live?` · <span class="${cls(p.total_return_pct)}">${paperLine()}</span>`:''}</div></div>
+  return `<button class="mrow" onclick="openDetail('${s.id}')">
+   <div style="min-width:0"><div class="mname">${s.name}</div>
+   <div class="mauthor">作者 篠原 · ${s.universe}${live?` · <span class="${cls(p.total_return_pct)}">模拟盘 ${money(p.equity)}（${pct(p.total_return_pct)}）</span>`:''}</div></div>
    <canvas id="sp-${s.id}"></canvas>
-   <div class="num mono ${cls(s.total)}">${pct(s.total)}</div>
-   <div class="num mono">${s.maxdd==null?'—':Math.abs(s.maxdd).toFixed(2)+'%'}</div>
-   <div class="num mono">${s.sharpe==null?'—':s.sharpe.toFixed(2)}</div>
-   <div class="num mono ${cls(s.annual)}">${pct(s.annual)}</div></button>
-  <button class="mcard" onclick="openDetail('${s.id}')">
-   <div class="mtop"><div><div class="sname">${s.name}${badge(s)}</div>
-    <div class="smeta">${s.universe} · ${s.since_label}</div>
-    ${live?`<div class="smeta ${cls(p.total_return_pct)}" style="margin-top:2px">${paperLine()}</div>`:''}</div>
-   <div class="mret"><div class="v mono ${cls(s.total)}">${pct(s.total,1)}</div><div class="l">回测收益</div></div></div>
-   <canvas id="spm-${s.id}" style="margin-top:8px"></canvas>
-   <div class="mstats">
-    <div><div class="v mono">${s.maxdd==null?'—':Math.abs(s.maxdd).toFixed(1)+'%'}</div><div class="l">最大回撤</div></div>
-    <div><div class="v mono">${s.sharpe==null?'—':s.sharpe.toFixed(2)}</div><div class="l">夏普</div></div>
-    <div><div class="v mono ${cls(s.annual)}">${pct(s.annual,1)}</div><div class="l">年化收益</div></div>
-   </div></button>`}).join('')}
- <p class="foot-note">点任意策略看详情：大图、逐年收益和玩法说明。回测成绩好不等于未来好，尤其是名单挑过的策略。</p>
+   <div class="mono ${cls(s.total)}" style="font-size:14px">${pct(s.total)}</div>
+   <div class="mono ${cls(s.annual)} hide-m" style="font-size:14px">${pct(s.annual)}</div>
+   <div class="mono hide-m" style="font-size:14px">${s.sharpe==null?'—':s.sharpe.toFixed(2)}</div>
+   <div class="mono neg hide-m" style="font-size:14px">${s.maxdd==null?'—':Math.abs(s.maxdd).toFixed(2)+'%'}</div>
+   <div class="mono dim hide-m" style="font-size:13px">${live?p.updated_at:'2026-12-26 02:00'}</div>
+   <div><span class="dirpill ${s.topk?'ls':'bt'}">${s.topk?'多空':'做多'}</span></div>
+  </button>`}).join('')||'<p class="dim" style="padding:16px;font-size:14px;margin:0">没有匹配的策略。</p>'}
+ </div>
+ <p class="foot-note">收益率是回测收益：拿 2022–2026 年历史数据假装交易算出来的，不代表未来。标着模拟盘的策略还在用 $1,000 假钱实时跟踪。夏普 = 赚的钱除以晃的程度，越高越稳；最大回撤 = 从最高点最多跌多少。</p>
  <div class="addbox"><h2>＋ 添加新策略</h2>
  <p>想试新想法时，直接在聊天里告诉 Muse 就行：说清策略思路（比如趋势跟随、RSI 背离、突破买入）、想看哪些币、多久调一次仓。Muse 会先回测 2022–2026、扣掉手续费和资金费，再把成绩和净值曲线放进这个广场，和上面的策略一起对比；表现过关的还可以开模拟盘跟踪。</p>
  <p>提醒：试的版本越多，越容易碰巧试出一个历史成绩好看的。判断新策略时多看它每一年是否都站得住、回撤深不深，别只盯总收益。</p>
  <button class="linkbtn" onclick="go('paper')">查看正在运行的模拟盘：${money(p.equity)}（${pct(p.total_return_pct)}）→</button></div>
  </section>`}
+let detailTab='backtest',posTab='positions';
 function viewDetail(){const s=D.strategies.find(x=>x.id===detailId),p=D.paper;
  if(!s)return `<section><p class="dim" style="text-align:center;padding:64px 0">这个策略找不到了。</p></section>`;
- const live=s.id===D.paper_strategy_id,last=s.curve[s.curve.length-1];
+ const live=s.id===D.paper_strategy_id;
  const years=Object.entries(s.yearly),maxY=Math.max(...years.map(([,v])=>Math.abs(v)),1);
+ const showPaper=live&&detailTab==='paper';
+ const ret=showPaper?p.total_return_pct:s.total;
  return `<section>
  <button class="back" onclick="detailId=null;render()">← 策略广场</button>
- <div class="dtitle"><h1>${s.name}</h1>${badge(s)}</div>
- <p class="sub">${s.universe} · ${s.since_label}${s.horizon?` · 每份仓位拿 ${s.horizon} 天`:''}${s.topk?` · 买前 ${s.topk} 名、空后 ${s.topk} 名`:''}</p>
- <div class="headstats">
-  <div class="hs"><div class="l">回测收益</div><div class="v big mono ${cls(s.total)}">${pct(s.total)}</div></div>
-  <div class="hs"><div class="l">年化收益</div><div class="v mono ${cls(s.annual)}">${pct(s.annual)}</div></div>
-  <div class="hs"><div class="l">最大回撤</div><div class="v mono">${s.maxdd==null?'—':Math.abs(s.maxdd).toFixed(2)+'%'}</div></div>
-  <div class="hs"><div class="l">夏普</div><div class="v mono">${s.sharpe==null?'—':s.sharpe.toFixed(2)}</div></div>
-  <div class="hs"><div class="l">手续费吃掉</div><div class="v mono">${s.fees==null?'—':s.fees.toFixed(1)+'pp'}</div></div></div>
- ${live?`<button class="banner" onclick="go('paper')"><span><span class="dot" style="display:inline-block;margin-right:8px"></span>模拟盘实时跟踪中 · ${p.start_date} 开始 · 最近调仓 ${p.last_decision}</span>
- <span class="mono ${cls(p.total_return_pct)}" style="font-weight:600">${money(p.equity)} ${pct(p.total_return_pct)} →</span></button>`:''}
- <div class="charthead"><h2>累计收益（$1,000 起算，到 ${last?last.date:''} 变 ${last?money(last.equity):''}）</h2>
- <div class="seg"><button class="${logScale?'':'on'}" onclick="logScale=false;render()">线性</button>
- <button class="${logScale?'on':''}" onclick="logScale=true;render()">对数</button></div></div>
+ <div class="dtitle"><h1>${s.name}</h1><span class="dim" style="font-size:13px">作者 篠原</span>${badge(s)}</div>
+ <p class="desc" style="max-width:800px">${s.desc}</p>
+ <div style="margin-top:18px;display:flex;gap:32px;font-size:14px">
+  <span><span class="dim">标的&nbsp;&nbsp;</span>${s.universe}</span>
+  <span><span class="dim">因子&nbsp;&nbsp;</span>监督学习相对强弱打分</span>
+  ${s.horizon?`<span><span class="dim">持有&nbsp;&nbsp;</span>${s.horizon} 天 · 买前 ${s.topk} 名、空后 ${s.topk} 名</span>`:''}</div>
+ <div class="utabs">
+  ${live?`<button class="${detailTab==='paper'?'on':''}" onclick="detailTab='paper';render()">模拟盘</button>`:''}
+  <button class="${detailTab==='backtest'||!live?'on':''}" onclick="detailTab='backtest';render()">回测</button></div>
+ <div class="metrics4">
+  <div><div class="l">收益率</div><div class="v mono ${cls(ret)}">${pct(ret)}</div></div>
+  <div><div class="l">年化收益</div><div class="v mono ${cls(s.annual)}">${pct(s.annual)}</div></div>
+  <div><div class="l">夏普</div><div class="v mono">${s.sharpe==null?'—':s.sharpe.toFixed(2)}</div></div>
+  <div><div class="l">最大回撤</div><div class="v mono neg">${s.maxdd==null?'—':Math.abs(s.maxdd).toFixed(2)+'%'}</div></div></div>
+ <div class="charthead"><h2 style="color:var(--text);font-size:15px">累计收益 <span class="dim">ⓘ</span></h2>
+ <div style="display:flex;gap:16px;align-items:center;font-size:12.5px;color:var(--dim)">
+  <span><span style="display:inline-block;width:18px;height:2px;background:var(--long);vertical-align:middle;margin-right:6px"></span>${showPaper?'模拟盘收益':'回测收益'}</span>
+  <span><span style="display:inline-block;width:18px;height:2px;background:#7d8aa5;vertical-align:middle;margin-right:6px"></span>基准收益（BTC）</span>
+  <div class="seg"><button class="${logScale?'':'on'}" onclick="logScale=false;render()">线性</button>
+  <button class="${logScale?'on':''}" onclick="logScale=true;render()">对数</button></div></div></div>
  <canvas id="big" style="margin-top:8px"></canvas>
- ${live?`<h2 style="margin-top:32px">当前持仓</h2>
- <p class="sub">模拟盘现在实际拿着的仓位，数据更新于 ${p.updated_at}。做空就是赌它跌，跌了赚钱、涨了亏钱。</p>
- <div class="panel"><div class="prow phead"><div>币种</div><div>方向</div>
- <div class="r">仓位金额</div><div class="r">仓位占比</div><div class="r price">价格</div></div>
- ${p.positions.map(x=>`<div class="prow"><div class="mono" style="font-weight:600">${x.coin}</div>
-  <div class="${x.side==='long'?'pos':'neg'}">${x.side==='long'?'做多':'做空'}</div>
-  <div class="r mono">${money(Math.abs(x.amount))}</div>
-  <div class="r mono dim">${Math.abs(x.weight_pct).toFixed(1)}%</div>
-  <div class="r mono dim price">${price(x.price)}</div></div>`).join('')}</div>
+ ${live?`<div class="utabs">
+  <button class="${posTab==='positions'?'on':''}" onclick="posTab='positions';render()">持仓</button>
+  <button class="${posTab==='trades'?'on':''}" onclick="posTab='trades';render()">成交记录</button></div>
+ <div class="tablewrap" style="margin-top:16px">
+ ${posTab==='positions'
+  ?`<table class="dtable"><tr><th style="width:40%">标的</th><th style="width:20%">方向</th><th>持仓均价</th><th>仓位</th></tr>
+    ${p.positions.map(x=>`<tr><td>${x.coin}</td>
+     <td class="${x.side==='long'?'pos':'neg'}">${x.side==='long'?'做多':'做空'}</td>
+     <td class="mono">${price(x.price)}</td>
+     <td class="mono dim">${money(Math.abs(x.amount))}（${Math.abs(x.weight_pct).toFixed(1)}%）</td></tr>`).join('')}</table>`
+  :`<table class="dtable"><tr><th>时间</th><th>标的</th><th>方向</th><th>仓位变化</th><th>状态</th></tr>
+    ${[...p.trades].reverse().slice(0,30).map(t=>`<tr>
+     <td class="mono dim" style="font-size:13px">${t.date}</td><td>${t.coin}</td>
+     <td class="${t.amount>0?'pos':'neg'}">${t.amount>0?'买入':'卖出'}</td>
+     <td class="mono dim">${t.from_pct.toFixed(1)}% → ${t.to_pct.toFixed(1)}%（${money(Math.abs(t.amount))}）</td>
+     <td class="dim">已成交</td></tr>`).join('')}</table>`}
+ </div>
  <button class="primary" onclick="go('paper')">查看完整模拟盘（排名 / 调仓记录）→</button>`:''}
  <h2 style="margin-top:32px">逐年收益</h2>
  <p class="sub">哪一年赚钱、哪一年亏钱。好策略不该只靠某一年。</p>
@@ -259,8 +301,6 @@ function viewDetail(){const s=D.strategies.find(x=>x.id===detailId),p=D.paper;
   <span class="yr mono">${y}</span><div class="track">
   <div class="fill" style="background:${v>=0?'var(--long)':'var(--short)'};${v>=0?'left:50%':'right:50%'};width:${Math.abs(v)/maxY*50}%"></div></div>
   <span class="val mono ${cls(v)}">${pct(v,1)}</span></div>`).join('')}</div>
- <h2 style="margin-top:32px">这个策略是怎么玩的</h2>
- <p class="desc">${s.desc}</p>
  ${s.caveat?`<p class="warn">⚠ ${s.caveat}</p>`:''}
  </section>`}
 function viewCompare(){const years=[...new Set(D.strategies.flatMap(s=>Object.keys(s.yearly)))].sort();
@@ -354,9 +394,11 @@ function render(){document.querySelectorAll('.tab').forEach(b=>b.classList.toggl
  $('app').innerHTML=detailId?viewDetail():tab==='market'?viewMarket():tab==='compare'?viewCompare():viewPaper();
  requestAnimationFrame(()=>{
   if(detailId){const s=D.strategies.find(x=>x.id===detailId);
-   if(s)lineChart($('big'),[{curve:s.curve,color:s.total>=0?'#5fd68f':'#f28b82',width:2}],logScale,288);}
+   const bench=D.strategies.find(x=>x.status_key==='benchmark');
+   if(s)lineChart($('big'),[{curve:s.curve,color:s.total>=0?'#3ddc97':'#f28b82',width:1.8},
+    ...(bench&&bench.id!==s.id?[{curve:bench.curve,color:'#7d8aa5',width:1.5}]:[])],logScale,260);}
   else if(tab==='market'){sorted().forEach(s=>{const a=$('sp-'+s.id),b=$('spm-'+s.id);
-   if(a&&a.offsetWidth)spark(a,s.curve,s.total>=0,44);
+   if(a&&a.offsetWidth)spark(a,s.curve,s.total>=0,26);
    if(b&&b.offsetWidth)spark(b,s.curve,s.total>=0,52);});}
   else if(tab==='compare'){lineChart($('big'),D.strategies.map((s,i)=>({curve:s.curve,
    color:COLORS[i%COLORS.length],width:s.id===D.paper_strategy_id?2.8:1.8,
