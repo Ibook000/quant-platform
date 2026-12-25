@@ -16,6 +16,36 @@ def call(method, path, body=None):
     except Exception: data = payload
     return int(status), data
 
+def sync_paper_state():
+    """Local engine state is the source deploy uploads; never ship a stale copy.
+
+    GitHub Actions advances the repo's paper_state.json on the same 08:13
+    schedule. Without this sync deploy.py re-uploaded the old local
+    paper_state.json and could roll the repo state back a day.
+    Returns the local last_decision (or None).
+    """
+    local_engine = os.path.join(HERE, "..", "relative_strength_model",
+                                "paper", "state.json")
+    target = os.path.join(HERE, "paper_state.json")
+    if not os.path.exists(local_engine):
+        return None
+    engine = json.load(open(local_engine))
+    current = json.load(open(target)) if os.path.exists(target) else {}
+    if str(engine.get("last_decision")) >= str(current.get("last_decision")):
+        json.dump(engine, open(target, "w"), ensure_ascii=False, indent=1)
+        print("paper_state synced from local engine:",
+              engine.get("last_decision"), round(engine.get("equity", 0), 2))
+    return engine.get("last_decision")
+
+def repo_paper_decision():
+    st, cur = call("GET", f"/repos/{OWNER}/{REPO}/contents/paper_state.json")
+    if st != 200:
+        return None
+    try:
+        return json.loads(base64.b64decode(cur["content"])).get("last_decision")
+    except Exception:
+        return None
+
 def upload(fname):
     content = base64.b64encode(open(os.path.join(HERE, fname), "rb").read()).decode()
     st, cur = call("GET", f"/repos/{OWNER}/{REPO}/contents/{fname}")
@@ -42,6 +72,14 @@ if __name__ == "__main__":
     files += ["requirements.txt"] + sorted(
         os.path.relpath(p, HERE) for p in _glob.glob(os.path.join(HERE, "research", "**", "*"), recursive=True)
         if os.path.isfile(p))
+    local_decision = sync_paper_state()
+    remote_decision = repo_paper_decision()
+    if local_decision and remote_decision and str(remote_decision) > str(local_decision):
+        # Actions already advanced past the local engine: uploading local
+        # data.json/paper_state.json would roll the site and state back.
+        print(f"repo paper state {remote_decision} newer than local "
+              f"{local_decision}; skipping data.json and paper_state.json")
+        files = [f for f in files if f not in ("data.json", "paper_state.json")]
     ok = all([upload(f) for f in files])
     st, res = call("GET", f"/repos/{OWNER}/{REPO}/pages")
     if st == 404:
