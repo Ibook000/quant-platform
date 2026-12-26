@@ -12,6 +12,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 import rank_model as rm, vol_model as vm
+from position_pnl import enrich_paper, fetch_prices
 EXTRA = ['oi_chg1','oi_chg3','oi_chg7','log_top_pos','top_pos_chg3','log_acct_ratio',
          'taker_imb1','taker_imb3','taker_imb7','log_oi_dollar']
 from sklearn.linear_model import Ridge
@@ -262,6 +263,13 @@ def main():
                 ranking=state['ranking'], trades=state['trades'][-50:], coins=COINS)
     # rebuild data.json from registry + existing curves + fresh dashboard
     data = json.load(open(os.path.join(ROOT, 'data.json')))
+    # per-position floating PnL vs latest Binance price
+    _prices = fetch_prices([p['coin'] for p in dash['positions']] +
+                           [p['coin'] for v in data.get('papers', {}).values()
+                            for p in v.get('positions', [])])
+    enrich_paper(dash, _prices)
+    for _v in data.get('papers', {}).values():
+        enrich_paper(_v, _prices)
     data['paper'] = dash; data['updated_at'] = dash['updated_at']
     json.dump(data, open(os.path.join(ROOT, 'data.json'), 'w'), ensure_ascii=False)
     print('done', dash['last_decision'], dash['equity'], dash['total_return_pct'])
