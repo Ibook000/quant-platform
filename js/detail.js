@@ -33,11 +33,15 @@ function viewDetail(){const s=D.strategies.find(x=>x.id===detailId);const p=(D.p
   <button class="${posTab==='trades'?'on':''}" onclick="posTab='trades';render()">成交记录</button></div>
  <div class="tablewrap" style="margin-top:16px">
  ${posTab==='positions'
-  ?`<table class="dtable"><tr><th style="width:40%">标的</th><th style="width:20%">方向</th><th>持仓均价</th><th>仓位</th></tr>
+  ?`<table class="dtable"><tr><th>标的</th><th>方向</th><th>仓位</th><th>开仓均价</th><th>现价</th><th>浮动盈亏</th></tr>
     ${p.positions.map(x=>`<tr><td>${x.coin}</td>
      <td class="${x.side==='long'?'pos':'neg'}">${x.side==='long'?'做多':'做空'}</td>
-     <td class="mono">${price(x.price)}</td>
-     <td class="mono dim">${money(Math.abs(x.amount))}（${Math.abs(x.weight_pct).toFixed(1)}%）</td></tr>`).join('')}</table>`
+     <td class="mono dim">${money(Math.abs(x.amount))}（${Math.abs(x.weight_pct).toFixed(1)}%）</td>
+     <td class="mono">${price(x.entry_price??x.price)}</td>
+     <td class="mono">${x.current_price==null?'—':price(x.current_price)}</td>
+     <td class="mono ${cls(x.pnl_usd)}" style="font-weight:600">${x.pnl_usd==null?'—':money(x.pnl_usd)+'（'+pct(x.pnl_pct)+'）'}</td></tr>`).join('')}
+    ${p.floating_pnl_usd==null?'':`<tr><td colspan="5" class="dim">浮动盈亏合计（自最近调仓价${p.price_updated_at?'，现价 '+p.price_updated_at:''}）</td>
+     <td class="mono ${cls(p.floating_pnl_usd)}" style="font-weight:600">${money(p.floating_pnl_usd)}</td></tr>`}</table>`
   :`<table class="dtable"><tr><th>时间</th><th>标的</th><th>方向</th><th>仓位变化</th><th>状态</th></tr>
     ${[...p.trades].reverse().slice(0,30).map(t=>`<tr>
      <td class="mono dim" style="font-size:13px">${t.date}</td><td>${t.coin}</td>
