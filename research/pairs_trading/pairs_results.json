@@ -1,0 +1,304 @@
+{
+ "btc_eth_entry1.5": {
+  "total_pct": -26.3,
+  "annual_pct": -5.9,
+  "sharpe": -0.32,
+  "maxdd_pct": -43.5,
+  "yearly_pct": {
+   "2022": -9.8,
+   "2023": 12.3,
+   "2024": 6.0,
+   "2025": -29.5,
+   "2026": -2.5
+  },
+  "trades_all_period": 43,
+  "win_rate_pct": 60.5,
+  "avg_hold_days": 27.8,
+  "exposure_pct": 62.9
+ },
+ "btc_eth_entry2.0": {
+  "total_pct": -24.9,
+  "annual_pct": -5.6,
+  "sharpe": -0.31,
+  "maxdd_pct": -36.5,
+  "yearly_pct": {
+   "2022": -9.1,
+   "2023": 3.5,
+   "2024": 4.9,
+   "2025": -22.4,
+   "2026": -1.9
+  },
+  "trades_all_period": 33,
+  "win_rate_pct": 63.6,
+  "avg_hold_days": 33.0,
+  "exposure_pct": 57.4
+ },
+ "btc_eth_entry2.5": {
+  "total_pct": -3.6,
+  "annual_pct": -0.7,
+  "sharpe": -0.01,
+  "maxdd_pct": -17.2,
+  "yearly_pct": {
+   "2022": -10.1,
+   "2023": 4.7,
+   "2024": 6.7,
+   "2025": -2.2,
+   "2026": -1.9
+  },
+  "trades_all_period": 21,
+  "win_rate_pct": 61.9,
+  "avg_hold_days": 29.1,
+  "exposure_pct": 33.6
+ },
+ "rolling5_entry1.5": {
+  "total_pct": -3.5,
+  "annual_pct": -0.7,
+  "sharpe": -0.01,
+  "maxdd_pct": -33.1,
+  "yearly_pct": {
+   "2022": 9.3,
+   "2023": -12.9,
+   "2024": -16.1,
+   "2025": 4.3,
+   "2026": 15.8
+  },
+  "trades": 244,
+  "win_rate_pct": 67.6,
+  "avg_hold_days": 19.0,
+  "active_day_pct": 97.4
+ },
+ "rolling5_entry2.0": {
+  "total_pct": -12.8,
+  "annual_pct": -2.7,
+  "sharpe": -0.23,
+  "maxdd_pct": -31.8,
+  "yearly_pct": {
+   "2022": 11.4,
+   "2023": -16.7,
+   "2024": -14.6,
+   "2025": 2.2,
+   "2026": 7.7
+  },
+  "trades": 167,
+  "win_rate_pct": 59.9,
+  "avg_hold_days": 21.7,
+  "active_day_pct": 91.0
+ },
+ "selections_sample": [
+  [
+   "2022-01-01",
+   [
+    [
+     "LTC",
+     "BCH",
+     0.879
+    ],
+    [
+     "BTC",
+     "ETH",
+     0.823
+    ],
+    [
+     "UNI",
+     "AAVE",
+     0.822
+    ],
+    [
+     "LINK",
+     "DOT",
+     0.778
+    ],
+    [
+     "XRP",
+     "TRX",
+     0.753
+    ]
+   ]
+  ],
+  [
+   "2022-12-27",
+   [
+    [
+     "BTC",
+     "ETH",
+     0.884
+    ],
+    [
+     "ADA",
+     "DOT",
+     0.853
+    ],
+    [
+     "AVAX",
+     "NEAR",
+     0.845
+    ],
+    [
+     "UNI",
+     "AAVE",
+     0.842
+    ],
+    [
+     "BNB",
+     "SOL",
+     0.798
+    ]
+   ]
+  ],
+  [
+   "2023-12-22",
+   [
+    [
+     "BTC",
+     "ETH",
+     0.772
+    ],
+    [
+     "ADA",
+     "DOT",
+     0.743
+    ],
+    [
+     "UNI",
+     "AAVE",
+     0.663
+    ],
+    [
+     "LTC",
+     "BCH",
+     0.637
+    ],
+    [
+     "SOL",
+     "AVAX",
+     0.612
+    ]
+   ]
+  ],
+  [
+   "2024-12-16",
+   [
+    [
+     "BTC",
+     "ETH",
+     0.797
+    ],
+    [
+     "LINK",
+     "AVAX",
+     0.788
+    ],
+    [
+     "BNB",
+     "BCH",
+     0.747
+    ],
+    [
+     "ADA",
+     "DOT",
+     0.733
+    ],
+    [
+     "UNI",
+     "AAVE",
+     0.693
+    ]
+   ]
+  ],
+  [
+   "2025-12-11",
+   [
+    [
+     "ADA",
+     "DOT",
+     0.895
+    ],
+    [
+     "ETH",
+     "DOGE",
+     0.873
+    ],
+    [
+     "LINK",
+     "AAVE",
+     0.839
+    ],
+    [
+     "NEAR",
+     "LTC",
+     0.807
+    ],
+    [
+     "BTC",
+     "SOL",
+     0.795
+    ]
+   ]
+  ],
+  [
+   "2026-12-06",
+   [
+    [
+     "BTC",
+     "ETH",
+     0.875
+    ],
+    [
+     "XRP",
+     "DOGE",
+     0.875
+    ],
+    [
+     "BNB",
+     "SOL",
+     0.793
+    ],
+    [
+     "LINK",
+     "LTC",
+     0.756
+    ],
+    [
+     "ADA",
+     "DOT",
+     0.694
+    ]
+   ]
+  ]
+ ],
+ "weekly_corr": {
+  "vs_btc": -0.158,
+  "vs_cross_sectional_16coin": -0.167,
+  "weeks": 260
+ },
+ "rolling5_entry2.5": {
+  "total_pct": -3.9,
+  "annual_pct": -0.8,
+  "sharpe": -0.06,
+  "maxdd_pct": -26.1,
+  "yearly_pct": {
+   "2022": 7.8,
+   "2023": -13.8,
+   "2024": -10.8,
+   "2025": 6.9,
+   "2026": 8.4
+  },
+  "trades": 120,
+  "win_rate_pct": 59.2,
+  "avg_hold_days": 19.7,
+  "active_day_pct": 73.0
+ },
+ "rolling5_entry2.0_z30": {
+  "total_pct": -14.7,
+  "annual_pct": -3.1,
+  "sharpe": -0.28,
+  "maxdd_pct": -30.7,
+  "yearly_pct": {
+   "2022": 0.8,
+   "2023": -14.3,
+   "2024": -13.7,
+   "2025": 12.9,
+   "2026": 1.3
+  }
+ }
+}
