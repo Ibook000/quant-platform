@@ -1,4 +1,4 @@
-let D=null,tab='market',detailId=null,sortKey='total',showAbout=false,logScale=false,hidden=new Set();
+let D=null,tab='market',detailId=null,sortKey='total',showAbout=false,logScale=false,hiddenSet=new Set();
 const COLORS=['#8cb31d','#5b8fc9','#c47f17','#9b7ec9','#8a93a6','#3aa6a0','#e05d4f','#b8860b'];
 const STATUS={paper_trading:'模拟盘运行中',backtest_only:'仅回测',benchmark:'对照基准',archived:'已淘汰·留作对比'};
 const $=id=>document.getElementById(id);
