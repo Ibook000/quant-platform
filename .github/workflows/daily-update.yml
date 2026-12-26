@@ -20,18 +20,22 @@ jobs:
       - name: Cache filtered market data
         uses: actions/cache@v4
         with:
-          path: data_cache
+          path: |
+            data_cache
+            data_cache_st
           key: market-data-${{ github.run_id }}
           restore-keys: |
             market-data-
       - name: Install deps
         run: pip install -q pandas numpy scikit-learn pyarrow lightgbm matplotlib
       - name: Update paper portfolio and site data
-        run: python strategy/update_github.py
+        run: |
+          python strategy/update_github.py
+          python strategy/supertrend_paper.py
       - name: Commit updated data
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data.json paper_state.json
+          git add data.json paper_state.json paper_state_supertrend.json
           git diff --cached --quiet || git commit -m "daily update $(date -u +%F)"
           git push
