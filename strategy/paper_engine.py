@@ -144,6 +144,11 @@ def main():
               history=state['history'],positions=state['positions'],
               ranking=state['ranking'],trades=state['trades'][-50:],
               coins=COINS)
+    try:
+        from position_pnl import enrich_paper
+        enrich_paper(dash)  # per-position floating PnL vs latest price
+    except Exception as e:
+        print('position pnl skipped:', e)
     json.dump(dash,open(DASH,'w'),ensure_ascii=False,indent=1)
     print(json.dumps({k:dash[k] for k in ['updated_at','last_decision','equity','total_return_pct']},ensure_ascii=False))
 
