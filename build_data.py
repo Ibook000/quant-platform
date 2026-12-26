@@ -21,12 +21,12 @@ for s in reg["strategies"]:
     strategies.append(s)
 
 path = os.path.join(HERE, "data.json")
-papers = {}
+papers = {}; btc_daily = []
 try:
-    papers = json.load(open(path)).get("papers", {})
+    old = json.load(open(path)); papers = old.get("papers", {}); btc_daily = old.get("btc_daily", [])
 except Exception:
     pass
 out = {"updated_at": dash.get("updated_at"), "paper_strategy_id": reg.get("paper_strategy_id"),
-       "strategies": strategies, "paper": dash, "papers": papers}
+       "strategies": strategies, "paper": dash, "papers": papers, "btc_daily": btc_daily}
 json.dump(out, open(path, "w"), ensure_ascii=False)
 print("wrote", path, os.path.getsize(path), len(strategies), "strategies")
