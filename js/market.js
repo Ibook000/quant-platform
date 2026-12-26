@@ -6,7 +6,7 @@ function viewMarket(){const p=D.paper;
  const list=sorted().filter(s=>s.name.includes(query));
  return `<section>
  <h1>策略广场</h1>
- <p class="sub">浏览公开的量化策略，点击查看详情。回测 2022–2026 · $1,000 起算，已扣手续费和资金费。</p>
+ <p class="sub">回测 2022–2026 · $1,000 起算 · 已扣手续费与资金费</p>
  <div style="margin-top:24px;display:flex;gap:10px;flex-wrap:wrap;align-items:center">
   <div class="searchwrap"><span>⌕</span>
   <input class="search" aria-label="搜索策略" placeholder="搜索策略…" value="${query}" oninput="query=this.value;render();const i=document.querySelector('.search');i.focus();i.setSelectionRange(i.value.length,i.value.length)"></div>
