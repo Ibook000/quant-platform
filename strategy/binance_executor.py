@@ -47,8 +47,12 @@ class Binance:
 
     def positions(self):
         rows = self._call("GET", "/fapi/v2/positionRisk", signed=True)
-        return {r["symbol"]: float(r["positionAmt"]) for r in rows
-                if abs(float(r["positionAmt"])) > 0}
+        return {(r["symbol"], r.get("positionSide", "BOTH")): float(r["positionAmt"])
+                for r in rows if abs(float(r["positionAmt"])) > 0}
+
+    def hedge_mode(self):
+        return bool(self._call("GET", "/fapi/v1/positionSide/dual",
+                               signed=True).get("dualSidePosition"))
 
     def prices(self):
         rows = self._call("GET", "/fapi/v1/ticker/price")
@@ -65,10 +69,11 @@ class Binance:
                 min_notional=float(f.get("MIN_NOTIONAL", {}).get("notional", 5)))
         return out
 
-    def order(self, symbol, side, qty, reduce_only=False):
-        return self._call("POST", "/fapi/v1/order", dict(
-            symbol=symbol, side=side, type="MARKET", quantity=qty,
-            reduceOnly=str(reduce_only).lower()), signed=True)
+    def order(self, symbol, side, qty, position_side=None):
+        params = dict(symbol=symbol, side=side, type="MARKET", quantity=qty)
+        if position_side:
+            params["positionSide"] = position_side
+        return self._call("POST", "/fapi/v1/order", params, signed=True)
 
 
 def target_weights(source):
@@ -124,26 +129,35 @@ def main():
         capital = 1000.0
         print("no keys: sizing against 1000 USDT for dry-run display")
 
+    hedge = bn.hedge_mode() if (key and secret) else False
+    print("position mode:", "hedge" if hedge else "one-way")
     plan = []
-    symbols = {SYMBOL.get(c, c + "USDT") for c in weights} | set(current)
+    symbols = {SYMBOL.get(c, c + "USDT") for c in weights} | {s for s, _ in current}
     for sym in sorted(symbols):
         coin = next((c for c, s2 in SYMBOL.items() if s2 == sym), sym[:-4])
         price = prices.get(sym)
         if not price:
             print("skip (no price):", sym); continue
         target_qty = weights.get(coin, 0) * capital / price
-        cur_qty = current.get(sym, 0.0)
-        diff = target_qty - cur_qty
+        if hedge:
+            cur_long = current.get((sym, "LONG"), 0.0)
+            cur_short = current.get((sym, "SHORT"), 0.0)
+            legs = [("LONG", max(target_qty, 0) - cur_long),
+                    ("SHORT", min(target_qty, 0) - cur_short)]
+        else:
+            legs = [(None, target_qty - current.get((sym, "BOTH"), 0.0))]
         f = filters.get(sym, dict(step=0.001, min_qty=0.001, min_notional=5))
-        steps = int(abs(diff) / f["step"])
-        qty = round(steps * f["step"], 8)
-        if qty < f["min_qty"] or qty * price < f["min_notional"]:
-            continue
-        plan.append((sym, "BUY" if diff > 0 else "SELL", qty, qty * price))
-    for sym, side, qty, notional in plan:
-        print(f"{'ORDER' if args.execute else 'DRY-RUN'} {side} {qty} {sym} (~{notional:.2f} USDT)")
+        for pos_side, diff in legs:
+            steps = int(abs(diff) / f["step"])
+            qty = round(steps * f["step"], 8)
+            if qty < f["min_qty"] or qty * price < max(f["min_notional"], 50):
+                continue
+            plan.append((sym, "BUY" if diff > 0 else "SELL", qty, qty * price, pos_side))
+    for sym, side, qty, notional, pos_side in plan:
+        print(f"{'ORDER' if args.execute else 'DRY-RUN'} {side} {qty} {sym} "
+              f"{pos_side or ''} (~{notional:.2f} USDT)")
         if args.execute:
-            res = bn.order(sym, side, qty)
+            res = bn.order(sym, side, qty, pos_side)
             print("  ->", res.get("orderId"), res.get("status"))
     if not plan:
         print("already at target, nothing to do")
