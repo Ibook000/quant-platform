@@ -66,7 +66,8 @@ if __name__ == "__main__":
              "build_data.py", "deploy.py",
              "strategy/rank_model.py", "strategy/user_universe_variant.py",
              "strategy/largecap_oi_taker_variant.py", "strategy/paper_engine.py",
-             "strategy/vol_model.py", "strategy/update_github.py",
+             "strategy/vol_model.py", "strategy/update_github.py", "strategy/supertrend_paper.py",
+             "paper_state_supertrend.json",
              "paper_state.json", ".github/workflows/daily-update.yml"]
     import glob as _glob
     files += ["requirements.txt"] + sorted(
