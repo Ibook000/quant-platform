@@ -20,8 +20,13 @@ for s in reg["strategies"]:
     s["annual"] = round(((1 + s["total"]/100) ** 0.2 - 1) * 100, 1) if s.get("total") is not None and s["total"] > -100 else None
     strategies.append(s)
 
-out = {"updated_at": dash.get("updated_at"), "paper_strategy_id": reg.get("paper_strategy_id"),
-       "strategies": strategies, "paper": dash}
 path = os.path.join(HERE, "data.json")
+papers = {}
+try:
+    papers = json.load(open(path)).get("papers", {})
+except Exception:
+    pass
+out = {"updated_at": dash.get("updated_at"), "paper_strategy_id": reg.get("paper_strategy_id"),
+       "strategies": strategies, "paper": dash, "papers": papers}
 json.dump(out, open(path, "w"), ensure_ascii=False)
 print("wrote", path, os.path.getsize(path), len(strategies), "strategies")
