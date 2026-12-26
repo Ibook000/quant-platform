@@ -241,11 +241,6 @@ function viewMarket(){const p=D.paper;
    <div><span class="dirpill ${s.topk?'ls':'bt'}">${s.topk?'多空':'做多'}</span></div>
   </button>`}).join('')||'<p class="dim" style="padding:16px;font-size:14px;margin:0">没有匹配的策略。</p>'}
  </div>
- <p class="foot-note">收益率是回测收益：拿 2022–2026 年历史数据假装交易算出来的，不代表未来。标着模拟盘的策略还在用 $1,000 假钱实时跟踪。夏普 = 赚的钱除以晃的程度，越高越稳；最大回撤 = 从最高点最多跌多少。</p>
- <div class="addbox"><h2>＋ 添加新策略</h2>
- <p>想试新想法时，直接在聊天里告诉 Muse 就行：说清策略思路（比如趋势跟随、RSI 背离、突破买入）、想看哪些币、多久调一次仓。Muse 会先回测 2022–2026、扣掉手续费和资金费，再把成绩和净值曲线放进这个广场，和上面的策略一起对比；表现过关的还可以开模拟盘跟踪。</p>
- <p>提醒：试的版本越多，越容易碰巧试出一个历史成绩好看的。判断新策略时多看它每一年是否都站得住、回撤深不深，别只盯总收益。</p>
- <button class="linkbtn" onclick="go('paper')">查看正在运行的模拟盘：${money(p.equity)}（${pct(p.total_return_pct)}）→</button></div>
  </section>`}
 let detailTab='backtest',posTab='positions';
 function viewDetail(){const s=D.strategies.find(x=>x.id===detailId);const p=(D.papers||{})[detailId]||(detailId===D.paper_strategy_id?D.paper:null);
@@ -313,18 +308,14 @@ function viewCompare(){const years=[...new Set(D.strategies.flatMap(s=>Object.ke
   onclick="hidden.has('${s.id}')?hidden.delete('${s.id}'):hidden.add('${s.id}');render()">
   <span class="cdot" style="background:${COLORS[i%COLORS.length]}"></span>${s.name}</button>`).join('')}</div>
  <canvas id="big" style="margin-top:12px"></canvas>
- <p class="foot-note">点上面的名字可以隐藏/显示某条线。灰色虚线是只买 BTC 不动。</p>
- <h2 style="margin-top:32px">逐年收益</h2>
- <p class="sub">哪一年赚钱、哪一年亏钱。好策略不该只靠某一年。点策略名看详情。</p>
- <div class="heat"><div class="hgrid" style="grid-template-columns:minmax(84px,1.4fr) repeat(${years.length},1fr)">
- <div class="hn dim" style="font-size:12px">策略</div>
- ${years.map(y=>`<div class="mono dim" style="font-size:12px">${y}</div>`).join('')}
- ${D.strategies.map((s,i)=>`<button class="hn" onclick="openDetail('${s.id}')">
-   <span class="cdot" style="background:${COLORS[i%COLORS.length]};flex-shrink:0"></span>${s.name}</button>
-  ${years.map(y=>{const v=s.yearly[y];return `<div class="hcell mono ${cls(v)}"
-   style="background:${v==null?'transparent':`color-mix(in srgb,${v>=0?'#4caf7d':'#e05d4f'} ${Math.min(Math.abs(v)/60,1)*38}%,transparent)`}">${v==null?'—':(v>0?'+':'')+Math.round(v)+'%'}</div>`}).join('')}`).join('')}
- </div></div></section>`}
-function viewPaper(){const p=D.paper,h=p.history;
+ </section>`}
+let paperId=null;
+function paperList(){const out=[{id:D.paper_strategy_id,p:D.paper}];
+ Object.entries(D.papers||{}).forEach(([id,p])=>{if(id!==D.paper_strategy_id)out.push({id,p})});return out}
+function viewPaper(){const list=paperList();
+ if(!paperId||!list.find(x=>x.id===paperId))paperId=list[0].id;
+ const p=list.find(x=>x.id===paperId).p,h=p.history;
+ const strat=D.strategies.find(s=>s.id===paperId)||{};const topk=strat.topk||4;
  const eqs=h.map(x=>x.equity);let peak=-1e18,maxdd=0;
  eqs.forEach(v=>{peak=Math.max(peak,v);maxdd=Math.min(maxdd,(v/peak-1)*100)});
  const pnls=h.map(x=>x.pnl_pct),best=Math.max(...pnls),worst=Math.min(...pnls);
@@ -341,6 +332,8 @@ function viewPaper(){const p=D.paper,h=p.history;
  const stat=(l,v,hint,c='')=>`<div class="card"><div class="l">${l}</div>
   <div class="v mono ${c}">${v}</div>${hint?`<div class="h">${hint}</div>`:''}</div>`;
  return `<section>
+ <div class="utabs" style="margin:0 0 18px">${list.map(x=>{const s=D.strategies.find(y=>y.id===x.id);
+  return `<button class="${x.id===paperId?'on':''}" onclick="paperId='${x.id}';render()">${s?s.name:x.id} · ${money(x.p.equity)}</button>`}).join('')}</div>
  <div style="display:flex;justify-content:space-between;gap:12px;align-items:flex-start">
  <div><p class="sub" style="margin:0">模拟盘总资产 · 本金 $1,000.00（假钱，不下真单）</p>
  <div class="big mono">${money(p.equity)}</div>
@@ -361,19 +354,19 @@ function viewPaper(){const p=D.paper,h=p.history;
  ${stat('净仓位',((p.long_gross-p.short_gross)*100>=0?'+':'')+((p.long_gross-p.short_gross)*100).toFixed(1)+'%','多空相抵后偏向哪边')}
  </div>
  <h2 style="margin-top:24px">现在持有啥</h2>
- <p class="sub">买入（做多）分数最高的 4 个，卖空（做空）分数最低的 4 个。做空就是赌它跌，跌了赚钱、涨了亏钱。</p>
+ <p class="sub">买入（做多）排名最前的 ${topk} 个，卖空（做空）排名最后的 ${topk} 个。做空就是赌它跌，跌了赚钱、涨了亏钱。</p>
  ${group('做多（买入）',longs,'var(--long)')}${group('做空（卖空）',shorts,'var(--short)')}
  <h2 style="margin-top:24px">${p.coins.length} 个币今日排名</h2>
- <p class="sub">模型每天半夜给每个币打分：分越高，接下来 5 天越可能比其他币强。前 4 名买入，后 4 名做空，中间 8 个不碰。</p>
- <div class="panel">${p.ranking.map((x,i)=>{const act=i<4?['买入','pos']:i>=p.ranking.length-4?['做空','neg']:['不碰','dim'];
-  return `<div class="rankrow" style="background:${i<4?'rgba(95,214,143,.1)':i>=p.ranking.length-4?'#33211e':'transparent'}">
+ <p class="sub">每天按策略规则给每个币排名：越靠前越强。前 ${topk} 名买入，后 ${topk} 名做空，中间的不碰。</p>
+ <div class="panel">${p.ranking.map((x,i)=>{const act=i<topk?['买入','pos']:i>=p.ranking.length-topk?['做空','neg']:['不碰','dim'];
+  return `<div class="rankrow" style="background:${i<topk?'rgba(95,214,143,.1)':i>=p.ranking.length-topk?'#33211e':'transparent'}">
   <span class="no mono">${i+1}</span><span class="coin mono">${x.coin}</span>
   <div class="scorebar"><i style="background:${x.score>=0?'var(--long)':'var(--short)'};${x.score>=0?'left:50%':'right:50%'};width:${Math.abs(x.score)/maxScore*50}%"></i></div>
   <span class="mono ${cls(x.score)}" style="width:64px;text-align:right;font-size:14px">${x.score.toFixed(3)}</span>
   <span class="mono dim price" style="width:80px;text-align:right;font-size:12px">${price(x.price)}</span>
   <span class="${act[1]}" style="width:40px;text-align:right;font-size:12px;font-weight:500">${act[0]}</span></div>`}).join('')}</div>
  <h2 style="margin-top:24px">调仓记录</h2>
- <p class="sub">每天只换五分之一的仓位，所以每天的单子都不大。</p>
+ <p class="sub">每天调仓一次，还在名单里的币继续拿着，跌出名单才换。</p>
  <div class="panel">${p.trades.length?[...p.trades].reverse().slice(0,30).map(t=>
   `<div class="traderow"><span class="mono dim" style="font-size:12px">${t.date.slice(5)}</span>
   <span class="mono" style="width:56px;font-weight:600">${t.coin}</span>
@@ -381,14 +374,8 @@ function viewPaper(){const p=D.paper,h=p.history;
   <span class="mono ${t.amount>0?'pos':'neg'}">${t.amount>0?'买':'卖'} ${money(Math.abs(t.amount))}</span></div>`).join('')
   :`<p class="dim" style="padding:12px;font-size:14px;margin:0">还没有调仓记录。</p>`}</div>
  <div class="panel" style="padding:16px;margin-top:24px"><h2>这个策略是怎么玩的</h2>
- <ol class="how">
- <li><b>只看 ${p.coins.length} 个币</b>：${p.coins.join('、')}，都是你选的。</li>
- <li><b>每天半夜打分</b>：模型看每个币最近的涨跌、波动、成交量、资金费率和持仓拥挤程度，预测接下来 5 天扣掉大盘影响后谁强谁弱。</li>
- <li><b>买前 4、空后 4</b>：分数最高的买入，最低的做空，中间的不碰。</li>
- <li><b>钱分 5 份轮流换</b>：每份拿 5 天，每天只换最老的那五分之一，省手续费。</li>
- <li><b>仓位配平</b>：稳的币多买、晃的少买；做多和做空按对大盘的敏感度配平，总仓位约等于本金，不加杠杆。</li>
- <li><b>费用照算</b>：手续费按 0.03% 扣，资金费率照付照收。</li></ol>
- <p class="dim" style="margin-top:12px;font-size:14px;line-height:24px">提醒：这是假钱模拟盘。名单是手工挑的，回测可能虚高；真钱之前，先看它在模拟盘活过几个月。</p></div>
+ <p class="dim" style="margin-top:8px;font-size:14px;line-height:24px">${strat.desc||''}</p>
+ <p class="dim" style="margin-top:8px;font-size:14px;line-height:24px">假钱模拟盘，本金 $1,000，不下真单。手续费按 0.03% 扣，资金费率照付照收。${strat.caveat||''}</p></div>
  </section>`}
 function render(){document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('on',b.dataset.tab===tab));
  $('app').innerHTML=detailId?viewDetail():tab==='market'?viewMarket():tab==='compare'?viewCompare():viewPaper();
@@ -411,9 +398,9 @@ function render(){document.querySelectorAll('.tab').forEach(b=>b.classList.toggl
   else if(tab==='compare'){lineChart($('big'),D.strategies.map((s,i)=>({curve:s.curve,
    color:COLORS[i%COLORS.length],width:s.id===D.paper_strategy_id?2.8:1.8,
    dash:s.status_key==='benchmark'})).filter((s,i)=>!hidden.has(D.strategies[i].id)),logScale,288);}
-  else if(tab==='paper'){const h=D.paper.history;
+  else if(tab==='paper'){const pp=(paperList().find(x=>x.id===paperId)||paperList()[0]).p;const h=pp.history;
    const curve=h.length>1?h.map(x=>({date:x.date,equity:x.equity}))
-    :[{date:D.paper.start_date,equity:1000},{date:D.paper.last_decision,equity:D.paper.equity}];
+    :[{date:pp.start_date,equity:1000},{date:pp.last_decision,equity:pp.equity}];
    lineChart($('paperchart'),[{curve,color:'#4caf7d',width:2.5}],false,208);}
  });}
 function go(t){tab=t;detailId=null;render();window.scrollTo(0,0)}
