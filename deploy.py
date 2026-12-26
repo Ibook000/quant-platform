@@ -67,6 +67,7 @@ if __name__ == "__main__":
              "strategy/rank_model.py", "strategy/user_universe_variant.py",
              "strategy/largecap_oi_taker_variant.py", "strategy/paper_engine.py",
              "strategy/vol_model.py", "strategy/update_github.py", "strategy/supertrend_paper.py",
+             "strategy/position_pnl.py",
              "paper_state_supertrend.json",
              "paper_state.json", ".github/workflows/daily-update.yml",
              "strategy/binance_executor.py", ".github/workflows/trade-testnet.yml"]
