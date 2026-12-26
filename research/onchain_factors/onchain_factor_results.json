@@ -1,0 +1,210 @@
+{
+ "coverage": {
+  "TRX": "2020-01-01..2026-12-25",
+  "BNB": "series ended 2019-04-22 (stale)",
+  "ZEC": "2020-01-01..2026-12-25",
+  "HYPE": "no active-address series (price only)",
+  "BTC": "2020-01-01..2026-12-25",
+  "ETH": "2020-01-01..2026-12-25",
+  "SOL": "no active-address series (price only)",
+  "XRP": "2020-01-01..2026-12-25",
+  "UNI": "2020-09-14..2026-12-25",
+  "DOGE": "2020-01-01..2026-12-25",
+  "SUI": "no active-address series (price only)",
+  "PEPE": "no active-address series (price only)",
+  "AAVE": "2020-09-24..2026-12-25",
+  "BCH": "2020-01-01..2026-12-25",
+  "LINK": "2020-01-01..2026-12-25",
+  "NEAR": "no active-address series (price only)"
+ },
+ "rank_ic": {
+  "2022-2024": {
+   "adr_act_7v30": {
+    "mean_ic": 0.04,
+    "t_stat": 3.76,
+    "n_days": 1096
+   },
+   "adr_act_chg7": {
+    "mean_ic": -0.0243,
+    "t_stat": -2.3,
+    "n_days": 1096
+   },
+   "tx_cnt_7v30": {
+    "mean_ic": 0.0203,
+    "t_stat": 1.98,
+    "n_days": 1096
+   },
+   "adr_bal_chg30": {
+    "mean_ic": 0.0314,
+    "t_stat": 3.03,
+    "n_days": 1096
+   },
+   "ex_netflow_7": {
+    "mean_ic": NaN,
+    "t_stat": NaN,
+    "n_days": 0
+   }
+  },
+  "2025-2026": {
+   "adr_act_7v30": {
+    "mean_ic": -0.0137,
+    "t_stat": -1.08,
+    "n_days": 719
+   },
+   "adr_act_chg7": {
+    "mean_ic": -0.0224,
+    "t_stat": -1.74,
+    "n_days": 719
+   },
+   "tx_cnt_7v30": {
+    "mean_ic": 0.0325,
+    "t_stat": 2.48,
+    "n_days": 719
+   },
+   "adr_bal_chg30": {
+    "mean_ic": -0.021,
+    "t_stat": -1.56,
+    "n_days": 719
+   },
+   "ex_netflow_7": {
+    "mean_ic": NaN,
+    "t_stat": NaN,
+    "n_days": 0
+   }
+  }
+ },
+ "walk_forward": {
+  "base32": {
+   "yearly": {
+    "2022": {
+     "total_pct": 10.1,
+     "sharpe": 0.57,
+     "max_dd_pct": -15.8
+    },
+    "2023": {
+     "total_pct": 4.6,
+     "sharpe": 0.34,
+     "max_dd_pct": -18.3
+    },
+    "2024": {
+     "total_pct": 9.3,
+     "sharpe": 0.46,
+     "max_dd_pct": -22.2
+    },
+    "2025": {
+     "total_pct": 63.0,
+     "sharpe": 2.29,
+     "max_dd_pct": -11.6
+    },
+    "2026": {
+     "total_pct": 47.0,
+     "sharpe": 2.12,
+     "max_dd_pct": -7.7
+    }
+   },
+   "score_ic": {
+    "2022": {
+     "mean_ic": 0.042,
+     "t_stat": 2.58,
+     "n_days": 365
+    },
+    "2023": {
+     "mean_ic": 0.0456,
+     "t_stat": 3.01,
+     "n_days": 365
+    },
+    "2024": {
+     "mean_ic": 0.0495,
+     "t_stat": 3.39,
+     "n_days": 366
+    },
+    "2025": {
+     "mean_ic": 0.1281,
+     "t_stat": 9.47,
+     "n_days": 365
+    },
+    "2026": {
+     "mean_ic": 0.0395,
+     "t_stat": 2.69,
+     "n_days": 354
+    }
+   },
+   "pooled_2022_2026": {
+    "total_pct": 201.5,
+    "sharpe": 1.13,
+    "max_dd_pct": -22.2
+   },
+   "pooled_2025_2026": {
+    "total_pct": 139.6,
+    "sharpe": 2.2,
+    "max_dd_pct": -11.6
+   }
+  },
+  "base32+onchain4": {
+   "yearly": {
+    "2022": {
+     "total_pct": 20.0,
+     "sharpe": 1.02,
+     "max_dd_pct": -14.2
+    },
+    "2023": {
+     "total_pct": 9.6,
+     "sharpe": 0.59,
+     "max_dd_pct": -16.9
+    },
+    "2024": {
+     "total_pct": 14.9,
+     "sharpe": 0.66,
+     "max_dd_pct": -21.0
+    },
+    "2025": {
+     "total_pct": 68.0,
+     "sharpe": 2.42,
+     "max_dd_pct": -11.9
+    },
+    "2026": {
+     "total_pct": 41.0,
+     "sharpe": 1.9,
+     "max_dd_pct": -6.7
+    }
+   },
+   "score_ic": {
+    "2022": {
+     "mean_ic": 0.0404,
+     "t_stat": 2.46,
+     "n_days": 365
+    },
+    "2023": {
+     "mean_ic": 0.0546,
+     "t_stat": 3.6,
+     "n_days": 365
+    },
+    "2024": {
+     "mean_ic": 0.0529,
+     "t_stat": 3.67,
+     "n_days": 366
+    },
+    "2025": {
+     "mean_ic": 0.133,
+     "t_stat": 9.98,
+     "n_days": 365
+    },
+    "2026": {
+     "mean_ic": 0.0151,
+     "t_stat": 1.03,
+     "n_days": 354
+    }
+   },
+   "pooled_2022_2026": {
+    "total_pct": 257.9,
+    "sharpe": 1.3,
+    "max_dd_pct": -21.0
+   },
+   "pooled_2025_2026": {
+    "total_pct": 136.8,
+    "sharpe": 2.18,
+    "max_dd_pct": -11.9
+   }
+  }
+ }
+}
