@@ -14,8 +14,9 @@ function viewPaper(){const list=paperList();
   <div class="gtitle" style="color:${color}">${title}</div>
   ${list.map(x=>{const mx=Math.max(...list.map(y=>Math.abs(y.weight_pct)));
    return `<div class="posrow"><div class="top"><span class="coin mono">${x.coin}</span>
-   <span class="mid mono">仓位 ${Math.abs(x.weight_pct).toFixed(1)}% · 分数 ${x.score.toFixed(3)} · ${price(x.price)}</span>
-   <span class="mono ${cls(x.amount)}" style="font-weight:600">${money(Math.abs(x.amount))}</span></div>
+   <span class="mid mono">仓位 ${Math.abs(x.weight_pct).toFixed(1)}% · 分数 ${x.score.toFixed(3)} · 开仓 ${price(x.entry_price??x.price)} · 现价 ${x.current_price==null?'—':price(x.current_price)}</span>
+   <span class="mono" style="font-weight:600;text-align:right">${money(Math.abs(x.amount))}<br>
+   <span class="${cls(x.pnl_usd)}" style="font-size:12.5px">${x.pnl_usd==null?'盈亏 —':(x.pnl_usd>=0?'盈利 ':'亏损 ')+money(x.pnl_usd)+'（'+pct(x.pnl_pct)+'）'}</span></span></div>
    <div class="bar"><i style="width:${Math.abs(x.weight_pct)/mx*100}%;background:${color}"></i></div></div>`}).join('')}</div>`:'';
  const maxScore=Math.max(...p.ranking.map(x=>Math.abs(x.score)),.001);
  const stat=(l,v,hint,c='')=>`<div class="card"><div class="l">${l}</div>
@@ -42,7 +43,8 @@ function viewPaper(){const list=paperList();
  ${stat('总仓位',Math.round((p.long_gross+p.short_gross)*100)+'%','不加杠杆，约等于本金')}
  ${stat('净仓位',((p.long_gross-p.short_gross)*100>=0?'+':'')+((p.long_gross-p.short_gross)*100).toFixed(1)+'%','多空相抵后偏向哪边')}
  </div>
- <h2 style="margin-top:24px">当前持仓</h2>
+ <h2 style="margin-top:24px">当前持仓${p.floating_pnl_usd==null?'':` <span class="mono ${cls(p.floating_pnl_usd)}" style="font-size:14px">浮动盈亏合计 ${money(p.floating_pnl_usd)}</span>`}</h2>
+ <p class="dim" style="margin:4px 0 0;font-size:12px">盈亏为自最近调仓价到现价的浮动盈亏${p.price_updated_at?'，现价更新于 '+p.price_updated_at:''}；已结算盈亏已计入总资产。</p>
  ${group('做多（买入）',longs,'var(--long)')}${group('做空（卖空）',shorts,'var(--short)')}
  <h2 style="margin-top:24px">${p.coins.length} 个币排名</h2>
  <div class="panel">${p.ranking.map((x,i)=>{const act=i<topk?['买入','pos']:i>=p.ranking.length-topk?['做空','neg']:['不碰','dim'];
