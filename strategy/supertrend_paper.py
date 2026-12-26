@@ -136,6 +136,9 @@ def main():
     data_path = os.path.join(ROOT, 'data.json')
     data = json.load(open(data_path))
     data.setdefault('papers', {})['supertrend_mcap10_top3'] = dash
+    btc = d[d.coin == 'BTC'].sort_values('bucket').tail(400)
+    data['btc_daily'] = [dict(date=str(r.bucket.date()), price=float(r.close))
+                         for r in btc.itertuples()]
     json.dump(data, open(data_path, 'w'), ensure_ascii=False)
     print('done', dash['equity'], dash['total_return_pct'])
 
