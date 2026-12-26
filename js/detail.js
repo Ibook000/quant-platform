@@ -45,9 +45,8 @@ function viewDetail(){const s=D.strategies.find(x=>x.id===detailId);const p=(D.p
      <td class="mono dim">${t.from_pct.toFixed(1)}% → ${t.to_pct.toFixed(1)}%（${money(Math.abs(t.amount))}）</td>
      <td class="dim">已成交</td></tr>`).join('')}</table>`}
  </div>
- <button class="primary" onclick="go('paper')">查看完整模拟盘（排名 / 调仓记录）→</button>`:''}
+ <button class="primary" onclick="go('paper')">查看完整模拟盘（排名 / 成交记录）→</button>`:''}
  ${showPaper?'':`<h2 style="margin-top:32px">逐年收益（回测）</h2>
- <p class="sub">哪一年赚钱、哪一年亏钱。好策略不该只靠某一年。</p>
  <div style="margin-top:12px">${years.map(([y,v])=>`<div class="ybar">
   <span class="yr mono">${y}</span><div class="track">
   <div class="fill" style="background:${v>=0?'var(--long)':'var(--short)'};${v>=0?'left:50%':'right:50%'};width:${Math.abs(v)/maxY*50}%"></div></div>
