@@ -37,14 +37,45 @@ def sync_paper_state():
               engine.get("last_decision"), round(engine.get("equity", 0), 2))
     return engine.get("last_decision")
 
-def repo_paper_decision():
-    st, cur = call("GET", f"/repos/{OWNER}/{REPO}/contents/paper_state.json")
+def state_stamp(state):
+    """(last_decision, history length) — enough to tell which ledger is newer."""
+    if not isinstance(state, dict) or not state.get("last_decision"):
+        return None
+    return (str(state["last_decision"]), len(state.get("history") or []))
+
+def repo_state_stamp(fname):
+    st, cur = call("GET", f"/repos/{OWNER}/{REPO}/contents/{fname}")
     if st != 200:
         return None
     try:
-        return json.loads(base64.b64decode(cur["content"])).get("last_decision")
+        return state_stamp(json.loads(base64.b64decode(cur["content"])))
     except Exception:
         return None
+
+def local_state_stamp(fname):
+    try:
+        return state_stamp(json.load(open(os.path.join(HERE, fname))))
+    except Exception:
+        return None
+
+def stale_files(files):
+    """Drop ledger files the repo has already advanced past the local copy.
+
+    Both paper ledgers advance in two places at 08:13 (local cron and
+    GitHub Actions). Guarding only paper_state.json left the SuperTrend
+    ledger exposed: if the local SuperTrend step failed while Actions
+    succeeded, deploy would upload the stale local state (and data.json,
+    which embeds its dashboard) over the newer repo copy. data.json is
+    dropped whenever either ledger is stale locally, since it embeds both.
+    """
+    drop = set()
+    for fname in ("paper_state.json", "paper_state_supertrend.json"):
+        local, remote = local_state_stamp(fname), repo_state_stamp(fname)
+        if local and remote and remote > local:
+            print(f"repo {fname} {remote} newer than local {local}; "
+                  f"skipping {fname} and data.json")
+            drop.update((fname, "data.json"))
+    return [f for f in files if f not in drop]
 
 def upload(fname):
     content = base64.b64encode(open(os.path.join(HERE, fname), "rb").read()).decode()
@@ -76,14 +107,8 @@ if __name__ == "__main__":
         os.path.relpath(p, HERE) for p in _glob.glob(os.path.join(HERE, "js", "*.js"))) + sorted(
         os.path.relpath(p, HERE) for p in _glob.glob(os.path.join(HERE, "research", "**", "*"), recursive=True)
         if os.path.isfile(p))
-    local_decision = sync_paper_state()
-    remote_decision = repo_paper_decision()
-    if local_decision and remote_decision and str(remote_decision) > str(local_decision):
-        # Actions already advanced past the local engine: uploading local
-        # data.json/paper_state.json would roll the site and state back.
-        print(f"repo paper state {remote_decision} newer than local "
-              f"{local_decision}; skipping data.json and paper_state.json")
-        files = [f for f in files if f not in ("data.json", "paper_state.json")]
+    sync_paper_state()
+    files = stale_files(files)
     ok = all([upload(f) for f in files])
     st, res = call("GET", f"/repos/{OWNER}/{REPO}/pages")
     if st == 404:
