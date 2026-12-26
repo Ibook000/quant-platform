@@ -2,178 +2,178 @@
  "start_equity": 1000.0,
  "equity": 999.7,
  "prev_weights": {
-  "LINK": 0.1255508123225429,
-  "ETH": 0.12334756303237131,
-  "TRX": 0.2511016246450858,
-  "DOT": -0.10460246292451358,
-  "BNB": -0.22851416998789104,
-  "SOL": -0.16688336708759538
+  "LINK": 0.12789605877916527,
+  "ETH": 0.11631182366250416,
+  "TRX": 0.25579211755833053,
+  "DOT": -0.11766923419666686,
+  "BNB": -0.23785423113275717,
+  "ADA": -0.14447653467057597
  },
- "last_decision": "2026-12-26",
+ "last_decision": "2026-12-25",
  "history": [
   {
-   "date": "2026-12-26",
+   "date": "2026-12-25",
    "pnl_pct": 0.0,
    "equity": 999.7
   }
  ],
  "trades": [
   {
-   "date": "2026-12-26",
+   "date": "2026-12-25",
+   "coin": "ADA",
+   "from_pct": 0,
+   "to_pct": -14.45,
+   "amount": -144.43
+  },
+  {
+   "date": "2026-12-25",
    "coin": "BNB",
    "from_pct": 0,
-   "to_pct": -22.85,
-   "amount": -228.45
+   "to_pct": -23.79,
+   "amount": -237.78
   },
   {
-   "date": "2026-12-26",
+   "date": "2026-12-25",
    "coin": "DOT",
    "from_pct": 0,
-   "to_pct": -10.46,
-   "amount": -104.57
+   "to_pct": -11.77,
+   "amount": -117.63
   },
   {
-   "date": "2026-12-26",
+   "date": "2026-12-25",
    "coin": "ETH",
    "from_pct": 0,
-   "to_pct": 12.33,
-   "amount": 123.31
+   "to_pct": 11.63,
+   "amount": 116.28
   },
   {
-   "date": "2026-12-26",
+   "date": "2026-12-25",
    "coin": "LINK",
    "from_pct": 0,
-   "to_pct": 12.56,
-   "amount": 125.51
+   "to_pct": 12.79,
+   "amount": 127.86
   },
   {
-   "date": "2026-12-26",
-   "coin": "SOL",
-   "from_pct": 0,
-   "to_pct": -16.69,
-   "amount": -166.83
-  },
-  {
-   "date": "2026-12-26",
+   "date": "2026-12-25",
    "coin": "TRX",
    "from_pct": 0,
-   "to_pct": 25.11,
-   "amount": 251.03
+   "to_pct": 25.58,
+   "amount": 255.72
   }
  ],
  "positions": [
   {
    "coin": "TRX",
-   "weight_pct": 25.11,
-   "amount": 251.03,
+   "weight_pct": 25.58,
+   "amount": 255.72,
    "side": "long",
-   "price": 0.2861,
-   "score": 2.9807
+   "price": 0.28573,
+   "score": 2.8789
   },
   {
    "coin": "LINK",
-   "weight_pct": 12.56,
-   "amount": 125.51,
+   "weight_pct": 12.79,
+   "amount": 127.86,
    "side": "long",
-   "price": 7.807,
-   "score": -1.3305
+   "price": 7.844,
+   "score": -1.1841
   },
   {
    "coin": "ETH",
-   "weight_pct": 12.33,
-   "amount": 123.31,
+   "weight_pct": 11.63,
+   "amount": 116.28,
    "side": "long",
-   "price": 1560.37,
-   "score": -1.12
+   "price": 1573.23,
+   "score": -0.9413
   },
   {
    "coin": "DOT",
-   "weight_pct": -10.46,
-   "amount": -104.57,
+   "weight_pct": -11.77,
+   "amount": -117.63,
    "side": "short",
-   "price": 0.5463,
-   "score": -2.8282
+   "price": 0.5614,
+   "score": -2.334
   },
   {
-   "coin": "SOL",
-   "weight_pct": -16.69,
-   "amount": -166.83,
+   "coin": "ADA",
+   "weight_pct": -14.45,
+   "amount": -144.43,
    "side": "short",
-   "price": 59.85,
-   "score": -1.9724
+   "price": 0.1296,
+   "score": -1.6429
   },
   {
    "coin": "BNB",
-   "weight_pct": -22.85,
-   "amount": -228.45,
+   "weight_pct": -23.79,
+   "amount": -237.78,
    "side": "short",
-   "price": 461.54,
-   "score": -2.0925
+   "price": 465.59,
+   "score": -1.817
   }
  ],
  "ranking": [
   {
    "coin": "TRX",
-   "score": 2.9807,
+   "score": 2.8789,
    "beta90": 0,
-   "price": 0.2861
+   "price": 0.28573
   },
   {
    "coin": "ETH",
-   "score": -1.12,
+   "score": -0.9413,
    "beta90": 0,
-   "price": 1560.37
+   "price": 1573.23
   },
   {
    "coin": "LINK",
-   "score": -1.3305,
+   "score": -1.1841,
    "beta90": 0,
-   "price": 7.807
+   "price": 7.844
   },
   {
    "coin": "DOGE",
-   "score": -1.5762,
+   "score": -1.2666,
    "beta90": 0,
-   "price": 0.04926
+   "price": 0.05003
   },
   {
    "coin": "BTC",
-   "score": -1.6149,
+   "score": -1.4128,
    "beta90": 0,
-   "price": 49063.4
+   "price": 49435.3
   },
   {
    "coin": "XRP",
-   "score": -1.6979,
+   "score": -1.4521,
    "beta90": 0,
-   "price": 0.8022
-  },
-  {
-   "coin": "ADA",
-   "score": -1.9651,
-   "beta90": 0,
-   "price": 0.1276
+   "price": 0.8102
   },
   {
    "coin": "SOL",
-   "score": -1.9724,
+   "score": -1.6094,
    "beta90": 0,
-   "price": 59.85
+   "price": 60.95
+  },
+  {
+   "coin": "ADA",
+   "score": -1.6429,
+   "beta90": 0,
+   "price": 0.1296
   },
   {
    "coin": "BNB",
-   "score": -2.0925,
+   "score": -1.817,
    "beta90": 0,
-   "price": 461.54
+   "price": 465.59
   },
   {
    "coin": "DOT",
-   "score": -2.8282,
+   "score": -2.334,
    "beta90": 0,
-   "price": 0.5463
+   "price": 0.5614
   }
  ],
- "start_date": "2026-12-26",
+ "start_date": "2026-12-25",
  "long_gross": 0.5,
  "short_gross": 0.5
 }
