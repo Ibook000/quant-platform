@@ -395,8 +395,16 @@ function render(){document.querySelectorAll('.tab').forEach(b=>b.classList.toggl
  requestAnimationFrame(()=>{
   if(detailId){const s=D.strategies.find(x=>x.id===detailId);
    const bench=D.strategies.find(x=>x.status_key==='benchmark');
-   if(s)lineChart($('big'),[{curve:s.curve,color:s.total>=0?'#4caf7d':'#e05d4f',width:1.8},
-    ...(bench&&bench.id!==s.id?[{curve:bench.curve,color:'#8a93a6',width:1.5}]:[])],logScale,260);}
+   if(s){const pp=(D.papers||{})[s.id]||(s.id===D.paper_strategy_id?D.paper:null);
+    if(pp&&detailTab==='paper'){const hist=pp.history.length>1?pp.history.map(x=>({date:x.date,equity:x.equity}))
+      :[{date:pp.start_date,equity:1000},{date:pp.last_decision,equity:pp.equity}];
+     const bd=D.btc_daily||[];const base=bd.find(x=>x.date>=pp.start_date);
+     const benchCurve=base?bd.filter(x=>x.date>=pp.start_date&&x.date<=pp.last_decision)
+       .map(x=>({date:x.date,equity:1000*x.price/base.price})):[];
+     lineChart($('big'),[{curve:hist,color:'#4caf7d',width:2.2},
+      ...(benchCurve.length?[{curve:benchCurve,color:'#8a93a6',width:1.5}]:[])],logScale,260);}
+    else lineChart($('big'),[{curve:s.curve,color:s.total>=0?'#4caf7d':'#e05d4f',width:1.8},
+     ...(bench&&bench.id!==s.id?[{curve:bench.curve,color:'#8a93a6',width:1.5}]:[])],logScale,260);}}
   else if(tab==='market'){sorted().forEach(s=>{const a=$('sp-'+s.id),b=$('spm-'+s.id);
    if(a&&a.offsetWidth)spark(a,s.curve,s.total>=0,26);
    if(b&&b.offsetWidth)spark(b,s.curve,s.total>=0,52);});}
