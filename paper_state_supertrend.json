@@ -1,0 +1,179 @@
+{
+ "start_equity": 1000.0,
+ "equity": 999.7,
+ "prev_weights": {
+  "LINK": 0.1255508123225429,
+  "ETH": 0.12334756303237131,
+  "TRX": 0.2511016246450858,
+  "DOT": -0.10460246292451358,
+  "BNB": -0.22851416998789104,
+  "SOL": -0.16688336708759538
+ },
+ "last_decision": "2026-12-26",
+ "history": [
+  {
+   "date": "2026-12-26",
+   "pnl_pct": 0.0,
+   "equity": 999.7
+  }
+ ],
+ "trades": [
+  {
+   "date": "2026-12-26",
+   "coin": "BNB",
+   "from_pct": 0,
+   "to_pct": -22.85,
+   "amount": -228.45
+  },
+  {
+   "date": "2026-12-26",
+   "coin": "DOT",
+   "from_pct": 0,
+   "to_pct": -10.46,
+   "amount": -104.57
+  },
+  {
+   "date": "2026-12-26",
+   "coin": "ETH",
+   "from_pct": 0,
+   "to_pct": 12.33,
+   "amount": 123.31
+  },
+  {
+   "date": "2026-12-26",
+   "coin": "LINK",
+   "from_pct": 0,
+   "to_pct": 12.56,
+   "amount": 125.51
+  },
+  {
+   "date": "2026-12-26",
+   "coin": "SOL",
+   "from_pct": 0,
+   "to_pct": -16.69,
+   "amount": -166.83
+  },
+  {
+   "date": "2026-12-26",
+   "coin": "TRX",
+   "from_pct": 0,
+   "to_pct": 25.11,
+   "amount": 251.03
+  }
+ ],
+ "positions": [
+  {
+   "coin": "TRX",
+   "weight_pct": 25.11,
+   "amount": 251.03,
+   "side": "long",
+   "price": 0.2861,
+   "score": 2.9807
+  },
+  {
+   "coin": "LINK",
+   "weight_pct": 12.56,
+   "amount": 125.51,
+   "side": "long",
+   "price": 7.807,
+   "score": -1.3305
+  },
+  {
+   "coin": "ETH",
+   "weight_pct": 12.33,
+   "amount": 123.31,
+   "side": "long",
+   "price": 1560.37,
+   "score": -1.12
+  },
+  {
+   "coin": "DOT",
+   "weight_pct": -10.46,
+   "amount": -104.57,
+   "side": "short",
+   "price": 0.5463,
+   "score": -2.8282
+  },
+  {
+   "coin": "SOL",
+   "weight_pct": -16.69,
+   "amount": -166.83,
+   "side": "short",
+   "price": 59.85,
+   "score": -1.9724
+  },
+  {
+   "coin": "BNB",
+   "weight_pct": -22.85,
+   "amount": -228.45,
+   "side": "short",
+   "price": 461.54,
+   "score": -2.0925
+  }
+ ],
+ "ranking": [
+  {
+   "coin": "TRX",
+   "score": 2.9807,
+   "beta90": 0,
+   "price": 0.2861
+  },
+  {
+   "coin": "ETH",
+   "score": -1.12,
+   "beta90": 0,
+   "price": 1560.37
+  },
+  {
+   "coin": "LINK",
+   "score": -1.3305,
+   "beta90": 0,
+   "price": 7.807
+  },
+  {
+   "coin": "DOGE",
+   "score": -1.5762,
+   "beta90": 0,
+   "price": 0.04926
+  },
+  {
+   "coin": "BTC",
+   "score": -1.6149,
+   "beta90": 0,
+   "price": 49063.4
+  },
+  {
+   "coin": "XRP",
+   "score": -1.6979,
+   "beta90": 0,
+   "price": 0.8022
+  },
+  {
+   "coin": "ADA",
+   "score": -1.9651,
+   "beta90": 0,
+   "price": 0.1276
+  },
+  {
+   "coin": "SOL",
+   "score": -1.9724,
+   "beta90": 0,
+   "price": 59.85
+  },
+  {
+   "coin": "BNB",
+   "score": -2.0925,
+   "beta90": 0,
+   "price": 461.54
+  },
+  {
+   "coin": "DOT",
+   "score": -2.8282,
+   "beta90": 0,
+   "price": 0.5463
+  }
+ ],
+ "start_date": "2026-12-26",
+ "long_gross": 0.5,
+ "short_gross": 0.5
+}
