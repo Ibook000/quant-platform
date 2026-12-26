@@ -1,0 +1,33 @@
+name: trade-testnet
+# Manual only. Uses Binance Futures TESTNET keys from repo secrets
+# BINANCE_TESTNET_API_KEY / BINANCE_TESTNET_API_SECRET.
+on:
+  workflow_dispatch:
+    inputs:
+      source:
+        description: strategy source
+        type: choice
+        options: [supertrend, model]
+        default: supertrend
+      execute:
+        description: place testnet orders (false = dry-run)
+        type: boolean
+        default: false
+permissions:
+  contents: read
+jobs:
+  trade:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run executor (testnet)
+        env:
+          BINANCE_API_KEY: ${{ secrets.BINANCE_TESTNET_API_KEY }}
+          BINANCE_API_SECRET: ${{ secrets.BINANCE_TESTNET_API_SECRET }}
+        run: |
+          python strategy/binance_executor.py --source ${{ inputs.source }} \
+            ${{ inputs.execute && '--execute' || '' }}
