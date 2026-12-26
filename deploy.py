@@ -68,7 +68,8 @@ if __name__ == "__main__":
              "strategy/largecap_oi_taker_variant.py", "strategy/paper_engine.py",
              "strategy/vol_model.py", "strategy/update_github.py", "strategy/supertrend_paper.py",
              "paper_state_supertrend.json",
-             "paper_state.json", ".github/workflows/daily-update.yml"]
+             "paper_state.json", ".github/workflows/daily-update.yml",
+             "strategy/binance_executor.py", ".github/workflows/trade-testnet.yml"]
     import glob as _glob
     files += ["requirements.txt", "css/style.css"] + sorted(
         os.path.relpath(p, HERE) for p in _glob.glob(os.path.join(HERE, "js", "*.js"))) + sorted(
