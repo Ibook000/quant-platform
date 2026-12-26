@@ -1,6 +1,6 @@
 function viewCompare(){const years=[...new Set(D.strategies.flatMap(s=>Object.keys(s.yearly)))].sort();
  return `<section><h1>回测对比</h1>
- <p class="sub">${D.strategies.length} 个策略放一起比 · 2022–2026 · 都从 $1,000 起算，已扣手续费和资金费</p>
+ <p class="sub">2022–2026 · $1,000 起算 · 已扣手续费与资金费</p>
  <div class="charthead"><h2>$1,000 假装交易五年，钱变成多少</h2>
  <div class="seg"><button class="${logScale?'':'on'}" onclick="logScale=false;render()">线性</button>
  <button class="${logScale?'on':''}" onclick="logScale=true;render()">对数</button></div></div>
