@@ -70,7 +70,8 @@ if __name__ == "__main__":
              "paper_state_supertrend.json",
              "paper_state.json", ".github/workflows/daily-update.yml"]
     import glob as _glob
-    files += ["requirements.txt"] + sorted(
+    files += ["requirements.txt", "css/style.css"] + sorted(
+        os.path.relpath(p, HERE) for p in _glob.glob(os.path.join(HERE, "js", "*.js"))) + sorted(
         os.path.relpath(p, HERE) for p in _glob.glob(os.path.join(HERE, "research", "**", "*"), recursive=True)
         if os.path.isfile(p))
     local_decision = sync_paper_state()
