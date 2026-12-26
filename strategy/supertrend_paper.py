@@ -8,6 +8,7 @@ import numpy as np, pandas as pd
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 import rank_model as rm
+from position_pnl import enrich_paper
 COINS = ['BTC','ETH','BNB','SOL','XRP','DOGE','ADA','TRX','LINK','DOT']
 CACHE = os.path.join(ROOT, 'data_cache_st')
 STATE = os.path.join(ROOT, 'paper_state_supertrend.json')
@@ -133,6 +134,7 @@ def main():
                 long_gross=0.5, short_gross=0.5, history=state['history'],
                 positions=state['positions'], ranking=state['ranking'],
                 trades=state['trades'][-50:], coins=COINS)
+    enrich_paper(dash)  # per-position floating PnL vs latest Binance price
     data_path = os.path.join(ROOT, 'data.json')
     data = json.load(open(data_path))
     data.setdefault('papers', {})['supertrend_mcap10_top3'] = dash
