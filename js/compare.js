@@ -4,8 +4,8 @@ function viewCompare(){const years=[...new Set(D.strategies.flatMap(s=>Object.ke
  <div class="charthead"><h2>$1,000 假装交易五年，钱变成多少</h2>
  <div class="seg"><button class="${logScale?'':'on'}" onclick="logScale=false;render()">线性</button>
  <button class="${logScale?'on':''}" onclick="logScale=true;render()">对数</button></div></div>
- <div class="legend">${D.strategies.map((s,i)=>`<button class="lpill ${hidden.has(s.id)?'off':''}"
-  onclick="hidden.has('${s.id}')?hidden.delete('${s.id}'):hidden.add('${s.id}');render()">
+ <div class="legend">${D.strategies.map((s,i)=>`<button class="lpill ${hiddenSet.has(s.id)?'off':''}"
+  onclick="hiddenSet.has('${s.id}')?hiddenSet.delete('${s.id}'):hiddenSet.add('${s.id}');render()">
   <span class="cdot" style="background:${COLORS[i%COLORS.length]}"></span>${s.name}</button>`).join('')}</div>
  <canvas id="big" style="margin-top:12px"></canvas>
  <h2 style="margin-top:28px">逐年收益</h2>
