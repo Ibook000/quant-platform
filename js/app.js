@@ -18,7 +18,7 @@ function render(){document.querySelectorAll('.tab').forEach(b=>b.classList.toggl
    if(b&&b.offsetWidth)spark(b,s.curve,s.total>=0,52);});}
   else if(tab==='compare'){lineChart($('big'),D.strategies.map((s,i)=>({curve:s.curve,
    color:COLORS[i%COLORS.length],width:s.id===D.paper_strategy_id?2.8:1.8,
-   dash:s.status_key==='benchmark'})).filter((s,i)=>!hidden.has(D.strategies[i].id)),logScale,288);}
+   dash:s.status_key==='benchmark'})).filter((s,i)=>!hiddenSet.has(D.strategies[i].id)),logScale,288);}
   else if(tab==='paper'){const pp=(paperList().find(x=>x.id===paperId)||paperList()[0]).p;const h=pp.history;
    const curve=h.length>1?h.map(x=>({date:x.date,equity:x.equity}))
     :[{date:pp.start_date,equity:1000},{date:pp.last_decision,equity:pp.equity}];
