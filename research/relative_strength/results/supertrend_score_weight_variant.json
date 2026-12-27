@@ -1,0 +1,53 @@
+{
+ "base": {
+  "total": 175.0,
+  "sharpe": 1.09,
+  "maxdd": -25.7,
+  "yearly": {
+   "2022": 37.2,
+   "2023": 5.2,
+   "2024": 94.9,
+   "2025": 21.0,
+   "2026": -19.2
+  },
+  "avg_daily_turnover_pct": 61.5,
+  "cum_fee_drag_pct": 28.5,
+  "avg_max_position_pct": 24.5,
+  "days": 1820,
+  "end": "2026-12-25"
+ },
+ "score": {
+  "total": 163.3,
+  "sharpe": 0.89,
+  "maxdd": -30.2,
+  "yearly": {
+   "2022": 36.6,
+   "2023": 39.6,
+   "2024": 65.2,
+   "2025": 8.8,
+   "2026": -23.1
+  },
+  "avg_daily_turnover_pct": 59.1,
+  "cum_fee_drag_pct": 27.6,
+  "avg_max_position_pct": 27.8,
+  "days": 1820,
+  "end": "2026-12-25"
+ },
+ "score_vol": {
+  "total": 160.6,
+  "sharpe": 0.93,
+  "maxdd": -29.1,
+  "yearly": {
+   "2022": 29.6,
+   "2023": 20.0,
+   "2024": 96.9,
+   "2025": 10.6,
+   "2026": -23.1
+  },
+  "avg_daily_turnover_pct": 60.7,
+  "cum_fee_drag_pct": 28.2,
+  "avg_max_position_pct": 31.0,
+  "days": 1820,
+  "end": "2026-12-25"
+ }
+}
