@@ -6,7 +6,7 @@
 
 ## 自动更新
 
-- GitHub Actions 工作流 `.github/workflows/daily-update.yml` 每 4 小时运行一次（UTC 每 4 小时的第 13 分钟，即上海时间 00:13、04:13、08:13……），也可以手动触发（workflow_dispatch）。
+- GitHub Actions 工作流 `.github/workflows/daily-update.yml` 每 4 小时运行一次（整点运行，即上海时间 00:00、04:00、08:00、12:00、16:00、20:00；GitHub 定时任务高峰期可能延迟几分钟），也可以手动触发（workflow_dispatch）。
 - 每次运行都会刷新两个模拟盘的最新价格、浮动盈亏（`floating_pnl_usd`、`price_updated_at`）和 `updated_at`。
 - 调仓仍是每个完整的上海日一次：
   - 主策略（16币相对强弱 5天版）：`last_decision` 推进到上海当天，面板截止日期按当天动态计算。
