@@ -1,7 +1,7 @@
 name: daily-update
 on:
   schedule:
-    - cron: "0 */4 * * *"   # every 4h on the hour UTC = 08:00, 12:00, 16:00, 20:00, 00:00, 04:00 Asia/Shanghai
+    - cron: "17 */4 * * *"   # every 4h at :17 UTC (off the busy top of the hour) = 08:17, 12:17, 16:17, 20:17, 00:17, 04:17 Asia/Shanghai
   workflow_dispatch: {}
 permissions:
   contents: write
