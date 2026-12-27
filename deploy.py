@@ -106,7 +106,7 @@ if __name__ == "__main__":
     files += ["requirements.txt", "css/style.css"] + sorted(
         os.path.relpath(p, HERE) for p in _glob.glob(os.path.join(HERE, "js", "*.js"))) + sorted(
         os.path.relpath(p, HERE) for p in _glob.glob(os.path.join(HERE, "research", "**", "*"), recursive=True)
-        if os.path.isfile(p))
+        if os.path.isfile(p) and "hyperliquid_whales" not in p)  # local-only per user
     sync_paper_state()
     files = stale_files(files)
     ok = all([upload(f) for f in files])
