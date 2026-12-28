@@ -1,0 +1,252 @@
+{
+  "data": {
+    "source": "keydata.shop free 10s bars (Chainlink TWAP60 stream)",
+    "chainlink_rows": 221736,
+    "chainlink_period": [
+      "2026-11-26 00:00:00+00:00",
+      "2026-12-21 16:56:40+00:00"
+    ]
+  },
+  "5m": {
+    "windows": 7369,
+    "period": [
+      "2026-11-26 00:05:00+00:00",
+      "2026-12-21 16:50:00+00:00"
+    ],
+    "up_rate_chainlink": 0.4902,
+    "twap_label_vs_polymarket_outcome_agree": 0.9954,
+    "n_outcome_checked": 7372,
+    "binance_vs_chainlink_label_disagree_rate": 0.1247,
+    "binance_features": {
+      "chainlink_label": {
+        "acc": 0.5069,
+        "auc": 0.5155,
+        "sel_>=55": {
+          "n": 372,
+          "win_rate": 0.5538,
+          "ci95": [
+            0.5032,
+            0.6043
+          ],
+          "ev51_pct": 5.98
+        },
+        "sel_>=55_filtered": {
+          "n": 250,
+          "win_rate": 0.56,
+          "ci95": [
+            0.4985,
+            0.6215
+          ],
+          "ev51_pct": 7.18
+        }
+      },
+      "binance_label": {
+        "acc": 0.5184,
+        "auc": 0.5309,
+        "sel_>=55": {
+          "n": 372,
+          "win_rate": 0.5995,
+          "ci95": [
+            0.5497,
+            0.6493
+          ],
+          "ev51_pct": 14.73
+        },
+        "sel_>=55_filtered": {
+          "n": 250,
+          "win_rate": 0.612,
+          "ci95": [
+            0.5516,
+            0.6724
+          ],
+          "ev51_pct": 17.13
+        }
+      }
+    },
+    "chainlink_price_features": {
+      "chainlink_label": {
+        "acc": 0.5085,
+        "auc": 0.5165,
+        "sel_>=55": {
+          "n": 397,
+          "win_rate": 0.5617,
+          "ci95": [
+            0.5129,
+            0.6105
+          ],
+          "ev51_pct": 7.51
+        },
+        "sel_>=55_filtered": {
+          "n": 253,
+          "win_rate": 0.5771,
+          "ci95": [
+            0.5162,
+            0.638
+          ],
+          "ev51_pct": 10.45
+        }
+      },
+      "binance_label": {
+        "acc": 0.5203,
+        "auc": 0.5321,
+        "sel_>=55": {
+          "n": 397,
+          "win_rate": 0.597,
+          "ci95": [
+            0.5487,
+            0.6452
+          ],
+          "ev51_pct": 14.26
+        },
+        "sel_>=55_filtered": {
+          "n": 253,
+          "win_rate": 0.6166,
+          "ci95": [
+            0.5567,
+            0.6765
+          ],
+          "ev51_pct": 18.01
+        }
+      }
+    },
+    "actual_opening_ask": {
+      "sel_>=55": {
+        "n": 372,
+        "win_rate": 0.5538,
+        "mean_ask": 0.5115,
+        "median_ask": 0.51,
+        "ev_per_dollar_pct": 3.21,
+        "pnl_per_100_bets_$10": 32.1
+      },
+      "sel_>=55_filtered": {
+        "n": 250,
+        "win_rate": 0.56,
+        "mean_ask": 0.5094,
+        "median_ask": 0.51,
+        "ev_per_dollar_pct": 4.0,
+        "pnl_per_100_bets_$10": 39.97
+      }
+    }
+  },
+  "15m": {
+    "windows": 2461,
+    "period": [
+      "2026-11-26 00:15:00+00:00",
+      "2026-12-21 16:30:00+00:00"
+    ],
+    "up_rate_chainlink": 0.4892,
+    "twap_label_vs_polymarket_outcome_agree": 0.9976,
+    "n_outcome_checked": 2462,
+    "binance_vs_chainlink_label_disagree_rate": 0.0675,
+    "binance_features": {
+      "chainlink_label": {
+        "acc": 0.501,
+        "auc": 0.5131,
+        "sel_>=55": {
+          "n": 398,
+          "win_rate": 0.5603,
+          "ci95": [
+            0.5115,
+            0.6091
+          ],
+          "ev51_pct": 7.24
+        },
+        "sel_>=55_filtered": {
+          "n": 289,
+          "win_rate": 0.5606,
+          "ci95": [
+            0.5033,
+            0.6178
+          ],
+          "ev51_pct": 7.28
+        }
+      },
+      "binance_label": {
+        "acc": 0.5059,
+        "auc": 0.5174,
+        "sel_>=55": {
+          "n": 398,
+          "win_rate": 0.5678,
+          "ci95": [
+            0.5192,
+            0.6165
+          ],
+          "ev51_pct": 8.68
+        },
+        "sel_>=55_filtered": {
+          "n": 289,
+          "win_rate": 0.5536,
+          "ci95": [
+            0.4963,
+            0.6109
+          ],
+          "ev51_pct": 5.96
+        }
+      }
+    },
+    "chainlink_price_features": {
+      "chainlink_label": {
+        "acc": 0.4977,
+        "auc": 0.5075,
+        "sel_>=55": {
+          "n": 387,
+          "win_rate": 0.5452,
+          "ci95": [
+            0.4956,
+            0.5948
+          ],
+          "ev51_pct": 4.35
+        },
+        "sel_>=55_filtered": {
+          "n": 251,
+          "win_rate": 0.5339,
+          "ci95": [
+            0.4721,
+            0.5956
+          ],
+          "ev51_pct": 2.18
+        }
+      },
+      "binance_label": {
+        "acc": 0.5052,
+        "auc": 0.5171,
+        "sel_>=55": {
+          "n": 387,
+          "win_rate": 0.5426,
+          "ci95": [
+            0.493,
+            0.5923
+          ],
+          "ev51_pct": 3.85
+        },
+        "sel_>=55_filtered": {
+          "n": 251,
+          "win_rate": 0.5179,
+          "ci95": [
+            0.4561,
+            0.5797
+          ],
+          "ev51_pct": -0.87
+        }
+      }
+    },
+    "actual_opening_ask": {
+      "sel_>=55": {
+        "n": 398,
+        "win_rate": 0.5603,
+        "mean_ask": 0.5135,
+        "median_ask": 0.52,
+        "ev_per_dollar_pct": 6.97,
+        "pnl_per_100_bets_$10": 69.66
+      },
+      "sel_>=55_filtered": {
+        "n": 289,
+        "win_rate": 0.5606,
+        "mean_ask": 0.5167,
+        "median_ask": 0.53,
+        "ev_per_dollar_pct": 6.64,
+        "pnl_per_100_bets_$10": 66.37
+      }
+    }
+  }
+}
