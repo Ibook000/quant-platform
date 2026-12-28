@@ -1,7 +1,7 @@
 name: daily-update
 on:
   schedule:
-    - cron: "17 */4 * * *"   # every 4h at :17 UTC (off the busy top of the hour) = 08:17, 12:17, 16:17, 20:17, 00:17, 04:17 Asia/Shanghai
+    - cron: "13 0 * * *"   # 08:13 Asia/Shanghai
   workflow_dispatch: {}
 permissions:
   contents: write
@@ -14,8 +14,6 @@ jobs:
     timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
-        with:
-          ref: ${{ github.ref_name }}
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -30,43 +28,14 @@ jobs:
             market-data-
       - name: Install deps
         run: pip install -q pandas numpy scikit-learn pyarrow lightgbm matplotlib
-      - name: Update paper portfolios and site data
+      - name: Update paper portfolio and site data
+        run: |
+          python strategy/update_github.py
+          python strategy/supertrend_paper.py
+      - name: Commit updated data
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          BRANCH="${{ github.ref_name }}"
-          LEDGERS="data.json paper_state.json paper_state_supertrend.json"
-          compute() {
-            # Strategy list (registry/curves) first, then both paper accounts.
-            # Both paper scripts refresh prices and floating PnL even when
-            # there is no new daily decision.
-            python strategy/sync_site_strategies.py
-            python strategy/update_github.py
-            python strategy/supertrend_paper.py
-          }
-          compute
-          # Commit on top of the latest remote branch and push; if the remote
-          # moved meanwhile (e.g. a local deploy), take the remote version,
-          # recompute the ledgers on it and retry with backoff.
-          for attempt in 1 2 3 4 5; do
-            git fetch origin "$BRANCH"
-            if [ "$(git rev-parse HEAD)" != "$(git rev-parse "origin/$BRANCH")" ]; then
-              echo "remote $BRANCH moved; resetting to it and recomputing"
-              git reset --hard "origin/$BRANCH"
-              compute
-            fi
-            git add $LEDGERS
-            if git diff --cached --quiet; then
-              echo "no changes"
-              exit 0
-            fi
-            git commit -m "update $(date -u "+%F %H:%M")"
-            if git push origin "HEAD:$BRANCH"; then
-              echo "pushed"
-              exit 0
-            fi
-            echo "push failed (attempt $attempt)"
-            sleep $((attempt * 15))
-          done
-          echo "push failed after 5 attempts"
-          exit 1
+          git add data.json paper_state.json paper_state_supertrend.json
+          git diff --cached --quiet || git commit -m "daily update $(date -u +%F)"
+          git push
