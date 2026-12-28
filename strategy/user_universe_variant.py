@@ -71,12 +71,11 @@ def build_panel(coins):
                     fund_recent[['datetime','coin','funding_rate']],
                     fund_live]).drop_duplicates(['coin','datetime'])
     daily=daily_from_bars(kl,fund)
-    end=pd.Timestamp.now(tz='Asia/Shanghai').tz_localize(None).normalize()+pd.Timedelta(days=1)
-    dates=pd.date_range('2020-01-01',end,freq='D')
+    dates=pd.date_range('2020-01-01','2026-12-25',freq='D')
     idx=pd.MultiIndex.from_product([coins,dates],names=['coin','bucket'])
     daily=daily.set_index(['coin','bucket']).reindex(idx).reset_index().sort_values(['coin','bucket']).reset_index(drop=True)
     daily=vm.add_features(daily); daily=rm.add_rank_features(daily)
-    mdates=pd.date_range('2020-09-01',end,freq='D')
+    mdates=pd.date_range('2020-09-01','2026-12-25',freq='D')
     members=pd.MultiIndex.from_product([mdates,coins],names=['date','coin']).to_frame(index=False)
     panel=vm.build_decision_panel(daily,members)
     panel['vol_pred']=panel.rv3
