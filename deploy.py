@@ -90,7 +90,13 @@ if __name__ == "__main__":
     files += ["requirements.txt", "css/style.css"] + sorted(
         os.path.relpath(p, HERE) for p in _glob.glob(os.path.join(HERE, "js", "*.js"))) + sorted(
         os.path.relpath(p, HERE) for p in _glob.glob(os.path.join(HERE, "research", "**", "*"), recursive=True)
-        if os.path.isfile(p) and "hyperliquid_whales" not in p)  # local-only per user
+        if os.path.isfile(p)
+        # whitelist: only these research dirs go to GitHub; everything else
+        # (hyperliquid_whales, btc_shortterm, future local research) stays local
+        and any(d in p for d in ("/research/relative_strength/", "/research/volatility/",
+                                 "/research/funding_arb/", "/research/pairs_trading/",
+                                 "/research/onchain_factors/", "/research/README.md"))
+        and os.path.getsize(p) < 5_000_000)
     files = [f for f in files if f not in LEDGER_FILES]  # ledgers: GitHub Actions only
     try:
         record = json.load(open(SYNC_RECORD))
