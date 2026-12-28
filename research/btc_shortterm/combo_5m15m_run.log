@@ -1,0 +1,90 @@
+
+== 5m thr=0.525 ==
+conf>=0.525 only                                 2025[83.27/d wr=53.35% ev/d=$17.53 dd=$1542 streak=14] 2026[71.04/d wr=54.01% ev/d=$23.99 dd=$584 streak=11] ALL[77.43/d wr=53.64% ev/d=$20.62 dd=$1542 streak=14]
+base >=0.525+OR+against1h                        2025[58.04/d wr=53.94% ev/d=$18.82 dd=$1007 streak=14] 2026[51.74/d wr=54.36% ev/d=$20.93 dd=$348 streak=10] ALL[55.03/d wr=54.13% ev/d=$19.83 dd=$1007 streak=14]
+base+funding_negative                            2025[7.8/d wr=55.80% ev/d=$5.29 dd=$344 streak=10] 2026[12.19/d wr=54.84% ev/d=$6.04 dd=$307 streak=9] ALL[9.9/d wr=55.23% ev/d=$5.65 dd=$344 streak=10]
+base+funding_crowded_against                     2025[28.36/d wr=53.70% ev/d=$7.85 dd=$571 streak=13] 2026[26.87/d wr=54.86% ev/d=$13.44 dd=$352 streak=10] ALL[27.65/d wr=54.24% ev/d=$10.52 dd=$571 streak=13]
+base+ema50_near                                  2025[13.18/d wr=54.30% ev/d=$5.18 dd=$666 streak=12] 2026[11.68/d wr=53.10% ev/d=$1.91 dd=$583 streak=9] ALL[12.46/d wr=53.77% ev/d=$3.62 dd=$666 streak=12]
+base+late                                        2025[7.18/d wr=53.89% ev/d=$2.26 dd=$596 streak=8] 2026[6.45/d wr=54.55% ev/d=$2.84 dd=$311 streak=9] ALL[6.83/d wr=54.19% ev/d=$2.53 dd=$596 streak=9]
+base+ema20_against+eth_against (free lunch)      2025[47.75/d wr=54.02% ev/d=$16.17 dd=$482 streak=13] 2026[44.57/d wr=54.32% ev/d=$17.63 dd=$361 streak=10] ALL[46.23/d wr=54.16% ev/d=$16.87 dd=$482 streak=13]
+base+votes>=2 (5cond)                            2025[24.13/d wr=53.58% ev/d=$6.13 dd=$621 streak=10] 2026[22.1/d wr=53.99% ev/d=$7.36 dd=$573 streak=13] ALL[23.16/d wr=53.76% ev/d=$6.72 dd=$621 streak=13]
+free+votes>=2                                    2025[18.63/d wr=53.54% ev/d=$4.59 dd=$832 streak=10] 2026[17.93/d wr=53.82% ev/d=$5.4 dd=$597 streak=11] ALL[18.29/d wr=53.67% ev/d=$4.98 dd=$832 streak=11]
+base+(fc or late or ema200with)                  2025[40.91/d wr=53.98% ev/d=$13.56 dd=$1001 streak=13] 2026[37.12/d wr=54.59% ev/d=$16.65 dd=$406 streak=10] ALL[39.1/d wr=54.26% ev/d=$15.04 dd=$1001 streak=13]
+
+== 5m thr=0.55 ==
+conf>=0.55 only                                  2025[16.99/d wr=54.91% ev/d=$8.65 dd=$467 streak=12] 2026[10.84/d wr=56.17% ev/d=$8.14 dd=$188 streak=8] ALL[14.05/d wr=55.37% ev/d=$8.41 dd=$467 streak=12]
+base >=0.55+OR+against1h                         2025[15.3/d wr=55.10% ev/d=$8.36 dd=$531 streak=12] 2026[10.15/d wr=56.44% ev/d=$8.15 dd=$181 streak=8] ALL[12.84/d wr=55.61% ev/d=$8.26 dd=$531 streak=12]
+base+funding_negative                            2025[1.99/d wr=57.36% ev/d=$1.95 dd=$182 streak=6] 2026[2.43/d wr=58.30% ev/d=$2.82 dd=$177 streak=6] ALL[2.2/d wr=57.86% ev/d=$2.36 dd=$182 streak=6]
+base+funding_crowded_against                     2025[6.08/d wr=54.17% ev/d=$2.23 dd=$462 streak=9] 2026[4.78/d wr=57.11% ev/d=$4.45 dd=$141 streak=8] ALL[5.46/d wr=55.40% ev/d=$3.29 dd=$462 streak=9]
+base+ema50_near                                  2025[2.55/d wr=57.16% ev/d=$2.39 dd=$246 streak=8] 2026[1.43/d wr=54.72% ev/d=$0.67 dd=$200 streak=16] ALL[2.01/d wr=56.33% ev/d=$1.57 dd=$246 streak=16]
+base+late                                        2025[1.77/d wr=55.26% ev/d=$1.02 dd=$206 streak=8] 2026[1.19/d wr=59.60% ev/d=$1.67 dd=$90 streak=9] ALL[1.49/d wr=56.91% ev/d=$1.33 dd=$206 streak=9]
+base+ema20_against+eth_against (free lunch)      2025[14.34/d wr=55.43% ev/d=$8.74 dd=$356 streak=12] 2026[10.07/d wr=56.34% ev/d=$7.87 dd=$181 streak=8] ALL[12.3/d wr=55.79% ev/d=$8.33 dd=$356 streak=12]
+base+votes>=2 (5cond)                            2025[4.45/d wr=54.86% ev/d=$2.22 dd=$338 streak=9] 2026[2.86/d wr=59.21% ev/d=$3.81 dd=$130 streak=7] ALL[3.69/d wr=56.47% ev/d=$2.98 dd=$338 streak=9]
+free+votes>=2                                    2025[4.09/d wr=55.19% ev/d=$2.3 dd=$343 streak=9] 2026[2.81/d wr=58.85% ev/d=$3.55 dd=$130 streak=7] ALL[3.48/d wr=56.60% ev/d=$2.9 dd=$343 streak=9]
+base+(fc or late or ema200with)                  2025[9.41/d wr=55.05% ev/d=$5.05 dd=$375 streak=9] 2026[6.64/d wr=57.12% ev/d=$6.19 dd=$181 streak=8] ALL[8.09/d wr=55.86% ev/d=$5.59 dd=$375 streak=9]
+
+== 5m thr=0.575 ==
+conf>=0.575 only                                 2025[0.67/d wr=57.72% ev/d=$0.71 dd=$142 streak=6] 2026[0.08/d wr=57.69% ev/d=$0.08 dd=$32 streak=3] ALL[0.39/d wr=57.72% ev/d=$0.41 dd=$142 streak=6]
+base >=0.575+OR+against1h                        2025[0.64/d wr=58.55% ev/d=$0.77 dd=$125 streak=7] 2026[0.08/d wr=57.69% ev/d=$0.08 dd=$32 streak=3] ALL[0.37/d wr=58.46% ev/d=$0.44 dd=$125 streak=7]
+base+funding_negative                            2025[0.08/d wr=60.00% ev/d=$0.12 dd=$52 streak=5] 2026[n=3] ALL[0.05/d wr=57.58% ev/d=$0.05 dd=$52 streak=5]
+base+funding_crowded_against                     2025[0.15/d wr=56.36% ev/d=$0.12 dd=$56 streak=5] 2026[n=4] ALL[0.08/d wr=55.93% ev/d=$0.06 dd=$56 streak=5]
+base+ema50_near                                  2025[0.1/d wr=57.14% ev/d=$0.09 dd=$30 streak=3] 2026[n=3] ALL[0.05/d wr=57.89% ev/d=$0.06 dd=$30 streak=3]
+base+late                                        2025[0.07/d wr=55.56% ev/d=$0.05 dd=$30 streak=3] 2026[n=2] ALL[0.04/d wr=58.62% ev/d=$0.05 dd=$30 streak=3]
+base+ema20_against+eth_against (free lunch)      2025[0.62/d wr=58.41% ev/d=$0.73 dd=$120 streak=7] 2026[0.08/d wr=57.69% ev/d=$0.08 dd=$32 streak=3] ALL[0.36/d wr=58.33% ev/d=$0.42 dd=$120 streak=7]
+base+votes>=2 (5cond)                            2025[0.12/d wr=52.38% ev/d=$0.0 dd=$43 streak=4] 2026[n=5] ALL[0.07/d wr=53.19% ev/d=$0.01 dd=$43 streak=4]
+free+votes>=2                                    2025[0.11/d wr=52.50% ev/d=$0.01 dd=$53 streak=4] 2026[n=5] ALL[0.06/d wr=53.33% ev/d=$0.01 dd=$53 streak=4]
+base+(fc or late or ema200with)                  2025[0.32/d wr=61.02% ev/d=$0.54 dd=$77 streak=6] 2026[n=12] ALL[0.19/d wr=60.77% ev/d=$0.3 dd=$77 streak=6]
+
+== 15m thr=0.575 (reference) ==
+conf>=0.575 only                                 2025[9.65/d wr=57.72% ev/d=$10.11 dd=$232 streak=11] 2026[5.73/d wr=57.96% ev/d=$6.27 dd=$186 streak=13] ALL[7.78/d wr=57.80% ev/d=$8.27 dd=$232 streak=13]
+base >=0.575+OR+against1h                        2025[8.1/d wr=58.86% ev/d=$10.25 dd=$196 streak=10] 2026[5.07/d wr=58.94% ev/d=$6.5 dd=$125 streak=8] ALL[6.66/d wr=58.89% ev/d=$8.46 dd=$196 streak=10]
+base+funding_negative                            2025[1.03/d wr=61.60% ev/d=$1.84 dd=$143 streak=10] 2026[1.11/d wr=61.99% ev/d=$2.07 dd=$108 streak=6] ALL[1.07/d wr=61.80% ev/d=$1.95 dd=$143 streak=10]
+base+funding_crowded_against                     2025[4.0/d wr=59.89% ev/d=$5.85 dd=$149 streak=11] 2026[2.89/d wr=59.34% ev/d=$3.91 dd=$119 streak=8] ALL[3.47/d wr=59.67% ev/d=$4.93 dd=$149 streak=11]
+base+ema50_near                                  2025[1.53/d wr=62.61% ev/d=$3.04 dd=$103 streak=8] 2026[0.88/d wr=60.07% ev/d=$1.31 dd=$83 streak=5] ALL[1.22/d wr=61.74% ev/d=$2.21 dd=$103 streak=8]
+base+late                                        2025[1.04/d wr=59.74% ev/d=$1.49 dd=$114 streak=7] 2026[0.7/d wr=61.37% ev/d=$1.22 dd=$76 streak=5] ALL[0.88/d wr=60.36% ev/d=$1.36 dd=$114 streak=7]
+base+ema20_against+eth_against (free lunch)      2025[7.71/d wr=59.37% ev/d=$10.5 dd=$172 streak=10] 2026[4.98/d wr=59.07% ev/d=$6.51 dd=$125 streak=8] ALL[6.4/d wr=59.26% ev/d=$8.59 dd=$172 streak=10]
+base+votes>=2 (5cond)                            2025[2.74/d wr=60.80% ev/d=$4.48 dd=$99 streak=6] 2026[1.82/d wr=62.11% ev/d=$3.43 dd=$93 streak=5] ALL[2.3/d wr=61.29% ev/d=$3.98 dd=$99 streak=6]
+free+votes>=2                                    2025[2.59/d wr=61.35% ev/d=$4.52 dd=$83 streak=6] 2026[1.77/d wr=62.37% ev/d=$3.42 dd=$93 streak=5] ALL[2.2/d wr=61.74% ev/d=$4.0 dd=$93 streak=6]
+base+(fc or late or ema200with)                  2025[5.53/d wr=59.59% ev/d=$7.77 dd=$166 streak=12] 2026[3.71/d wr=59.16% ev/d=$4.91 dd=$141 streak=10] ALL[4.66/d wr=59.43% ev/d=$6.4 dd=$166 streak=12]
+
+== combo 5m+15m ==
+single 15m free lunch                                2025[7.71/d wr=59.37% ev/d=$10.5 dd=$172 streak=10] 2026[4.98/d wr=59.07% ev/d=$6.51 dd=$125 streak=8] ALL[6.4/d wr=59.26% ev/d=$8.59 dd=$172 streak=10]
+single 5m base>=55                                   2025[15.3/d wr=55.10% ev/d=$8.36 dd=$531 streak=12] 2026[10.15/d wr=56.44% ev/d=$8.15 dd=$181 streak=8] ALL[12.84/d wr=55.61% ev/d=$8.26 dd=$531 streak=12]
+single 5m free lunch>=55                             2025[14.34/d wr=55.43% ev/d=$8.74 dd=$356 streak=12] 2026[10.07/d wr=56.34% ev/d=$7.87 dd=$181 streak=8] ALL[12.3/d wr=55.79% ev/d=$8.33 dd=$356 streak=12]
+both open independent (15free+5free)                 2025[22.05/d wr=56.81% ev/d=$19.24 dd=$313 streak=17] 2026[15.05/d wr=57.24% ev/d=$14.38 dd=$250 streak=11] ALL[18.7/d wr=56.98% ev/d=$16.92 dd=$313 streak=17]
+both open independent (15base+5base)                 2025[23.41/d wr=56.40% ev/d=$18.6 dd=$370 streak=17] 2026[15.23/d wr=57.27% ev/d=$14.65 dd=$241 streak=11] ALL[19.5/d wr=56.73% ev/d=$16.71 dd=$370 streak=17]
+5m free bets at 15m-free window starts: agree n=1416 conflict n=0; 5m bets with no 15m signal n=7181
+5m bets agreeing with 15m (same start)               2025[2.47/d wr=59.31% ev/d=$3.34 dd=$212 streak=7] 2026[1.54/d wr=56.81% ev/d=$1.34 dd=$138 streak=6] ALL[2.03/d wr=58.40% ev/d=$2.39 dd=$212 streak=7]
+5m bets conflicting with 15m (same start)            2025[n=0] 2026[n=0] ALL[n=0]
+5m bets, no 15m signal at start                      2025[11.87/d wr=54.63% ev/d=$5.4 dd=$489 streak=9] 2026[8.53/d wr=56.25% ev/d=$6.53 dd=$224 streak=8] ALL[10.27/d wr=55.27% ev/d=$5.94 dd=$489 streak=9]
+both, drop conflicting 5m                            2025[22.05/d wr=56.81% ev/d=$19.24 dd=$313 streak=17] 2026[15.05/d wr=57.24% ev/d=$14.38 dd=$250 streak=11] ALL[18.7/d wr=56.98% ev/d=$16.92 dd=$313 streak=17]
+both, drop both on conflict                          2025[22.05/d wr=56.81% ev/d=$19.24 dd=$313 streak=17] 2026[15.05/d wr=57.24% ev/d=$14.38 dd=$250 streak=11] ALL[18.7/d wr=56.98% ev/d=$16.92 dd=$313 streak=17]
+both, agree=same start only one bet (15m)            2025[19.58/d wr=56.49% ev/d=$15.9 dd=$287 streak=13] 2026[13.51/d wr=57.29% ev/d=$13.04 dd=$182 streak=10] ALL[16.68/d wr=56.80% ev/d=$14.53 dd=$287 streak=13]
+15m free only if 5m agrees at start                  2025[2.47/d wr=59.87% ev/d=$3.6 dd=$130 streak=8] 2026[1.54/d wr=60.89% ev/d=$2.55 dd=$63 streak=5] ALL[2.03/d wr=60.24% ev/d=$3.1 dd=$130 streak=8]
+15m free, no 5m agree at start                       2025[5.24/d wr=59.13% ev/d=$6.9 dd=$212 streak=8] 2026[3.44/d wr=58.26% ev/d=$3.96 dd=$122 streak=10] ALL[4.38/d wr=58.80% ev/d=$5.49 dd=$212 streak=10]
+direction agreement at aligned starts (all bars): 74.6% n=67105
+agree overlap outcome corr(5m win, 15m win) = 0.383 n=1416
+
+== Chainlink 5m (26d, base-feature LGBM, small sample) ==
+base >=0.55                                5.23/d wr=52.21% ev/d=$-0.04 dd=$102 streak=4
+base+funding_negative (fresh only)         n=0
+base+funding_crowded_against (fresh)       n=10
+base+ema50_near                            0.88/d wr=60.87% ev/d=$1.46 dd=$23 streak=2
+base+late                                  1.15/d wr=46.67% ev/d=$-1.23 dd=$65 streak=4
+base+ema20_against (no ETH data)           5.15/d wr=51.49% ev/d=$-0.75 dd=$120 streak=5
+base+votes>=2                              1.38/d wr=55.56% ev/d=$0.88 dd=$61 streak=4
+base >=0.575                               n=1
+base+funding_negative (fresh only)         n=0
+base+funding_crowded_against (fresh)       n=0
+base+ema50_near                            n=0
+base+late                                  n=0
+base+ema20_against (no ETH data)           n=1
+base+votes>=2                              n=0
+
+Chainlink combo same-start: 15m signals=42 5m signals=136 overlap=8 agree=8 conflict=0
+15m alone                                  1.62/d wr=50.00% ev/d=$-0.7 dd=$134 streak=6
+15m + 5m agree                             n=8
+15m + 5m conflict                          n=0
+5m alone (at 15m starts subset n/a)        5.23/d wr=52.21% ev/d=$-0.04 dd=$102 streak=4
+
+saved combo_5m15m_results.json
