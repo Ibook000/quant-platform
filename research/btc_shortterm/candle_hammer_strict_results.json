@@ -1,0 +1,2919 @@
+{
+ "days": 699,
+ "results": {
+  "hammer_ret6_ret12": {
+   "all": {
+    "n": 6612,
+    "per_day": 9.46,
+    "win_rate": 51.36
+   },
+   "2025": {
+    "n": 3311,
+    "per_day": 4.74,
+    "win_rate": 51.65
+   },
+   "2026": {
+    "n": 3301,
+    "per_day": 4.72,
+    "win_rate": 51.08
+   },
+   "weekend": {
+    "n": 2135,
+    "per_day": 3.05,
+    "win_rate": 51.8
+   },
+   "weekday": {
+    "n": 4477,
+    "per_day": 6.4,
+    "win_rate": 51.15
+   },
+   "BTC": {
+    "n": 3422,
+    "per_day": 4.9,
+    "win_rate": 50.88
+   },
+   "ETH": {
+    "n": 3190,
+    "per_day": 4.56,
+    "win_rate": 51.88
+   },
+   "bet_up": {
+    "n": 6612,
+    "per_day": 9.46,
+    "win_rate": 51.36
+   },
+   "bet_down": {
+    "n": 0,
+    "per_day": 0.0,
+    "win_rate": null
+   }
+  },
+  "invhammer_ret6_ret12": {
+   "all": {
+    "n": 6441,
+    "per_day": 9.21,
+    "win_rate": 51.28
+   },
+   "2025": {
+    "n": 3172,
+    "per_day": 4.54,
+    "win_rate": 52.43
+   },
+   "2026": {
+    "n": 3269,
+    "per_day": 4.68,
+    "win_rate": 50.17
+   },
+   "weekend": {
+    "n": 2165,
+    "per_day": 3.1,
+    "win_rate": 50.53
+   },
+   "weekday": {
+    "n": 4276,
+    "per_day": 6.12,
+    "win_rate": 51.66
+   },
+   "BTC": {
+    "n": 3314,
+    "per_day": 4.74,
+    "win_rate": 50.97
+   },
+   "ETH": {
+    "n": 3127,
+    "per_day": 4.47,
+    "win_rate": 51.61
+   },
+   "bet_up": {
+    "n": 0,
+    "per_day": 0.0,
+    "win_rate": null
+   },
+   "bet_down": {
+    "n": 6441,
+    "per_day": 9.21,
+    "win_rate": 51.28
+   }
+  },
+  "combined_ret6_ret12": {
+   "all": {
+    "n": 13053,
+    "per_day": 18.67,
+    "win_rate": 51.32
+   },
+   "2025": {
+    "n": 6483,
+    "per_day": 9.27,
+    "win_rate": 52.03
+   },
+   "2026": {
+    "n": 6570,
+    "per_day": 9.4,
+    "win_rate": 50.62
+   },
+   "weekend": {
+    "n": 4300,
+    "per_day": 6.15,
+    "win_rate": 51.16
+   },
+   "weekday": {
+    "n": 8753,
+    "per_day": 12.52,
+    "win_rate": 51.4
+   },
+   "BTC": {
+    "n": 6736,
+    "per_day": 9.64,
+    "win_rate": 50.92
+   },
+   "ETH": {
+    "n": 6317,
+    "per_day": 9.04,
+    "win_rate": 51.75
+   },
+   "bet_up": {
+    "n": 6612,
+    "per_day": 9.46,
+    "win_rate": 51.36
+   },
+   "bet_down": {
+    "n": 6441,
+    "per_day": 9.21,
+    "win_rate": 51.28
+   }
+  },
+  "control_ret6_ret12": {
+   "all": {
+    "n": 294838,
+    "per_day": 421.8,
+    "win_rate": 52.13
+   },
+   "2025": {
+    "n": 154294,
+    "per_day": 220.74,
+    "win_rate": 51.84
+   },
+   "2026": {
+    "n": 140544,
+    "per_day": 201.06,
+    "win_rate": 52.45
+   },
+   "weekend": {
+    "n": 83485,
+    "per_day": 119.43,
+    "win_rate": 52.76
+   },
+   "weekday": {
+    "n": 211353,
+    "per_day": 302.36,
+    "win_rate": 51.88
+   },
+   "BTC": {
+    "n": 148186,
+    "per_day": 212.0,
+    "win_rate": 51.58
+   },
+   "ETH": {
+    "n": 146652,
+    "per_day": 209.8,
+    "win_rate": 52.69
+   },
+   "bet_up": {
+    "n": 146263,
+    "per_day": 209.25,
+    "win_rate": 52.12
+   },
+   "bet_down": {
+    "n": 148575,
+    "per_day": 212.55,
+    "win_rate": 52.15
+   }
+  },
+  "control_nopat_ret6_ret12": {
+   "all": {
+    "n": 281785,
+    "per_day": 403.13,
+    "win_rate": 52.17
+   },
+   "2025": {
+    "n": 147811,
+    "per_day": 211.46,
+    "win_rate": 51.83
+   },
+   "2026": {
+    "n": 133974,
+    "per_day": 191.67,
+    "win_rate": 52.54
+   },
+   "weekend": {
+    "n": 79185,
+    "per_day": 113.28,
+    "win_rate": 52.84
+   },
+   "weekday": {
+    "n": 202600,
+    "per_day": 289.84,
+    "win_rate": 51.91
+   },
+   "BTC": {
+    "n": 141450,
+    "per_day": 202.36,
+    "win_rate": 51.61
+   },
+   "ETH": {
+    "n": 140335,
+    "per_day": 200.77,
+    "win_rate": 52.73
+   },
+   "bet_up": {
+    "n": 139651,
+    "per_day": 199.79,
+    "win_rate": 52.15
+   },
+   "bet_down": {
+    "n": 142134,
+    "per_day": 203.34,
+    "win_rate": 52.19
+   }
+  },
+  "hammer_ret12_0.3pct": {
+   "all": {
+    "n": 3266,
+    "per_day": 4.67,
+    "win_rate": 52.48
+   },
+   "2025": {
+    "n": 1762,
+    "per_day": 2.52,
+    "win_rate": 53.01
+   },
+   "2026": {
+    "n": 1504,
+    "per_day": 2.15,
+    "win_rate": 51.86
+   },
+   "weekend": {
+    "n": 669,
+    "per_day": 0.96,
+    "win_rate": 55.01
+   },
+   "weekday": {
+    "n": 2597,
+    "per_day": 3.72,
+    "win_rate": 51.83
+   },
+   "BTC": {
+    "n": 1276,
+    "per_day": 1.83,
+    "win_rate": 52.04
+   },
+   "ETH": {
+    "n": 1990,
+    "per_day": 2.85,
+    "win_rate": 52.76
+   },
+   "bet_up": {
+    "n": 3266,
+    "per_day": 4.67,
+    "win_rate": 52.48
+   },
+   "bet_down": {
+    "n": 0,
+    "per_day": 0.0,
+    "win_rate": null
+   }
+  },
+  "invhammer_ret12_0.3pct": {
+   "all": {
+    "n": 3094,
+    "per_day": 4.43,
+    "win_rate": 53.26
+   },
+   "2025": {
+    "n": 1629,
+    "per_day": 2.33,
+    "win_rate": 53.59
+   },
+   "2026": {
+    "n": 1465,
+    "per_day": 2.1,
+    "win_rate": 52.9
+   },
+   "weekend": {
+    "n": 608,
+    "per_day": 0.87,
+    "win_rate": 51.15
+   },
+   "weekday": {
+    "n": 2486,
+    "per_day": 3.56,
+    "win_rate": 53.78
+   },
+   "BTC": {
+    "n": 1310,
+    "per_day": 1.87,
+    "win_rate": 53.21
+   },
+   "ETH": {
+    "n": 1784,
+    "per_day": 2.55,
+    "win_rate": 53.31
+   },
+   "bet_up": {
+    "n": 0,
+    "per_day": 0.0,
+    "win_rate": null
+   },
+   "bet_down": {
+    "n": 3094,
+    "per_day": 4.43,
+    "win_rate": 53.26
+   }
+  },
+  "combined_ret12_0.3pct": {
+   "all": {
+    "n": 6360,
+    "per_day": 9.1,
+    "win_rate": 52.86
+   },
+   "2025": {
+    "n": 3391,
+    "per_day": 4.85,
+    "win_rate": 53.29
+   },
+   "2026": {
+    "n": 2969,
+    "per_day": 4.25,
+    "win_rate": 52.37
+   },
+   "weekend": {
+    "n": 1277,
+    "per_day": 1.83,
+    "win_rate": 53.17
+   },
+   "weekday": {
+    "n": 5083,
+    "per_day": 7.27,
+    "win_rate": 52.78
+   },
+   "BTC": {
+    "n": 2586,
+    "per_day": 3.7,
+    "win_rate": 52.63
+   },
+   "ETH": {
+    "n": 3774,
+    "per_day": 5.4,
+    "win_rate": 53.02
+   },
+   "bet_up": {
+    "n": 3266,
+    "per_day": 4.67,
+    "win_rate": 52.48
+   },
+   "bet_down": {
+    "n": 3094,
+    "per_day": 4.43,
+    "win_rate": 53.26
+   }
+  },
+  "control_ret12_0.3pct": {
+   "all": {
+    "n": 164355,
+    "per_day": 235.13,
+    "win_rate": 52.78
+   },
+   "2025": {
+    "n": 91002,
+    "per_day": 130.19,
+    "win_rate": 52.55
+   },
+   "2026": {
+    "n": 73353,
+    "per_day": 104.94,
+    "win_rate": 53.06
+   },
+   "weekend": {
+    "n": 31244,
+    "per_day": 44.7,
+    "win_rate": 54.5
+   },
+   "weekday": {
+    "n": 133111,
+    "per_day": 190.43,
+    "win_rate": 52.37
+   },
+   "BTC": {
+    "n": 67653,
+    "per_day": 96.79,
+    "win_rate": 52.5
+   },
+   "ETH": {
+    "n": 96702,
+    "per_day": 138.34,
+    "win_rate": 52.97
+   },
+   "bet_up": {
+    "n": 82014,
+    "per_day": 117.33,
+    "win_rate": 52.7
+   },
+   "bet_down": {
+    "n": 82341,
+    "per_day": 117.8,
+    "win_rate": 52.85
+   }
+  },
+  "control_nopat_ret12_0.3pct": {
+   "all": {
+    "n": 157995,
+    "per_day": 226.03,
+    "win_rate": 52.77
+   },
+   "2025": {
+    "n": 87611,
+    "per_day": 125.34,
+    "win_rate": 52.52
+   },
+   "2026": {
+    "n": 70384,
+    "per_day": 100.69,
+    "win_rate": 53.08
+   },
+   "weekend": {
+    "n": 29967,
+    "per_day": 42.87,
+    "win_rate": 54.56
+   },
+   "weekday": {
+    "n": 128028,
+    "per_day": 183.16,
+    "win_rate": 52.36
+   },
+   "BTC": {
+    "n": 65067,
+    "per_day": 93.09,
+    "win_rate": 52.49
+   },
+   "ETH": {
+    "n": 92928,
+    "per_day": 132.94,
+    "win_rate": 52.97
+   },
+   "bet_up": {
+    "n": 78748,
+    "per_day": 112.66,
+    "win_rate": 52.71
+   },
+   "bet_down": {
+    "n": 79247,
+    "per_day": 113.37,
+    "win_rate": 52.83
+   }
+  },
+  "hammer_ret12_0.5pct": {
+   "all": {
+    "n": 1749,
+    "per_day": 2.5,
+    "win_rate": 52.37
+   },
+   "2025": {
+    "n": 999,
+    "per_day": 1.43,
+    "win_rate": 52.95
+   },
+   "2026": {
+    "n": 750,
+    "per_day": 1.07,
+    "win_rate": 51.6
+   },
+   "weekend": {
+    "n": 303,
+    "per_day": 0.43,
+    "win_rate": 53.14
+   },
+   "weekday": {
+    "n": 1446,
+    "per_day": 2.07,
+    "win_rate": 52.21
+   },
+   "BTC": {
+    "n": 622,
+    "per_day": 0.89,
+    "win_rate": 54.02
+   },
+   "ETH": {
+    "n": 1127,
+    "per_day": 1.61,
+    "win_rate": 51.46
+   },
+   "bet_up": {
+    "n": 1749,
+    "per_day": 2.5,
+    "win_rate": 52.37
+   },
+   "bet_down": {
+    "n": 0,
+    "per_day": 0.0,
+    "win_rate": null
+   }
+  },
+  "invhammer_ret12_0.5pct": {
+   "all": {
+    "n": 1629,
+    "per_day": 2.33,
+    "win_rate": 54.94
+   },
+   "2025": {
+    "n": 886,
+    "per_day": 1.27,
+    "win_rate": 54.06
+   },
+   "2026": {
+    "n": 743,
+    "per_day": 1.06,
+    "win_rate": 55.99
+   },
+   "weekend": {
+    "n": 288,
+    "per_day": 0.41,
+    "win_rate": 52.43
+   },
+   "weekday": {
+    "n": 1341,
+    "per_day": 1.92,
+    "win_rate": 55.48
+   },
+   "BTC": {
+    "n": 598,
+    "per_day": 0.86,
+    "win_rate": 54.01
+   },
+   "ETH": {
+    "n": 1031,
+    "per_day": 1.47,
+    "win_rate": 55.48
+   },
+   "bet_up": {
+    "n": 0,
+    "per_day": 0.0,
+    "win_rate": null
+   },
+   "bet_down": {
+    "n": 1629,
+    "per_day": 2.33,
+    "win_rate": 54.94
+   }
+  },
+  "combined_ret12_0.5pct": {
+   "all": {
+    "n": 3378,
+    "per_day": 4.83,
+    "win_rate": 53.61
+   },
+   "2025": {
+    "n": 1885,
+    "per_day": 2.7,
+    "win_rate": 53.47
+   },
+   "2026": {
+    "n": 1493,
+    "per_day": 2.14,
+    "win_rate": 53.78
+   },
+   "weekend": {
+    "n": 591,
+    "per_day": 0.85,
+    "win_rate": 52.79
+   },
+   "weekday": {
+    "n": 2787,
+    "per_day": 3.99,
+    "win_rate": 53.79
+   },
+   "BTC": {
+    "n": 1220,
+    "per_day": 1.75,
+    "win_rate": 54.02
+   },
+   "ETH": {
+    "n": 2158,
+    "per_day": 3.09,
+    "win_rate": 53.38
+   },
+   "bet_up": {
+    "n": 1749,
+    "per_day": 2.5,
+    "win_rate": 52.37
+   },
+   "bet_down": {
+    "n": 1629,
+    "per_day": 2.33,
+    "win_rate": 54.94
+   }
+  },
+  "control_ret12_0.5pct": {
+   "all": {
+    "n": 92730,
+    "per_day": 132.66,
+    "win_rate": 53.09
+   },
+   "2025": {
+    "n": 52878,
+    "per_day": 75.65,
+    "win_rate": 52.84
+   },
+   "2026": {
+    "n": 39852,
+    "per_day": 57.01,
+    "win_rate": 53.43
+   },
+   "weekend": {
+    "n": 15612,
+    "per_day": 22.33,
+    "win_rate": 53.99
+   },
+   "weekday": {
+    "n": 77118,
+    "per_day": 110.33,
+    "win_rate": 52.91
+   },
+   "BTC": {
+    "n": 34074,
+    "per_day": 48.75,
+    "win_rate": 52.73
+   },
+   "ETH": {
+    "n": 58656,
+    "per_day": 83.91,
+    "win_rate": 53.3
+   },
+   "bet_up": {
+    "n": 46814,
+    "per_day": 66.97,
+    "win_rate": 52.99
+   },
+   "bet_down": {
+    "n": 45916,
+    "per_day": 65.69,
+    "win_rate": 53.2
+   }
+  },
+  "control_nopat_ret12_0.5pct": {
+   "all": {
+    "n": 89352,
+    "per_day": 127.83,
+    "win_rate": 53.07
+   },
+   "2025": {
+    "n": 50993,
+    "per_day": 72.95,
+    "win_rate": 52.82
+   },
+   "2026": {
+    "n": 38359,
+    "per_day": 54.88,
+    "win_rate": 53.41
+   },
+   "weekend": {
+    "n": 15021,
+    "per_day": 21.49,
+    "win_rate": 54.04
+   },
+   "weekday": {
+    "n": 74331,
+    "per_day": 106.34,
+    "win_rate": 52.88
+   },
+   "BTC": {
+    "n": 32854,
+    "per_day": 47.0,
+    "win_rate": 52.68
+   },
+   "ETH": {
+    "n": 56498,
+    "per_day": 80.83,
+    "win_rate": 53.3
+   },
+   "bet_up": {
+    "n": 45065,
+    "per_day": 64.47,
+    "win_rate": 53.01
+   },
+   "bet_down": {
+    "n": 44287,
+    "per_day": 63.36,
+    "win_rate": 53.14
+   }
+  },
+  "hammer_z12_1": {
+   "all": {
+    "n": 2236,
+    "per_day": 3.2,
+    "win_rate": 51.43
+   },
+   "2025": {
+    "n": 1149,
+    "per_day": 1.64,
+    "win_rate": 51.61
+   },
+   "2026": {
+    "n": 1087,
+    "per_day": 1.56,
+    "win_rate": 51.24
+   },
+   "weekend": {
+    "n": 731,
+    "per_day": 1.05,
+    "win_rate": 51.85
+   },
+   "weekday": {
+    "n": 1505,
+    "per_day": 2.15,
+    "win_rate": 51.23
+   },
+   "BTC": {
+    "n": 1145,
+    "per_day": 1.64,
+    "win_rate": 51.53
+   },
+   "ETH": {
+    "n": 1091,
+    "per_day": 1.56,
+    "win_rate": 51.33
+   },
+   "bet_up": {
+    "n": 2236,
+    "per_day": 3.2,
+    "win_rate": 51.43
+   },
+   "bet_down": {
+    "n": 0,
+    "per_day": 0.0,
+    "win_rate": null
+   }
+  },
+  "invhammer_z12_1": {
+   "all": {
+    "n": 2107,
+    "per_day": 3.01,
+    "win_rate": 55.15
+   },
+   "2025": {
+    "n": 1049,
+    "per_day": 1.5,
+    "win_rate": 56.63
+   },
+   "2026": {
+    "n": 1058,
+    "per_day": 1.51,
+    "win_rate": 53.69
+   },
+   "weekend": {
+    "n": 682,
+    "per_day": 0.98,
+    "win_rate": 52.79
+   },
+   "weekday": {
+    "n": 1425,
+    "per_day": 2.04,
+    "win_rate": 56.28
+   },
+   "BTC": {
+    "n": 1090,
+    "per_day": 1.56,
+    "win_rate": 55.32
+   },
+   "ETH": {
+    "n": 1017,
+    "per_day": 1.45,
+    "win_rate": 54.97
+   },
+   "bet_up": {
+    "n": 0,
+    "per_day": 0.0,
+    "win_rate": null
+   },
+   "bet_down": {
+    "n": 2107,
+    "per_day": 3.01,
+    "win_rate": 55.15
+   }
+  },
+  "combined_z12_1": {
+   "all": {
+    "n": 4343,
+    "per_day": 6.21,
+    "win_rate": 53.24
+   },
+   "2025": {
+    "n": 2198,
+    "per_day": 3.14,
+    "win_rate": 54.0
+   },
+   "2026": {
+    "n": 2145,
+    "per_day": 3.07,
+    "win_rate": 52.45
+   },
+   "weekend": {
+    "n": 1413,
+    "per_day": 2.02,
+    "win_rate": 52.3
+   },
+   "weekday": {
+    "n": 2930,
+    "per_day": 4.19,
+    "win_rate": 53.69
+   },
+   "BTC": {
+    "n": 2235,
+    "per_day": 3.2,
+    "win_rate": 53.38
+   },
+   "ETH": {
+    "n": 2108,
+    "per_day": 3.02,
+    "win_rate": 53.08
+   },
+   "bet_up": {
+    "n": 2236,
+    "per_day": 3.2,
+    "win_rate": 51.43
+   },
+   "bet_down": {
+    "n": 2107,
+    "per_day": 3.01,
+    "win_rate": 55.15
+   }
+  },
+  "control_z12_1": {
+   "all": {
+    "n": 104209,
+    "per_day": 149.08,
+    "win_rate": 53.37
+   },
+   "2025": {
+    "n": 54903,
+    "per_day": 78.55,
+    "win_rate": 53.26
+   },
+   "2026": {
+    "n": 49306,
+    "per_day": 70.54,
+    "win_rate": 53.5
+   },
+   "weekend": {
+    "n": 28945,
+    "per_day": 41.41,
+    "win_rate": 54.43
+   },
+   "weekday": {
+    "n": 75264,
+    "per_day": 107.67,
+    "win_rate": 52.97
+   },
+   "BTC": {
+    "n": 52847,
+    "per_day": 75.6,
+    "win_rate": 52.84
+   },
+   "ETH": {
+    "n": 51362,
+    "per_day": 73.48,
+    "win_rate": 53.92
+   },
+   "bet_up": {
+    "n": 52908,
+    "per_day": 75.69,
+    "win_rate": 53.37
+   },
+   "bet_down": {
+    "n": 51301,
+    "per_day": 73.39,
+    "win_rate": 53.38
+   }
+  },
+  "control_nopat_z12_1": {
+   "all": {
+    "n": 99866,
+    "per_day": 142.87,
+    "win_rate": 53.38
+   },
+   "2025": {
+    "n": 52705,
+    "per_day": 75.4,
+    "win_rate": 53.23
+   },
+   "2026": {
+    "n": 47161,
+    "per_day": 67.47,
+    "win_rate": 53.55
+   },
+   "weekend": {
+    "n": 27532,
+    "per_day": 39.39,
+    "win_rate": 54.54
+   },
+   "weekday": {
+    "n": 72334,
+    "per_day": 103.48,
+    "win_rate": 52.94
+   },
+   "BTC": {
+    "n": 50612,
+    "per_day": 72.41,
+    "win_rate": 52.81
+   },
+   "ETH": {
+    "n": 49254,
+    "per_day": 70.46,
+    "win_rate": 53.96
+   },
+   "bet_up": {
+    "n": 50672,
+    "per_day": 72.49,
+    "win_rate": 53.45
+   },
+   "bet_down": {
+    "n": 49194,
+    "per_day": 70.38,
+    "win_rate": 53.3
+   }
+  },
+  "hammer_ema20_50": {
+   "all": {
+    "n": 7579,
+    "per_day": 10.84,
+    "win_rate": 50.56
+   },
+   "2025": {
+    "n": 3797,
+    "per_day": 5.43,
+    "win_rate": 51.59
+   },
+   "2026": {
+    "n": 3782,
+    "per_day": 5.41,
+    "win_rate": 49.52
+   },
+   "weekend": {
+    "n": 2405,
+    "per_day": 3.44,
+    "win_rate": 51.02
+   },
+   "weekday": {
+    "n": 5174,
+    "per_day": 7.4,
+    "win_rate": 50.35
+   },
+   "BTC": {
+    "n": 3978,
+    "per_day": 5.69,
+    "win_rate": 50.38
+   },
+   "ETH": {
+    "n": 3601,
+    "per_day": 5.15,
+    "win_rate": 50.76
+   },
+   "bet_up": {
+    "n": 7579,
+    "per_day": 10.84,
+    "win_rate": 50.56
+   },
+   "bet_down": {
+    "n": 0,
+    "per_day": 0.0,
+    "win_rate": null
+   }
+  },
+  "invhammer_ema20_50": {
+   "all": {
+    "n": 7834,
+    "per_day": 11.21,
+    "win_rate": 51.48
+   },
+   "2025": {
+    "n": 3843,
+    "per_day": 5.5,
+    "win_rate": 52.15
+   },
+   "2026": {
+    "n": 3991,
+    "per_day": 5.71,
+    "win_rate": 50.84
+   },
+   "weekend": {
+    "n": 2687,
+    "per_day": 3.84,
+    "win_rate": 51.43
+   },
+   "weekday": {
+    "n": 5147,
+    "per_day": 7.36,
+    "win_rate": 51.51
+   },
+   "BTC": {
+    "n": 4017,
+    "per_day": 5.75,
+    "win_rate": 50.78
+   },
+   "ETH": {
+    "n": 3817,
+    "per_day": 5.46,
+    "win_rate": 52.21
+   },
+   "bet_up": {
+    "n": 0,
+    "per_day": 0.0,
+    "win_rate": null
+   },
+   "bet_down": {
+    "n": 7834,
+    "per_day": 11.21,
+    "win_rate": 51.48
+   }
+  },
+  "combined_ema20_50": {
+   "all": {
+    "n": 15413,
+    "per_day": 22.05,
+    "win_rate": 51.03
+   },
+   "2025": {
+    "n": 7640,
+    "per_day": 10.93,
+    "win_rate": 51.87
+   },
+   "2026": {
+    "n": 7773,
+    "per_day": 11.12,
+    "win_rate": 50.2
+   },
+   "weekend": {
+    "n": 5092,
+    "per_day": 7.28,
+    "win_rate": 51.24
+   },
+   "weekday": {
+    "n": 10321,
+    "per_day": 14.77,
+    "win_rate": 50.93
+   },
+   "BTC": {
+    "n": 7995,
+    "per_day": 11.44,
+    "win_rate": 50.58
+   },
+   "ETH": {
+    "n": 7418,
+    "per_day": 10.61,
+    "win_rate": 51.51
+   },
+   "bet_up": {
+    "n": 7579,
+    "per_day": 10.84,
+    "win_rate": 50.56
+   },
+   "bet_down": {
+    "n": 7834,
+    "per_day": 11.21,
+    "win_rate": 51.48
+   }
+  },
+  "control_ema20_50": {
+   "all": {
+    "n": 341624,
+    "per_day": 488.73,
+    "win_rate": 51.9
+   },
+   "2025": {
+    "n": 178511,
+    "per_day": 255.38,
+    "win_rate": 51.57
+   },
+   "2026": {
+    "n": 163113,
+    "per_day": 233.35,
+    "win_rate": 52.27
+   },
+   "weekend": {
+    "n": 98038,
+    "per_day": 140.25,
+    "win_rate": 52.33
+   },
+   "weekday": {
+    "n": 243586,
+    "per_day": 348.48,
+    "win_rate": 51.73
+   },
+   "BTC": {
+    "n": 171158,
+    "per_day": 244.86,
+    "win_rate": 51.39
+   },
+   "ETH": {
+    "n": 170466,
+    "per_day": 243.87,
+    "win_rate": 52.42
+   },
+   "bet_up": {
+    "n": 167023,
+    "per_day": 238.95,
+    "win_rate": 51.83
+   },
+   "bet_down": {
+    "n": 174601,
+    "per_day": 249.79,
+    "win_rate": 51.98
+   }
+  },
+  "control_nopat_ema20_50": {
+   "all": {
+    "n": 326211,
+    "per_day": 466.68,
+    "win_rate": 51.95
+   },
+   "2025": {
+    "n": 170871,
+    "per_day": 244.45,
+    "win_rate": 51.56
+   },
+   "2026": {
+    "n": 155340,
+    "per_day": 222.23,
+    "win_rate": 52.37
+   },
+   "weekend": {
+    "n": 92946,
+    "per_day": 132.97,
+    "win_rate": 52.39
+   },
+   "weekday": {
+    "n": 233265,
+    "per_day": 333.71,
+    "win_rate": 51.77
+   },
+   "BTC": {
+    "n": 163163,
+    "per_day": 233.42,
+    "win_rate": 51.43
+   },
+   "ETH": {
+    "n": 163048,
+    "per_day": 233.26,
+    "win_rate": 52.46
+   },
+   "bet_up": {
+    "n": 159444,
+    "per_day": 228.1,
+    "win_rate": 51.89
+   },
+   "bet_down": {
+    "n": 166767,
+    "per_day": 238.58,
+    "win_rate": 52.0
+   }
+  },
+  "hammer_prior3": {
+   "all": {
+    "n": 2150,
+    "per_day": 3.08,
+    "win_rate": 50.37
+   },
+   "2025": {
+    "n": 1107,
+    "per_day": 1.58,
+    "win_rate": 50.5
+   },
+   "2026": {
+    "n": 1043,
+    "per_day": 1.49,
+    "win_rate": 50.24
+   },
+   "weekend": {
+    "n": 698,
+    "per_day": 1.0,
+    "win_rate": 49.57
+   },
+   "weekday": {
+    "n": 1452,
+    "per_day": 2.08,
+    "win_rate": 50.76
+   },
+   "BTC": {
+    "n": 1113,
+    "per_day": 1.59,
+    "win_rate": 50.76
+   },
+   "ETH": {
+    "n": 1037,
+    "per_day": 1.48,
+    "win_rate": 49.95
+   },
+   "bet_up": {
+    "n": 2150,
+    "per_day": 3.08,
+    "win_rate": 50.37
+   },
+   "bet_down": {
+    "n": 0,
+    "per_day": 0.0,
+    "win_rate": null
+   }
+  },
+  "invhammer_prior3": {
+   "all": {
+    "n": 2034,
+    "per_day": 2.91,
+    "win_rate": 52.41
+   },
+   "2025": {
+    "n": 1063,
+    "per_day": 1.52,
+    "win_rate": 53.9
+   },
+   "2026": {
+    "n": 971,
+    "per_day": 1.39,
+    "win_rate": 50.77
+   },
+   "weekend": {
+    "n": 704,
+    "per_day": 1.01,
+    "win_rate": 52.84
+   },
+   "weekday": {
+    "n": 1330,
+    "per_day": 1.9,
+    "win_rate": 52.18
+   },
+   "BTC": {
+    "n": 1032,
+    "per_day": 1.48,
+    "win_rate": 53.29
+   },
+   "ETH": {
+    "n": 1002,
+    "per_day": 1.43,
+    "win_rate": 51.5
+   },
+   "bet_up": {
+    "n": 0,
+    "per_day": 0.0,
+    "win_rate": null
+   },
+   "bet_down": {
+    "n": 2034,
+    "per_day": 2.91,
+    "win_rate": 52.41
+   }
+  },
+  "combined_prior3": {
+   "all": {
+    "n": 4184,
+    "per_day": 5.99,
+    "win_rate": 51.36
+   },
+   "2025": {
+    "n": 2170,
+    "per_day": 3.1,
+    "win_rate": 52.17
+   },
+   "2026": {
+    "n": 2014,
+    "per_day": 2.88,
+    "win_rate": 50.5
+   },
+   "weekend": {
+    "n": 1402,
+    "per_day": 2.01,
+    "win_rate": 51.21
+   },
+   "weekday": {
+    "n": 2782,
+    "per_day": 3.98,
+    "win_rate": 51.44
+   },
+   "BTC": {
+    "n": 2145,
+    "per_day": 3.07,
+    "win_rate": 51.98
+   },
+   "ETH": {
+    "n": 2039,
+    "per_day": 2.92,
+    "win_rate": 50.71
+   },
+   "bet_up": {
+    "n": 2150,
+    "per_day": 3.08,
+    "win_rate": 50.37
+   },
+   "bet_down": {
+    "n": 2034,
+    "per_day": 2.91,
+    "win_rate": 52.41
+   }
+  },
+  "control_prior3": {
+   "all": {
+    "n": 93991,
+    "per_day": 134.46,
+    "win_rate": 51.99
+   },
+   "2025": {
+    "n": 49678,
+    "per_day": 71.07,
+    "win_rate": 52.46
+   },
+   "2026": {
+    "n": 44313,
+    "per_day": 63.39,
+    "win_rate": 51.46
+   },
+   "weekend": {
+    "n": 26395,
+    "per_day": 37.76,
+    "win_rate": 52.4
+   },
+   "weekday": {
+    "n": 67596,
+    "per_day": 96.7,
+    "win_rate": 51.83
+   },
+   "BTC": {
+    "n": 47631,
+    "per_day": 68.14,
+    "win_rate": 51.43
+   },
+   "ETH": {
+    "n": 46360,
+    "per_day": 66.32,
+    "win_rate": 52.56
+   },
+   "bet_up": {
+    "n": 47044,
+    "per_day": 67.3,
+    "win_rate": 51.88
+   },
+   "bet_down": {
+    "n": 46947,
+    "per_day": 67.16,
+    "win_rate": 52.1
+   }
+  },
+  "control_nopat_prior3": {
+   "all": {
+    "n": 89807,
+    "per_day": 128.48,
+    "win_rate": 52.02
+   },
+   "2025": {
+    "n": 47508,
+    "per_day": 67.97,
+    "win_rate": 52.47
+   },
+   "2026": {
+    "n": 42299,
+    "per_day": 60.51,
+    "win_rate": 51.5
+   },
+   "weekend": {
+    "n": 24993,
+    "per_day": 35.76,
+    "win_rate": 52.46
+   },
+   "weekday": {
+    "n": 64814,
+    "per_day": 92.72,
+    "win_rate": 51.85
+   },
+   "BTC": {
+    "n": 45486,
+    "per_day": 65.07,
+    "win_rate": 51.4
+   },
+   "ETH": {
+    "n": 44321,
+    "per_day": 63.41,
+    "win_rate": 52.65
+   },
+   "bet_up": {
+    "n": 44894,
+    "per_day": 64.23,
+    "win_rate": 51.95
+   },
+   "bet_down": {
+    "n": 44913,
+    "per_day": 64.25,
+    "win_rate": 52.08
+   }
+  },
+  "hammer_new_extreme12": {
+   "all": {
+    "n": 3904,
+    "per_day": 5.59,
+    "win_rate": 51.05
+   },
+   "2025": {
+    "n": 1928,
+    "per_day": 2.76,
+    "win_rate": 51.87
+   },
+   "2026": {
+    "n": 1976,
+    "per_day": 2.83,
+    "win_rate": 50.25
+   },
+   "weekend": {
+    "n": 1186,
+    "per_day": 1.7,
+    "win_rate": 51.26
+   },
+   "weekday": {
+    "n": 2718,
+    "per_day": 3.89,
+    "win_rate": 50.96
+   },
+   "BTC": {
+    "n": 2015,
+    "per_day": 2.88,
+    "win_rate": 51.22
+   },
+   "ETH": {
+    "n": 1889,
+    "per_day": 2.7,
+    "win_rate": 50.87
+   },
+   "bet_up": {
+    "n": 3904,
+    "per_day": 5.59,
+    "win_rate": 51.05
+   },
+   "bet_down": {
+    "n": 0,
+    "per_day": 0.0,
+    "win_rate": null
+   }
+  },
+  "invhammer_new_extreme12": {
+   "all": {
+    "n": 3764,
+    "per_day": 5.38,
+    "win_rate": 51.59
+   },
+   "2025": {
+    "n": 1886,
+    "per_day": 2.7,
+    "win_rate": 52.92
+   },
+   "2026": {
+    "n": 1878,
+    "per_day": 2.69,
+    "win_rate": 50.27
+   },
+   "weekend": {
+    "n": 1225,
+    "per_day": 1.75,
+    "win_rate": 50.29
+   },
+   "weekday": {
+    "n": 2539,
+    "per_day": 3.63,
+    "win_rate": 52.23
+   },
+   "BTC": {
+    "n": 1950,
+    "per_day": 2.79,
+    "win_rate": 51.28
+   },
+   "ETH": {
+    "n": 1814,
+    "per_day": 2.6,
+    "win_rate": 51.93
+   },
+   "bet_up": {
+    "n": 0,
+    "per_day": 0.0,
+    "win_rate": null
+   },
+   "bet_down": {
+    "n": 3764,
+    "per_day": 5.38,
+    "win_rate": 51.59
+   }
+  },
+  "combined_new_extreme12": {
+   "all": {
+    "n": 7668,
+    "per_day": 10.97,
+    "win_rate": 51.32
+   },
+   "2025": {
+    "n": 3814,
+    "per_day": 5.46,
+    "win_rate": 52.39
+   },
+   "2026": {
+    "n": 3854,
+    "per_day": 5.51,
+    "win_rate": 50.26
+   },
+   "weekend": {
+    "n": 2411,
+    "per_day": 3.45,
+    "win_rate": 50.77
+   },
+   "weekday": {
+    "n": 5257,
+    "per_day": 7.52,
+    "win_rate": 51.57
+   },
+   "BTC": {
+    "n": 3965,
+    "per_day": 5.67,
+    "win_rate": 51.25
+   },
+   "ETH": {
+    "n": 3703,
+    "per_day": 5.3,
+    "win_rate": 51.39
+   },
+   "bet_up": {
+    "n": 3904,
+    "per_day": 5.59,
+    "win_rate": 51.05
+   },
+   "bet_down": {
+    "n": 3764,
+    "per_day": 5.38,
+    "win_rate": 51.59
+   }
+  },
+  "control_new_extreme12": {
+   "all": {
+    "n": 112790,
+    "per_day": 161.36,
+    "win_rate": 53.25
+   },
+   "2025": {
+    "n": 59970,
+    "per_day": 85.79,
+    "win_rate": 53.22
+   },
+   "2026": {
+    "n": 52820,
+    "per_day": 75.57,
+    "win_rate": 53.28
+   },
+   "weekend": {
+    "n": 30719,
+    "per_day": 43.95,
+    "win_rate": 53.91
+   },
+   "weekday": {
+    "n": 82071,
+    "per_day": 117.41,
+    "win_rate": 53.0
+   },
+   "BTC": {
+    "n": 59404,
+    "per_day": 84.98,
+    "win_rate": 52.64
+   },
+   "ETH": {
+    "n": 53386,
+    "per_day": 76.37,
+    "win_rate": 53.93
+   },
+   "bet_up": {
+    "n": 56898,
+    "per_day": 81.4,
+    "win_rate": 53.05
+   },
+   "bet_down": {
+    "n": 55892,
+    "per_day": 79.96,
+    "win_rate": 53.45
+   }
+  },
+  "control_nopat_new_extreme12": {
+   "all": {
+    "n": 105129,
+    "per_day": 150.4,
+    "win_rate": 53.39
+   },
+   "2025": {
+    "n": 56159,
+    "per_day": 80.34,
+    "win_rate": 53.28
+   },
+   "2026": {
+    "n": 48970,
+    "per_day": 70.06,
+    "win_rate": 53.52
+   },
+   "weekend": {
+    "n": 28310,
+    "per_day": 40.5,
+    "win_rate": 54.18
+   },
+   "weekday": {
+    "n": 76819,
+    "per_day": 109.9,
+    "win_rate": 53.1
+   },
+   "BTC": {
+    "n": 55444,
+    "per_day": 79.32,
+    "win_rate": 52.73
+   },
+   "ETH": {
+    "n": 49685,
+    "per_day": 71.08,
+    "win_rate": 54.12
+   },
+   "bet_up": {
+    "n": 52994,
+    "per_day": 75.81,
+    "win_rate": 53.2
+   },
+   "bet_down": {
+    "n": 52135,
+    "per_day": 74.59,
+    "win_rate": 53.58
+   }
+  },
+  "hammer_near_extreme12": {
+   "all": {
+    "n": 7772,
+    "per_day": 11.12,
+    "win_rate": 50.63
+   },
+   "2025": {
+    "n": 3666,
+    "per_day": 5.24,
+    "win_rate": 52.05
+   },
+   "2026": {
+    "n": 4106,
+    "per_day": 5.87,
+    "win_rate": 49.37
+   },
+   "weekend": {
+    "n": 2988,
+    "per_day": 4.27,
+    "win_rate": 51.54
+   },
+   "weekday": {
+    "n": 4784,
+    "per_day": 6.84,
+    "win_rate": 50.06
+   },
+   "BTC": {
+    "n": 4464,
+    "per_day": 6.39,
+    "win_rate": 49.89
+   },
+   "ETH": {
+    "n": 3308,
+    "per_day": 4.73,
+    "win_rate": 51.63
+   },
+   "bet_up": {
+    "n": 7772,
+    "per_day": 11.12,
+    "win_rate": 50.63
+   },
+   "bet_down": {
+    "n": 0,
+    "per_day": 0.0,
+    "win_rate": null
+   }
+  },
+  "invhammer_near_extreme12": {
+   "all": {
+    "n": 7708,
+    "per_day": 11.03,
+    "win_rate": 51.25
+   },
+   "2025": {
+    "n": 3606,
+    "per_day": 5.16,
+    "win_rate": 53.19
+   },
+   "2026": {
+    "n": 4102,
+    "per_day": 5.87,
+    "win_rate": 49.54
+   },
+   "weekend": {
+    "n": 3069,
+    "per_day": 4.39,
+    "win_rate": 50.86
+   },
+   "weekday": {
+    "n": 4639,
+    "per_day": 6.64,
+    "win_rate": 51.5
+   },
+   "BTC": {
+    "n": 4390,
+    "per_day": 6.28,
+    "win_rate": 51.44
+   },
+   "ETH": {
+    "n": 3318,
+    "per_day": 4.75,
+    "win_rate": 50.99
+   },
+   "bet_up": {
+    "n": 0,
+    "per_day": 0.0,
+    "win_rate": null
+   },
+   "bet_down": {
+    "n": 7708,
+    "per_day": 11.03,
+    "win_rate": 51.25
+   }
+  },
+  "combined_near_extreme12": {
+   "all": {
+    "n": 15480,
+    "per_day": 22.15,
+    "win_rate": 50.94
+   },
+   "2025": {
+    "n": 7272,
+    "per_day": 10.4,
+    "win_rate": 52.61
+   },
+   "2026": {
+    "n": 8208,
+    "per_day": 11.74,
+    "win_rate": 49.45
+   },
+   "weekend": {
+    "n": 6057,
+    "per_day": 8.67,
+    "win_rate": 51.2
+   },
+   "weekday": {
+    "n": 9423,
+    "per_day": 13.48,
+    "win_rate": 50.77
+   },
+   "BTC": {
+    "n": 8854,
+    "per_day": 12.67,
+    "win_rate": 50.66
+   },
+   "ETH": {
+    "n": 6626,
+    "per_day": 9.48,
+    "win_rate": 51.31
+   },
+   "bet_up": {
+    "n": 7772,
+    "per_day": 11.12,
+    "win_rate": 50.63
+   },
+   "bet_down": {
+    "n": 7708,
+    "per_day": 11.03,
+    "win_rate": 51.25
+   }
+  },
+  "control_near_extreme12": {
+   "all": {
+    "n": 255169,
+    "per_day": 365.05,
+    "win_rate": 51.95
+   },
+   "2025": {
+    "n": 131147,
+    "per_day": 187.62,
+    "win_rate": 51.9
+   },
+   "2026": {
+    "n": 124022,
+    "per_day": 177.43,
+    "win_rate": 52.0
+   },
+   "weekend": {
+    "n": 82872,
+    "per_day": 118.56,
+    "win_rate": 52.37
+   },
+   "weekday": {
+    "n": 172297,
+    "per_day": 246.49,
+    "win_rate": 51.74
+   },
+   "BTC": {
+    "n": 142748,
+    "per_day": 204.22,
+    "win_rate": 51.33
+   },
+   "ETH": {
+    "n": 112421,
+    "per_day": 160.83,
+    "win_rate": 52.73
+   },
+   "bet_up": {
+    "n": 135791,
+    "per_day": 194.26,
+    "win_rate": 51.66
+   },
+   "bet_down": {
+    "n": 119378,
+    "per_day": 170.78,
+    "win_rate": 52.27
+   }
+  },
+  "control_nopat_near_extreme12": {
+   "all": {
+    "n": 241531,
+    "per_day": 345.54,
+    "win_rate": 51.99
+   },
+   "2025": {
+    "n": 124515,
+    "per_day": 178.13,
+    "win_rate": 51.84
+   },
+   "2026": {
+    "n": 117016,
+    "per_day": 167.4,
+    "win_rate": 52.15
+   },
+   "weekend": {
+    "n": 78198,
+    "per_day": 111.87,
+    "win_rate": 52.39
+   },
+   "weekday": {
+    "n": 163333,
+    "per_day": 233.67,
+    "win_rate": 51.8
+   },
+   "BTC": {
+    "n": 135308,
+    "per_day": 193.57,
+    "win_rate": 51.36
+   },
+   "ETH": {
+    "n": 106223,
+    "per_day": 151.96,
+    "win_rate": 52.8
+   },
+   "bet_up": {
+    "n": 128019,
+    "per_day": 183.15,
+    "win_rate": 51.72
+   },
+   "bet_down": {
+    "n": 113512,
+    "per_day": 162.39,
+    "win_rate": 52.3
+   }
+  },
+  "hammer_moderate": {
+   "all": {
+    "n": 7660,
+    "per_day": 10.96,
+    "win_rate": 51.24
+   },
+   "2025": {
+    "n": 3840,
+    "per_day": 5.49,
+    "win_rate": 51.98
+   },
+   "2026": {
+    "n": 3820,
+    "per_day": 5.46,
+    "win_rate": 50.5
+   },
+   "weekend": {
+    "n": 2452,
+    "per_day": 3.51,
+    "win_rate": 51.26
+   },
+   "weekday": {
+    "n": 5208,
+    "per_day": 7.45,
+    "win_rate": 51.23
+   },
+   "BTC": {
+    "n": 4002,
+    "per_day": 5.73,
+    "win_rate": 50.9
+   },
+   "ETH": {
+    "n": 3658,
+    "per_day": 5.23,
+    "win_rate": 51.61
+   },
+   "bet_up": {
+    "n": 7660,
+    "per_day": 10.96,
+    "win_rate": 51.24
+   },
+   "bet_down": {
+    "n": 0,
+    "per_day": 0.0,
+    "win_rate": null
+   }
+  },
+  "invhammer_moderate": {
+   "all": {
+    "n": 7653,
+    "per_day": 10.95,
+    "win_rate": 51.21
+   },
+   "2025": {
+    "n": 3745,
+    "per_day": 5.36,
+    "win_rate": 52.34
+   },
+   "2026": {
+    "n": 3908,
+    "per_day": 5.59,
+    "win_rate": 50.13
+   },
+   "weekend": {
+    "n": 2607,
+    "per_day": 3.73,
+    "win_rate": 50.75
+   },
+   "weekday": {
+    "n": 5046,
+    "per_day": 7.22,
+    "win_rate": 51.45
+   },
+   "BTC": {
+    "n": 3922,
+    "per_day": 5.61,
+    "win_rate": 50.97
+   },
+   "ETH": {
+    "n": 3731,
+    "per_day": 5.34,
+    "win_rate": 51.46
+   },
+   "bet_up": {
+    "n": 0,
+    "per_day": 0.0,
+    "win_rate": null
+   },
+   "bet_down": {
+    "n": 7653,
+    "per_day": 10.95,
+    "win_rate": 51.21
+   }
+  },
+  "combined_moderate": {
+   "all": {
+    "n": 15313,
+    "per_day": 21.91,
+    "win_rate": 51.22
+   },
+   "2025": {
+    "n": 7585,
+    "per_day": 10.85,
+    "win_rate": 52.16
+   },
+   "2026": {
+    "n": 7728,
+    "per_day": 11.06,
+    "win_rate": 50.31
+   },
+   "weekend": {
+    "n": 5059,
+    "per_day": 7.24,
+    "win_rate": 51.0
+   },
+   "weekday": {
+    "n": 10254,
+    "per_day": 14.67,
+    "win_rate": 51.34
+   },
+   "BTC": {
+    "n": 7924,
+    "per_day": 11.34,
+    "win_rate": 50.93
+   },
+   "ETH": {
+    "n": 7389,
+    "per_day": 10.57,
+    "win_rate": 51.54
+   },
+   "bet_up": {
+    "n": 7660,
+    "per_day": 10.96,
+    "win_rate": 51.24
+   },
+   "bet_down": {
+    "n": 7653,
+    "per_day": 10.95,
+    "win_rate": 51.21
+   }
+  },
+  "control_moderate": {
+   "all": {
+    "n": 340309,
+    "per_day": 486.85,
+    "win_rate": 51.9
+   },
+   "2025": {
+    "n": 177675,
+    "per_day": 254.18,
+    "win_rate": 51.63
+   },
+   "2026": {
+    "n": 162634,
+    "per_day": 232.67,
+    "win_rate": 52.21
+   },
+   "weekend": {
+    "n": 96817,
+    "per_day": 138.51,
+    "win_rate": 52.46
+   },
+   "weekday": {
+    "n": 243492,
+    "per_day": 348.34,
+    "win_rate": 51.68
+   },
+   "BTC": {
+    "n": 170736,
+    "per_day": 244.26,
+    "win_rate": 51.33
+   },
+   "ETH": {
+    "n": 169573,
+    "per_day": 242.59,
+    "win_rate": 52.49
+   },
+   "bet_up": {
+    "n": 167589,
+    "per_day": 239.76,
+    "win_rate": 51.91
+   },
+   "bet_down": {
+    "n": 172720,
+    "per_day": 247.1,
+    "win_rate": 51.9
+   }
+  },
+  "control_nopat_moderate": {
+   "all": {
+    "n": 324996,
+    "per_day": 464.94,
+    "win_rate": 51.94
+   },
+   "2025": {
+    "n": 170090,
+    "per_day": 243.33,
+    "win_rate": 51.6
+   },
+   "2026": {
+    "n": 154906,
+    "per_day": 221.61,
+    "win_rate": 52.3
+   },
+   "weekend": {
+    "n": 91758,
+    "per_day": 131.27,
+    "win_rate": 52.54
+   },
+   "weekday": {
+    "n": 233238,
+    "per_day": 333.67,
+    "win_rate": 51.7
+   },
+   "BTC": {
+    "n": 162812,
+    "per_day": 232.92,
+    "win_rate": 51.34
+   },
+   "ETH": {
+    "n": 162184,
+    "per_day": 232.02,
+    "win_rate": 52.53
+   },
+   "bet_up": {
+    "n": 159929,
+    "per_day": 228.8,
+    "win_rate": 51.94
+   },
+   "bet_down": {
+    "n": 165067,
+    "per_day": 236.15,
+    "win_rate": 51.93
+   }
+  },
+  "hammer_strict": {
+   "all": {
+    "n": 1682,
+    "per_day": 2.41,
+    "win_rate": 51.78
+   },
+   "2025": {
+    "n": 842,
+    "per_day": 1.2,
+    "win_rate": 52.14
+   },
+   "2026": {
+    "n": 840,
+    "per_day": 1.2,
+    "win_rate": 51.43
+   },
+   "weekend": {
+    "n": 557,
+    "per_day": 0.8,
+    "win_rate": 51.71
+   },
+   "weekday": {
+    "n": 1125,
+    "per_day": 1.61,
+    "win_rate": 51.82
+   },
+   "BTC": {
+    "n": 909,
+    "per_day": 1.3,
+    "win_rate": 51.16
+   },
+   "ETH": {
+    "n": 773,
+    "per_day": 1.11,
+    "win_rate": 52.52
+   },
+   "bet_up": {
+    "n": 1682,
+    "per_day": 2.41,
+    "win_rate": 51.78
+   },
+   "bet_down": {
+    "n": 0,
+    "per_day": 0.0,
+    "win_rate": null
+   }
+  },
+  "invhammer_strict": {
+   "all": {
+    "n": 1613,
+    "per_day": 2.31,
+    "win_rate": 55.73
+   },
+   "2025": {
+    "n": 825,
+    "per_day": 1.18,
+    "win_rate": 56.73
+   },
+   "2026": {
+    "n": 788,
+    "per_day": 1.13,
+    "win_rate": 54.7
+   },
+   "weekend": {
+    "n": 542,
+    "per_day": 0.78,
+    "win_rate": 52.21
+   },
+   "weekday": {
+    "n": 1071,
+    "per_day": 1.53,
+    "win_rate": 57.52
+   },
+   "BTC": {
+    "n": 882,
+    "per_day": 1.26,
+    "win_rate": 54.76
+   },
+   "ETH": {
+    "n": 731,
+    "per_day": 1.05,
+    "win_rate": 56.91
+   },
+   "bet_up": {
+    "n": 0,
+    "per_day": 0.0,
+    "win_rate": null
+   },
+   "bet_down": {
+    "n": 1613,
+    "per_day": 2.31,
+    "win_rate": 55.73
+   }
+  },
+  "combined_strict": {
+   "all": {
+    "n": 3295,
+    "per_day": 4.71,
+    "win_rate": 53.72
+   },
+   "2025": {
+    "n": 1667,
+    "per_day": 2.38,
+    "win_rate": 54.41
+   },
+   "2026": {
+    "n": 1628,
+    "per_day": 2.33,
+    "win_rate": 53.01
+   },
+   "weekend": {
+    "n": 1099,
+    "per_day": 1.57,
+    "win_rate": 51.96
+   },
+   "weekday": {
+    "n": 2196,
+    "per_day": 3.14,
+    "win_rate": 54.6
+   },
+   "BTC": {
+    "n": 1791,
+    "per_day": 2.56,
+    "win_rate": 52.93
+   },
+   "ETH": {
+    "n": 1504,
+    "per_day": 2.15,
+    "win_rate": 54.65
+   },
+   "bet_up": {
+    "n": 1682,
+    "per_day": 2.41,
+    "win_rate": 51.78
+   },
+   "bet_down": {
+    "n": 1613,
+    "per_day": 2.31,
+    "win_rate": 55.73
+   }
+  },
+  "control_strict": {
+   "all": {
+    "n": 69757,
+    "per_day": 99.8,
+    "win_rate": 54.15
+   },
+   "2025": {
+    "n": 37254,
+    "per_day": 53.3,
+    "win_rate": 53.93
+   },
+   "2026": {
+    "n": 32503,
+    "per_day": 46.5,
+    "win_rate": 54.39
+   },
+   "weekend": {
+    "n": 20350,
+    "per_day": 29.11,
+    "win_rate": 55.1
+   },
+   "weekday": {
+    "n": 49407,
+    "per_day": 70.68,
+    "win_rate": 53.75
+   },
+   "BTC": {
+    "n": 38602,
+    "per_day": 55.22,
+    "win_rate": 53.28
+   },
+   "ETH": {
+    "n": 31155,
+    "per_day": 44.57,
+    "win_rate": 55.21
+   },
+   "bet_up": {
+    "n": 35482,
+    "per_day": 50.76,
+    "win_rate": 53.86
+   },
+   "bet_down": {
+    "n": 34275,
+    "per_day": 49.03,
+    "win_rate": 54.44
+   }
+  },
+  "control_nopat_strict": {
+   "all": {
+    "n": 66462,
+    "per_day": 95.08,
+    "win_rate": 54.17
+   },
+   "2025": {
+    "n": 35587,
+    "per_day": 50.91,
+    "win_rate": 53.9
+   },
+   "2026": {
+    "n": 30875,
+    "per_day": 44.17,
+    "win_rate": 54.47
+   },
+   "weekend": {
+    "n": 19251,
+    "per_day": 27.54,
+    "win_rate": 55.28
+   },
+   "weekday": {
+    "n": 47211,
+    "per_day": 67.54,
+    "win_rate": 53.71
+   },
+   "BTC": {
+    "n": 36811,
+    "per_day": 52.66,
+    "win_rate": 53.3
+   },
+   "ETH": {
+    "n": 29651,
+    "per_day": 42.42,
+    "win_rate": 55.24
+   },
+   "bet_up": {
+    "n": 33800,
+    "per_day": 48.35,
+    "win_rate": 53.97
+   },
+   "bet_down": {
+    "n": 32662,
+    "per_day": 46.73,
+    "win_rate": 54.37
+   }
+  },
+  "hammer_strict2": {
+   "all": {
+    "n": 711,
+    "per_day": 1.02,
+    "win_rate": 53.31
+   },
+   "2025": {
+    "n": 393,
+    "per_day": 0.56,
+    "win_rate": 53.94
+   },
+   "2026": {
+    "n": 318,
+    "per_day": 0.45,
+    "win_rate": 52.52
+   },
+   "weekend": {
+    "n": 134,
+    "per_day": 0.19,
+    "win_rate": 50.75
+   },
+   "weekday": {
+    "n": 577,
+    "per_day": 0.83,
+    "win_rate": 53.9
+   },
+   "BTC": {
+    "n": 300,
+    "per_day": 0.43,
+    "win_rate": 53.67
+   },
+   "ETH": {
+    "n": 411,
+    "per_day": 0.59,
+    "win_rate": 53.04
+   },
+   "bet_up": {
+    "n": 711,
+    "per_day": 1.02,
+    "win_rate": 53.31
+   },
+   "bet_down": {
+    "n": 0,
+    "per_day": 0.0,
+    "win_rate": null
+   }
+  },
+  "invhammer_strict2": {
+   "all": {
+    "n": 640,
+    "per_day": 0.92,
+    "win_rate": 52.97
+   },
+   "2025": {
+    "n": 350,
+    "per_day": 0.5,
+    "win_rate": 55.14
+   },
+   "2026": {
+    "n": 290,
+    "per_day": 0.41,
+    "win_rate": 50.34
+   },
+   "weekend": {
+    "n": 129,
+    "per_day": 0.18,
+    "win_rate": 54.26
+   },
+   "weekday": {
+    "n": 511,
+    "per_day": 0.73,
+    "win_rate": 52.64
+   },
+   "BTC": {
+    "n": 272,
+    "per_day": 0.39,
+    "win_rate": 54.41
+   },
+   "ETH": {
+    "n": 368,
+    "per_day": 0.53,
+    "win_rate": 51.9
+   },
+   "bet_up": {
+    "n": 0,
+    "per_day": 0.0,
+    "win_rate": null
+   },
+   "bet_down": {
+    "n": 640,
+    "per_day": 0.92,
+    "win_rate": 52.97
+   }
+  },
+  "combined_strict2": {
+   "all": {
+    "n": 1351,
+    "per_day": 1.93,
+    "win_rate": 53.15
+   },
+   "2025": {
+    "n": 743,
+    "per_day": 1.06,
+    "win_rate": 54.51
+   },
+   "2026": {
+    "n": 608,
+    "per_day": 0.87,
+    "win_rate": 51.48
+   },
+   "weekend": {
+    "n": 263,
+    "per_day": 0.38,
+    "win_rate": 52.47
+   },
+   "weekday": {
+    "n": 1088,
+    "per_day": 1.56,
+    "win_rate": 53.31
+   },
+   "BTC": {
+    "n": 572,
+    "per_day": 0.82,
+    "win_rate": 54.02
+   },
+   "ETH": {
+    "n": 779,
+    "per_day": 1.11,
+    "win_rate": 52.5
+   },
+   "bet_up": {
+    "n": 711,
+    "per_day": 1.02,
+    "win_rate": 53.31
+   },
+   "bet_down": {
+    "n": 640,
+    "per_day": 0.92,
+    "win_rate": 52.97
+   }
+  },
+  "control_strict2": {
+   "all": {
+    "n": 31939,
+    "per_day": 45.69,
+    "win_rate": 54.4
+   },
+   "2025": {
+    "n": 17732,
+    "per_day": 25.37,
+    "win_rate": 54.58
+   },
+   "2026": {
+    "n": 14207,
+    "per_day": 20.32,
+    "win_rate": 54.18
+   },
+   "weekend": {
+    "n": 6012,
+    "per_day": 8.6,
+    "win_rate": 56.42
+   },
+   "weekday": {
+    "n": 25927,
+    "per_day": 37.09,
+    "win_rate": 53.94
+   },
+   "BTC": {
+    "n": 14136,
+    "per_day": 20.22,
+    "win_rate": 53.11
+   },
+   "ETH": {
+    "n": 17803,
+    "per_day": 25.47,
+    "win_rate": 55.43
+   },
+   "bet_up": {
+    "n": 16188,
+    "per_day": 23.16,
+    "win_rate": 53.94
+   },
+   "bet_down": {
+    "n": 15751,
+    "per_day": 22.53,
+    "win_rate": 54.88
+   }
+  },
+  "control_nopat_strict2": {
+   "all": {
+    "n": 30588,
+    "per_day": 43.76,
+    "win_rate": 54.46
+   },
+   "2025": {
+    "n": 16989,
+    "per_day": 24.3,
+    "win_rate": 54.58
+   },
+   "2026": {
+    "n": 13599,
+    "per_day": 19.45,
+    "win_rate": 54.31
+   },
+   "weekend": {
+    "n": 5749,
+    "per_day": 8.22,
+    "win_rate": 56.6
+   },
+   "weekday": {
+    "n": 24839,
+    "per_day": 35.54,
+    "win_rate": 53.96
+   },
+   "BTC": {
+    "n": 13564,
+    "per_day": 19.4,
+    "win_rate": 53.07
+   },
+   "ETH": {
+    "n": 17024,
+    "per_day": 24.35,
+    "win_rate": 55.57
+   },
+   "bet_up": {
+    "n": 15477,
+    "per_day": 22.14,
+    "win_rate": 53.97
+   },
+   "bet_down": {
+    "n": 15111,
+    "per_day": 21.62,
+    "win_rate": 54.96
+   }
+  },
+  "hammer_all_tiers": {
+   "all": {
+    "n": 1196,
+    "per_day": 1.71,
+    "win_rate": 52.42
+   },
+   "2025": {
+    "n": 618,
+    "per_day": 0.88,
+    "win_rate": 52.59
+   },
+   "2026": {
+    "n": 578,
+    "per_day": 0.83,
+    "win_rate": 52.25
+   },
+   "weekend": {
+    "n": 371,
+    "per_day": 0.53,
+    "win_rate": 50.67
+   },
+   "weekday": {
+    "n": 825,
+    "per_day": 1.18,
+    "win_rate": 53.21
+   },
+   "BTC": {
+    "n": 624,
+    "per_day": 0.89,
+    "win_rate": 52.72
+   },
+   "ETH": {
+    "n": 572,
+    "per_day": 0.82,
+    "win_rate": 52.1
+   },
+   "bet_up": {
+    "n": 1196,
+    "per_day": 1.71,
+    "win_rate": 52.42
+   },
+   "bet_down": {
+    "n": 0,
+    "per_day": 0.0,
+    "win_rate": null
+   }
+  },
+  "invhammer_all_tiers": {
+   "all": {
+    "n": 1209,
+    "per_day": 1.73,
+    "win_rate": 53.18
+   },
+   "2025": {
+    "n": 650,
+    "per_day": 0.93,
+    "win_rate": 55.23
+   },
+   "2026": {
+    "n": 559,
+    "per_day": 0.8,
+    "win_rate": 50.81
+   },
+   "weekend": {
+    "n": 423,
+    "per_day": 0.61,
+    "win_rate": 53.19
+   },
+   "weekday": {
+    "n": 786,
+    "per_day": 1.12,
+    "win_rate": 53.18
+   },
+   "BTC": {
+    "n": 621,
+    "per_day": 0.89,
+    "win_rate": 54.59
+   },
+   "ETH": {
+    "n": 588,
+    "per_day": 0.84,
+    "win_rate": 51.7
+   },
+   "bet_up": {
+    "n": 0,
+    "per_day": 0.0,
+    "win_rate": null
+   },
+   "bet_down": {
+    "n": 1209,
+    "per_day": 1.73,
+    "win_rate": 53.18
+   }
+  },
+  "combined_all_tiers": {
+   "all": {
+    "n": 2405,
+    "per_day": 3.44,
+    "win_rate": 52.81
+   },
+   "2025": {
+    "n": 1268,
+    "per_day": 1.81,
+    "win_rate": 53.94
+   },
+   "2026": {
+    "n": 1137,
+    "per_day": 1.63,
+    "win_rate": 51.54
+   },
+   "weekend": {
+    "n": 794,
+    "per_day": 1.14,
+    "win_rate": 52.02
+   },
+   "weekday": {
+    "n": 1611,
+    "per_day": 2.3,
+    "win_rate": 53.2
+   },
+   "BTC": {
+    "n": 1245,
+    "per_day": 1.78,
+    "win_rate": 53.65
+   },
+   "ETH": {
+    "n": 1160,
+    "per_day": 1.66,
+    "win_rate": 51.9
+   },
+   "bet_up": {
+    "n": 1196,
+    "per_day": 1.71,
+    "win_rate": 52.42
+   },
+   "bet_down": {
+    "n": 1209,
+    "per_day": 1.73,
+    "win_rate": 53.18
+   }
+  },
+  "control_all_tiers": {
+   "all": {
+    "n": 47214,
+    "per_day": 67.55,
+    "win_rate": 53.5
+   },
+   "2025": {
+    "n": 25370,
+    "per_day": 36.29,
+    "win_rate": 53.83
+   },
+   "2026": {
+    "n": 21844,
+    "per_day": 31.25,
+    "win_rate": 53.12
+   },
+   "weekend": {
+    "n": 13413,
+    "per_day": 19.19,
+    "win_rate": 54.12
+   },
+   "weekday": {
+    "n": 33801,
+    "per_day": 48.36,
+    "win_rate": 53.26
+   },
+   "BTC": {
+    "n": 25618,
+    "per_day": 36.65,
+    "win_rate": 52.4
+   },
+   "ETH": {
+    "n": 21596,
+    "per_day": 30.9,
+    "win_rate": 54.81
+   },
+   "bet_up": {
+    "n": 23365,
+    "per_day": 33.43,
+    "win_rate": 53.2
+   },
+   "bet_down": {
+    "n": 23849,
+    "per_day": 34.12,
+    "win_rate": 53.8
+   }
+  },
+  "control_nopat_all_tiers": {
+   "all": {
+    "n": 44809,
+    "per_day": 64.1,
+    "win_rate": 53.54
+   },
+   "2025": {
+    "n": 24102,
+    "per_day": 34.48,
+    "win_rate": 53.82
+   },
+   "2026": {
+    "n": 20707,
+    "per_day": 29.62,
+    "win_rate": 53.21
+   },
+   "weekend": {
+    "n": 12619,
+    "per_day": 18.05,
+    "win_rate": 54.25
+   },
+   "weekday": {
+    "n": 32190,
+    "per_day": 46.05,
+    "win_rate": 53.26
+   },
+   "BTC": {
+    "n": 24373,
+    "per_day": 34.87,
+    "win_rate": 52.33
+   },
+   "ETH": {
+    "n": 20436,
+    "per_day": 29.24,
+    "win_rate": 54.98
+   },
+   "bet_up": {
+    "n": 22169,
+    "per_day": 31.72,
+    "win_rate": 53.24
+   },
+   "bet_down": {
+    "n": 22640,
+    "per_day": 32.39,
+    "win_rate": 53.83
+   }
+  },
+  "combined_strict_shape_strict_trend": {
+   "all": {
+    "n": 3255,
+    "per_day": 4.66,
+    "win_rate": 53.76
+   },
+   "2025": {
+    "n": 1652,
+    "per_day": 2.36,
+    "win_rate": 54.42
+   },
+   "2026": {
+    "n": 1603,
+    "per_day": 2.29,
+    "win_rate": 53.09
+   },
+   "weekend": {
+    "n": 1090,
+    "per_day": 1.56,
+    "win_rate": 52.02
+   },
+   "weekday": {
+    "n": 2165,
+    "per_day": 3.1,
+    "win_rate": 54.64
+   },
+   "BTC": {
+    "n": 1767,
+    "per_day": 2.53,
+    "win_rate": 53.08
+   },
+   "ETH": {
+    "n": 1488,
+    "per_day": 2.13,
+    "win_rate": 54.57
+   },
+   "bet_up": {
+    "n": 1656,
+    "per_day": 2.37,
+    "win_rate": 51.87
+   },
+   "bet_down": {
+    "n": 1599,
+    "per_day": 2.29,
+    "win_rate": 55.72
+   }
+  },
+  "combined_strict_shape_moderate": {
+   "all": {
+    "n": 15124,
+    "per_day": 21.64,
+    "win_rate": 51.3
+   },
+   "2025": {
+    "n": 7495,
+    "per_day": 10.72,
+    "win_rate": 52.23
+   },
+   "2026": {
+    "n": 7629,
+    "per_day": 10.91,
+    "win_rate": 50.37
+   },
+   "weekend": {
+    "n": 5014,
+    "per_day": 7.17,
+    "win_rate": 51.02
+   },
+   "weekday": {
+    "n": 10110,
+    "per_day": 14.46,
+    "win_rate": 51.43
+   },
+   "BTC": {
+    "n": 7822,
+    "per_day": 11.19,
+    "win_rate": 51.02
+   },
+   "ETH": {
+    "n": 7302,
+    "per_day": 10.45,
+    "win_rate": 51.59
+   },
+   "bet_up": {
+    "n": 7555,
+    "per_day": 10.81,
+    "win_rate": 51.32
+   },
+   "bet_down": {
+    "n": 7569,
+    "per_day": 10.83,
+    "win_rate": 51.27
+   }
+  }
+ }
+}
