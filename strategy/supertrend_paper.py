@@ -58,7 +58,14 @@ def build_daily():
     fund['funding_rate'] = fund.funding_rate.fillna(fund.binance_funding_rate)
     kl['bucket'] = (kl.datetime + pd.Timedelta(hours=8)).dt.normalize()
     daily = kl.groupby(['coin', 'bucket']).agg(
-        high=('high', 'max'), low=('low', 'min'), close=('close', 'last')).reset_index()
+        high=('high', 'max'), low=('low', 'min'), close=('close', 'last'),
+        n_bars=('datetime', 'nunique')).reset_index()
+    # Use completed daily bars only (same as the backtest): the Shanghai day
+    # `bucket` closes at 00:00 Shanghai the next day, and a full day has 24
+    # hourly bars. Drop the current unfinished day and any day with gaps.
+    today_sh = pd.Timestamp.now(tz='Asia/Shanghai').tz_localize(None).normalize()
+    daily = daily[(daily.bucket < today_sh) & (daily.n_bars >= 24)]
+    daily = daily.drop(columns='n_bars')
     fund['bucket'] = (fund.datetime + pd.Timedelta(hours=7)).dt.normalize()
     fd = fund.groupby(['coin', 'bucket']).funding_rate.sum().rename('funding_sum').reset_index()
     daily = daily.merge(fd, on=['coin', 'bucket'], how='left')
@@ -79,7 +86,7 @@ def weights(sel, sign):
 def main():
     fetch(); d = build_daily()
     today = pd.Timestamp.now(tz='Asia/Shanghai').tz_localize(None).normalize()
-    dates = sorted(x for x in d.bucket.unique() if x <= today)
+    dates = sorted(x for x in d.bucket.unique() if x < today)
     if os.path.exists(STATE):
         state = json.load(open(STATE))
         todo = [x for x in dates if x > pd.Timestamp(state['last_decision'])]
