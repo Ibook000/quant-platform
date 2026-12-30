@@ -1,16 +1,16 @@
 {
  "start_equity": 1000.0,
- "equity": 996.707438588508,
+ "equity": 1014.484507967445,
  "cohorts": [
   {
-   "LINK": 0.15,
-   "XRP": 0.15,
-   "ZEC": 0.15,
    "TRX": 0.15,
-   "PEPE": -0.08980152000256632,
-   "AAVE": -0.08351137460825418,
-   "UNI": -0.08154685780607161,
-   "BCH": -0.10453768215568678
+   "LINK": 0.15,
+   "NEAR": 0.14601219376073676,
+   "ZEC": 0.14443248501588696,
+   "PEPE": -0.11793453562022257,
+   "SOL": -0.11852986110858671,
+   "BCH": -0.11234574264800316,
+   "UNI": -0.06074518184656383
   },
   {
    "LINK": 0.15,
@@ -54,22 +54,22 @@
   }
  ],
  "prev_weights": {
-  "LINK": 0.08990643601318332,
-  "XRP": 0.09,
-  "ZEC": 0.14315258294929703,
   "TRX": 0.15,
-  "PEPE": -0.09776529002561932,
-  "AAVE": -0.049917863732096605,
-  "UNI": -0.07610910099955447,
-  "BCH": -0.045995521853628304,
+  "LINK": 0.08990643601318332,
+  "NEAR": 0.08296715970118439,
+  "ZEC": 0.14203907995247442,
+  "PEPE": -0.10339189314915057,
+  "SOL": -0.04940036332156499,
+  "BCH": -0.04755713395209158,
+  "UNI": -0.07194876580765291,
+  "XRP": 0.06,
+  "AAVE": -0.03321558881044577,
   "HYPE": -0.09896177738189646,
   "BTC": 0.03,
-  "NEAR": 0.05376472094903704,
-  "SOL": -0.02569439109984765,
   "DOGE": 0.029820561906015647
  },
- "last_decision": "2026-12-30",
- "day_index": 5,
+ "last_decision": "2026-12-31",
+ "day_index": 6,
  "history": [
   {
    "date": "2026-12-26",
@@ -95,6 +95,11 @@
    "date": "2026-12-29",
    "pnl_pct": 0.7348,
    "equity": 996.76
+  },
+  {
+   "date": "2026-12-30",
+   "pnl_pct": 1.787,
+   "equity": 1014.52
   }
  ],
  "trades": [
@@ -349,213 +354,269 @@
    "from_pct": 14.75,
    "to_pct": 14.32,
    "amount": -4.32
+  },
+  {
+   "date": "2026-12-31",
+   "coin": "AAVE",
+   "from_pct": -4.99,
+   "to_pct": -3.32,
+   "amount": 16.94
+  },
+  {
+   "date": "2026-12-31",
+   "coin": "BCH",
+   "from_pct": -4.6,
+   "to_pct": -4.76,
+   "amount": -1.58
+  },
+  {
+   "date": "2026-12-31",
+   "coin": "NEAR",
+   "from_pct": 5.38,
+   "to_pct": 8.3,
+   "amount": 29.63
+  },
+  {
+   "date": "2026-12-31",
+   "coin": "PEPE",
+   "from_pct": -9.78,
+   "to_pct": -10.34,
+   "amount": -5.71
+  },
+  {
+   "date": "2026-12-31",
+   "coin": "SOL",
+   "from_pct": -2.57,
+   "to_pct": -4.94,
+   "amount": -24.05
+  },
+  {
+   "date": "2026-12-31",
+   "coin": "UNI",
+   "from_pct": -7.61,
+   "to_pct": -7.19,
+   "amount": 4.22
+  },
+  {
+   "date": "2026-12-31",
+   "coin": "XRP",
+   "from_pct": 9.0,
+   "to_pct": 6.0,
+   "amount": -30.43
+  },
+  {
+   "date": "2026-12-31",
+   "coin": "ZEC",
+   "from_pct": 14.32,
+   "to_pct": 14.2,
+   "amount": -1.13
   }
  ],
  "ranking": [
   {
    "coin": "ZEC",
-   "score": 0.3079,
-   "beta90": 1.28,
-   "price": 849.36
+   "score": 0.2616,
+   "beta90": 1.292,
+   "price": 945.6
   },
   {
    "coin": "NEAR",
-   "score": 0.1395,
-   "beta90": 1.307,
-   "price": 2.239
-  },
-  {
-   "coin": "TRX",
-   "score": 0.1373,
-   "beta90": 0.215,
-   "price": 0.28652
-  },
-  {
-   "coin": "DOGE",
-   "score": 0.0826,
-   "beta90": 1.17,
-   "price": 0.0461
-  },
-  {
-   "coin": "SUI",
-   "score": 0.0731,
-   "beta90": 1.136,
-   "price": 0.5512
+   "score": 0.1114,
+   "beta90": 1.317,
+   "price": 2.438
   },
   {
    "coin": "LINK",
+   "score": 0.0748,
+   "beta90": 1.01,
+   "price": 7.481
+  },
+  {
+   "coin": "TRX",
+   "score": 0.0725,
+   "beta90": 0.215,
+   "price": 0.28645
+  },
+  {
+   "coin": "ETH",
    "score": 0.0702,
-   "beta90": 1.012,
-   "price": 7.499
+   "beta90": 0.978,
+   "price": 1576.96
+  },
+  {
+   "coin": "AAVE",
+   "score": 0.0606,
+   "beta90": 1.064,
+   "price": 94.86
+  },
+  {
+   "coin": "BTC",
+   "score": 0.0574,
+   "beta90": 0.879,
+   "price": 48862.2
+  },
+  {
+   "coin": "DOGE",
+   "score": 0.0493,
+   "beta90": 1.17,
+   "price": 0.04649
   },
   {
    "coin": "XRP",
-   "score": 0.0573,
+   "score": 0.049,
    "beta90": 0.889,
    "price": 0.7493
   },
   {
-   "coin": "BTC",
-   "score": 0.0514,
-   "beta90": 0.878,
-   "price": 48258.2
-  },
-  {
    "coin": "BNB",
-   "score": 0.0346,
+   "score": 0.0457,
    "beta90": 0.828,
-   "price": 458.35
+   "price": 460.0
   },
   {
-   "coin": "ETH",
-   "score": 0.0302,
-   "beta90": 0.976,
-   "price": 1544.17
-  },
-  {
-   "coin": "AAVE",
-   "score": -0.0245,
-   "beta90": 1.067,
-   "price": 94.87
-  },
-  {
-   "coin": "SOL",
-   "score": -0.0316,
-   "beta90": 1.051,
-   "price": 59.59
-  },
-  {
-   "coin": "BCH",
-   "score": -0.046,
-   "beta90": 0.994,
-   "price": 180.35
+   "coin": "SUI",
+   "score": 0.0366,
+   "beta90": 1.136,
+   "price": 0.5547
   },
   {
    "coin": "HYPE",
-   "score": -0.0492,
-   "beta90": 0.857,
-   "price": 67.904
+   "score": 0.012,
+   "beta90": 0.851,
+   "price": 65.173
   },
   {
    "coin": "UNI",
-   "score": -0.0549,
-   "beta90": 1.181,
-   "price": 4.615
+   "score": 0.0055,
+   "beta90": 1.184,
+   "price": 4.835
+  },
+  {
+   "coin": "BCH",
+   "score": -0.0066,
+   "beta90": 0.995,
+   "price": 184.05
+  },
+  {
+   "coin": "SOL",
+   "score": -0.0514,
+   "beta90": 1.051,
+   "price": 59.95
   },
   {
    "coin": "PEPE",
-   "score": -0.0823,
+   "score": -0.1394,
    "beta90": 1.214,
-   "price": 3.7504e-06
+   "price": 3.853e-06
   }
  ],
  "positions": [
   {
    "coin": "TRX",
    "weight_pct": 15.0,
-   "amount": 149.51,
+   "amount": 152.17,
    "side": "long",
-   "price": 0.28652,
-   "score": 0.1373
+   "price": 0.28645,
+   "score": 0.0725
   },
   {
    "coin": "ZEC",
-   "weight_pct": 14.32,
-   "amount": 142.68,
+   "weight_pct": 14.2,
+   "amount": 144.1,
    "side": "long",
-   "price": 849.36,
-   "score": 0.3079
-  },
-  {
-   "coin": "XRP",
-   "weight_pct": 9.0,
-   "amount": 89.7,
-   "side": "long",
-   "price": 0.7493,
-   "score": 0.0573
+   "price": 945.6,
+   "score": 0.2616
   },
   {
    "coin": "LINK",
    "weight_pct": 8.99,
-   "amount": 89.61,
+   "amount": 91.21,
    "side": "long",
-   "price": 7.499,
-   "score": 0.0702
+   "price": 7.481,
+   "score": 0.0748
   },
   {
    "coin": "NEAR",
-   "weight_pct": 5.38,
-   "amount": 53.59,
+   "weight_pct": 8.3,
+   "amount": 84.17,
    "side": "long",
-   "price": 2.239,
-   "score": 0.1395
+   "price": 2.438,
+   "score": 0.1114
+  },
+  {
+   "coin": "XRP",
+   "weight_pct": 6.0,
+   "amount": 60.87,
+   "side": "long",
+   "price": 0.7493,
+   "score": 0.049
   },
   {
    "coin": "BTC",
    "weight_pct": 3.0,
-   "amount": 29.9,
+   "amount": 30.43,
    "side": "long",
-   "price": 48258.2,
-   "score": 0.0514
+   "price": 48862.2,
+   "score": 0.0574
   },
   {
    "coin": "DOGE",
    "weight_pct": 2.98,
-   "amount": 29.72,
+   "amount": 30.25,
    "side": "long",
-   "price": 0.0461,
-   "score": 0.0826
-  },
-  {
-   "coin": "SOL",
-   "weight_pct": -2.57,
-   "amount": -25.61,
-   "side": "short",
-   "price": 59.59,
-   "score": -0.0316
-  },
-  {
-   "coin": "BCH",
-   "weight_pct": -4.6,
-   "amount": -45.84,
-   "side": "short",
-   "price": 180.35,
-   "score": -0.046
+   "price": 0.04649,
+   "score": 0.0493
   },
   {
    "coin": "AAVE",
-   "weight_pct": -4.99,
-   "amount": -49.75,
+   "weight_pct": -3.32,
+   "amount": -33.7,
    "side": "short",
-   "price": 94.87,
-   "score": -0.0245
+   "price": 94.86,
+   "score": 0.0606
+  },
+  {
+   "coin": "BCH",
+   "weight_pct": -4.76,
+   "amount": -48.25,
+   "side": "short",
+   "price": 184.05,
+   "score": -0.0066
+  },
+  {
+   "coin": "SOL",
+   "weight_pct": -4.94,
+   "amount": -50.12,
+   "side": "short",
+   "price": 59.95,
+   "score": -0.0514
   },
   {
    "coin": "UNI",
-   "weight_pct": -7.61,
-   "amount": -75.86,
+   "weight_pct": -7.19,
+   "amount": -72.99,
    "side": "short",
-   "price": 4.615,
-   "score": -0.0549
-  },
-  {
-   "coin": "PEPE",
-   "weight_pct": -9.78,
-   "amount": -97.44,
-   "side": "short",
-   "price": 3.7504e-06,
-   "score": -0.0823
+   "price": 4.835,
+   "score": 0.0055
   },
   {
    "coin": "HYPE",
    "weight_pct": -9.9,
-   "amount": -98.64,
+   "amount": -100.4,
    "side": "short",
-   "price": 67.904,
-   "score": -0.0492
+   "price": 65.173,
+   "score": 0.012
+  },
+  {
+   "coin": "PEPE",
+   "weight_pct": -10.34,
+   "amount": -104.89,
+   "side": "short",
+   "price": 3.853e-06,
+   "score": -0.1394
   }
  ],
  "start_date": "2026-12-26",
- "long_gross": 0.5572,
- "short_gross": 0.4428
+ "long_gross": 0.5904,
+ "short_gross": 0.4096
 }
