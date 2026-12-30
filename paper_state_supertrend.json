@@ -1,15 +1,15 @@
 {
  "start_equity": 1000.0,
- "equity": 1008.382412207903,
+ "equity": 1009.209181238251,
  "prev_weights": {
-  "LINK": 0.12135875424075834,
-  "ETH": 0.1262137485864139,
-  "TRX": 0.2524274971728278,
-  "DOT": -0.12387125232390422,
-  "ADA": -0.16535769815404863,
-  "DOGE": -0.21077104952204712
+  "BTC": 0.12561226840111184,
+  "ETH": 0.12316319479666449,
+  "TRX": 0.2512245368022237,
+  "XRP": -0.1396552977769904,
+  "DOT": -0.15261167661996417,
+  "DOGE": -0.20773302560304546
  },
- "last_decision": "2026-12-27",
+ "last_decision": "2026-12-30",
  "history": [
   {
    "date": "2026-12-25",
@@ -25,6 +25,21 @@
    "date": "2026-12-26",
    "pnl_pct": 0.2768,
    "equity": 1008.51
+  },
+  {
+   "date": "2026-12-27",
+   "pnl_pct": 0.3292,
+   "equity": 1011.7
+  },
+  {
+   "date": "2026-12-28",
+   "pnl_pct": 0.3724,
+   "equity": 1015.26
+  },
+  {
+   "date": "2026-12-29",
+   "pnl_pct": -0.5832,
+   "equity": 1009.34
   }
  ],
  "trades": [
@@ -167,118 +182,251 @@
    "from_pct": 25.06,
    "to_pct": 25.24,
    "amount": 1.86
+  },
+  {
+   "date": "2026-12-28",
+   "coin": "ADA",
+   "from_pct": -16.54,
+   "to_pct": -19.65,
+   "amount": -31.51
+  },
+  {
+   "date": "2026-12-28",
+   "coin": "BTC",
+   "from_pct": 0,
+   "to_pct": 12.55,
+   "amount": 126.94
+  },
+  {
+   "date": "2026-12-28",
+   "coin": "DOGE",
+   "from_pct": -21.08,
+   "to_pct": 0,
+   "amount": 213.19
+  },
+  {
+   "date": "2026-12-28",
+   "coin": "DOT",
+   "from_pct": -12.39,
+   "to_pct": -15.03,
+   "amount": -26.68
+  },
+  {
+   "date": "2026-12-28",
+   "coin": "ETH",
+   "from_pct": 12.62,
+   "to_pct": 12.35,
+   "amount": -2.75
+  },
+  {
+   "date": "2026-12-28",
+   "coin": "LINK",
+   "from_pct": 12.14,
+   "to_pct": 0,
+   "amount": -122.75
+  },
+  {
+   "date": "2026-12-28",
+   "coin": "TRX",
+   "from_pct": 25.24,
+   "to_pct": 25.1,
+   "amount": -1.44
+  },
+  {
+   "date": "2026-12-28",
+   "coin": "XRP",
+   "from_pct": 0,
+   "to_pct": -15.32,
+   "amount": -155.0
+  },
+  {
+   "date": "2026-12-29",
+   "coin": "ADA",
+   "from_pct": -19.65,
+   "to_pct": -19.35,
+   "amount": 3.06
+  },
+  {
+   "date": "2026-12-29",
+   "coin": "BTC",
+   "from_pct": 12.55,
+   "to_pct": 12.29,
+   "amount": -2.61
+  },
+  {
+   "date": "2026-12-29",
+   "coin": "DOT",
+   "from_pct": -15.03,
+   "to_pct": -15.9,
+   "amount": -8.9
+  },
+  {
+   "date": "2026-12-29",
+   "coin": "ETH",
+   "from_pct": 12.35,
+   "to_pct": 12.57,
+   "amount": 2.23
+  },
+  {
+   "date": "2026-12-29",
+   "coin": "XRP",
+   "from_pct": -15.32,
+   "to_pct": -14.75,
+   "amount": 5.84
+  },
+  {
+   "date": "2026-12-30",
+   "coin": "ADA",
+   "from_pct": -19.35,
+   "to_pct": 0,
+   "amount": 195.28
+  },
+  {
+   "date": "2026-12-30",
+   "coin": "BTC",
+   "from_pct": 12.29,
+   "to_pct": 12.56,
+   "amount": 2.71
+  },
+  {
+   "date": "2026-12-30",
+   "coin": "DOGE",
+   "from_pct": 0,
+   "to_pct": -20.77,
+   "amount": -209.65
+  },
+  {
+   "date": "2026-12-30",
+   "coin": "DOT",
+   "from_pct": -15.9,
+   "to_pct": -15.26,
+   "amount": 6.46
+  },
+  {
+   "date": "2026-12-30",
+   "coin": "ETH",
+   "from_pct": 12.57,
+   "to_pct": 12.32,
+   "amount": -2.55
+  },
+  {
+   "date": "2026-12-30",
+   "coin": "XRP",
+   "from_pct": -14.75,
+   "to_pct": -13.97,
+   "amount": 7.9
   }
  ],
  "positions": [
   {
    "coin": "TRX",
-   "weight_pct": 25.24,
-   "amount": 254.54,
+   "weight_pct": 25.12,
+   "amount": 253.54,
    "side": "long",
-   "price": 0.28717,
-   "score": 3.1338
+   "price": 0.28591,
+   "score": 2.9425
+  },
+  {
+   "coin": "BTC",
+   "weight_pct": 12.56,
+   "amount": 126.77,
+   "side": "long",
+   "price": 48659.7,
+   "score": -2.0473
   },
   {
    "coin": "ETH",
-   "weight_pct": 12.62,
-   "amount": 127.27,
+   "weight_pct": 12.32,
+   "amount": 124.3,
    "side": "long",
-   "price": 1598.41,
-   "score": -0.7788
+   "price": 1574.8,
+   "score": -1.1115
   },
   {
-   "coin": "LINK",
-   "weight_pct": 12.14,
-   "amount": 122.38,
-   "side": "long",
-   "price": 7.882,
-   "score": -1.2251
+   "coin": "XRP",
+   "weight_pct": -13.97,
+   "amount": -140.94,
+   "side": "short",
+   "price": 0.7562,
+   "score": -2.8968
   },
   {
    "coin": "DOT",
-   "weight_pct": -12.39,
-   "amount": -124.91,
+   "weight_pct": -15.26,
+   "amount": -154.02,
    "side": "short",
-   "price": 0.5382,
-   "score": -2.9842
-  },
-  {
-   "coin": "ADA",
-   "weight_pct": -16.54,
-   "amount": -166.74,
-   "side": "short",
-   "price": 0.1264,
-   "score": -2.2126
+   "price": 0.5293,
+   "score": -2.7982
   },
   {
    "coin": "DOGE",
-   "weight_pct": -21.08,
-   "amount": -212.54,
+   "weight_pct": -20.77,
+   "amount": -209.65,
    "side": "short",
-   "price": 0.04864,
-   "score": -1.8643
+   "price": 0.04674,
+   "score": -2.7639
   }
  ],
  "ranking": [
   {
    "coin": "TRX",
-   "score": 3.1338,
+   "score": 2.9425,
    "beta90": 0,
-   "price": 0.28717
+   "price": 0.28591
   },
   {
    "coin": "ETH",
-   "score": -0.7788,
+   "score": -1.1115,
    "beta90": 0,
-   "price": 1598.41
-  },
-  {
-   "coin": "LINK",
-   "score": -1.2251,
-   "beta90": 0,
-   "price": 7.882
+   "price": 1574.8
   },
   {
    "coin": "BTC",
-   "score": -1.3858,
+   "score": -2.0473,
    "beta90": 0,
-   "price": 49916.9
-  },
-  {
-   "coin": "XRP",
-   "score": -1.766,
-   "beta90": 0,
-   "price": 0.8039
-  },
-  {
-   "coin": "BNB",
-   "score": -1.8125,
-   "beta90": 0,
-   "price": 470.15
+   "price": 48659.7
   },
   {
    "coin": "SOL",
-   "score": -1.8507,
+   "score": -2.231,
    "beta90": 0,
-   "price": 60.73
+   "price": 60.15
   },
   {
-   "coin": "DOGE",
-   "score": -1.8643,
+   "coin": "LINK",
+   "score": -2.2326,
    "beta90": 0,
-   "price": 0.04864
+   "price": 7.498
+  },
+  {
+   "coin": "BNB",
+   "score": -2.5754,
+   "beta90": 0,
+   "price": 460.34
   },
   {
    "coin": "ADA",
-   "score": -2.2126,
+   "score": -2.7429,
    "beta90": 0,
-   "price": 0.1264
+   "price": 0.1244
+  },
+  {
+   "coin": "DOGE",
+   "score": -2.7639,
+   "beta90": 0,
+   "price": 0.04674
   },
   {
    "coin": "DOT",
-   "score": -2.9842,
+   "score": -2.7982,
    "beta90": 0,
-   "price": 0.5382
+   "price": 0.5293
+  },
+  {
+   "coin": "XRP",
+   "score": -2.8968,
+   "beta90": 0,
+   "price": 0.7562
   }
  ],
  "start_date": "2026-12-25",
