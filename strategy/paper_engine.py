@@ -64,12 +64,14 @@ def cap_weights(scaled,cap=0.15):
 
 def main():
     download_latest()
-    panel,returns=u.build_panel(COINS); df=u.prepare(panel)
+    today=pd.Timestamp.now(tz='Asia/Shanghai').tz_localize(None).normalize()
+    panel,returns=u.build_panel(COINS,end_date=str((today+pd.Timedelta(days=1)).date()))
+    df=u.prepare(panel)
     ret_map={(r.date,r.coin):(r.ret_day,r.funding_sum) for r in returns.itertuples()}
     usable=df.dropna(subset=['rv7','mom7']).copy()
     # only decision dates with all 16 coins scored
     counts=usable.groupby('date').coin.nunique()
-    valid_dates=sorted(counts[counts>=16].index)
+    valid_dates=sorted(d for d in counts[counts>=16].index if d<=today)
     latest=valid_dates[-1]
     if os.path.exists(STATE):
         state=json.load(open(STATE))
