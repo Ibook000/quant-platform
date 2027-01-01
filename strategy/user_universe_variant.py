@@ -57,7 +57,8 @@ def daily_from_bars(bars,funding):
         funding_abs=('funding_abs','mean'),funding_sum=('funding_rate','sum')).reset_index()
     return daily.merge(fd,on=['coin','bucket'],how='left')
 
-def build_panel(coins):
+def build_panel(coins, end_date='2026-12-25'):
+    # end_date defaults to the backtest cutoff; paper trading passes a live end
     kl=pd.concat([load_filtered('kline',['datetime','coin','open','high','low','close','volume','taker_buy_volume'],coins),
                   load_recent_kline(coins)]).drop_duplicates(['coin','datetime'])
     fund_long=load_filtered('funding',['datetime','coin','funding_rate','binance_funding_rate'],coins)
@@ -71,11 +72,11 @@ def build_panel(coins):
                     fund_recent[['datetime','coin','funding_rate']],
                     fund_live]).drop_duplicates(['coin','datetime'])
     daily=daily_from_bars(kl,fund)
-    dates=pd.date_range('2020-01-01','2026-12-25',freq='D')
+    dates=pd.date_range('2020-01-01',end_date,freq='D')
     idx=pd.MultiIndex.from_product([coins,dates],names=['coin','bucket'])
     daily=daily.set_index(['coin','bucket']).reindex(idx).reset_index().sort_values(['coin','bucket']).reset_index(drop=True)
     daily=vm.add_features(daily); daily=rm.add_rank_features(daily)
-    mdates=pd.date_range('2020-09-01','2026-12-25',freq='D')
+    mdates=pd.date_range('2020-09-01',end_date,freq='D')
     members=pd.MultiIndex.from_product([mdates,coins],names=['date','coin']).to_frame(index=False)
     panel=vm.build_decision_panel(daily,members)
     panel['vol_pred']=panel.rv3
